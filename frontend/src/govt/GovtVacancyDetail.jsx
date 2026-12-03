@@ -1,7 +1,8 @@
 /**
  * Vacancy Detail Drawer / Modal for Government Jobs Portal.
  * Displays all extracted notification fields ("Not specified" for nulls),
- * separate Eligibility vs Relevance breakdowns, official links, and user actions.
+ * neutral notification summary (and optional visitor-configured eligibility breakdown),
+ * official links, and user tracking actions.
  */
 import { useState } from "react";
 
@@ -33,14 +34,24 @@ const ACTION_BTNS = [
     ["not_eligible", "Mark Not Eligible", "Not Eligible"],
 ];
 
-export default function GovtVacancyDetail({ vacancy, track = {}, onClose, onTrack }) {
-    const [notes, setNotes] = useState(track.notes || "");
+export default function GovtVacancyDetail({
+    vacancy,
+    tracking = {},
+    visitorEligEnabled = false,
+    onEnableVisitorElig,
+    onClose,
+    onUpdateTracking,
+}) {
+    const [notes, setNotes] = useState(tracking.notes || "");
     const [savedNotesMsg, setSavedNotesMsg] = useState("");
+    const ve = vacancy.visitor_eligibility || {};
 
     const saveNotes = async () => {
-        await onTrack(vacancy.vacancy_key, { notes });
-        setSavedNotesMsg("Saved");
-        setTimeout(() => setSavedNotesMsg(""), 1500);
+        if (onUpdateTracking) {
+            await onUpdateTracking(vacancy.vacancy_key, { notes });
+            setSavedNotesMsg("Saved");
+            setTimeout(() => setSavedNotesMsg(""), 1500);
+        }
     };
 
     return (
@@ -114,47 +125,97 @@ export default function GovtVacancyDetail({ vacancy, track = {}, onClose, onTrac
                         )}
                     </div>
 
-                    {/* Eligibility & Relevance Split */}
+                    {/* Neutral Notification Criteria & Optional Visitor Eligibility */}
                     <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                         <div className="rounded-lg border border-zinc-800 bg-zinc-900/40 p-3.5">
                             <p className="text-[11px] font-semibold uppercase tracking-wider text-zinc-500">
-                                Eligibility Assessment
+                                Extracted Criteria
                             </p>
-                            <p className="mt-1 text-sm font-semibold text-zinc-100">
-                                {vacancy.eligibility_status.replace(/_/g, " ").toUpperCase()}
-                            </p>
-                            {vacancy.eligibility_reasons?.length > 0 && (
-                                <ul className="mt-2 list-disc space-y-1 pl-4 text-xs text-zinc-300">
-                                    {vacancy.eligibility_reasons.map((r, i) => (
-                                        <li key={i}>{r}</li>
-                                    ))}
-                                </ul>
-                            )}
-                            {vacancy.eligibility_missing_info?.length > 0 && (
-                                <div className="mt-2.5 rounded border border-amber-500/20 bg-amber-500/10 p-2 text-[11px] text-amber-200">
-                                    <p className="font-semibold">Missing / Verify:</p>
-                                    <ul className="mt-0.5 list-disc pl-4">
-                                        {vacancy.eligibility_missing_info.map((m, i) => (
-                                            <li key={i}>{m}</li>
-                                        ))}
-                                    </ul>
+                            <dl className="mt-2 space-y-1.5 text-xs">
+                                <div className="flex justify-between gap-2">
+                                    <dt className="text-zinc-500">Qualification:</dt>
+                                    <dd className="text-right text-zinc-200">
+                                        {vacancy.min_qualification ||
+                                            vacancy.required_degree ||
+                                            (vacancy.educational_qualifications?.length
+                                                ? vacancy.educational_qualifications.join(", ")
+                                                : "Not specified")}
+                                    </dd>
                                 </div>
-                            )}
+                                <div className="flex justify-between gap-2">
+                                    <dt className="text-zinc-500">Experience:</dt>
+                                    <dd className="text-right text-zinc-200">
+                                        {vacancy.experience_required ||
+                                            (vacancy.min_experience_years > 0
+                                                ? `${vacancy.min_experience_years}+ yrs`
+                                                : vacancy.min_experience_years === 0
+                                                ? "Freshers eligible (0 yrs)"
+                                                : "Not specified")}
+                                    </dd>
+                                </div>
+                                <div className="flex justify-between gap-2">
+                                    <dt className="text-zinc-500">Final Year Students:</dt>
+                                    <dd className="text-right text-zinc-200">
+                                        {vacancy.final_year_allowed === true
+                                            ? "Allowed (verify cutoff date)"
+                                            : vacancy.final_year_allowed === false
+                                            ? "Completed degree required"
+                                            : "Verify in notification"}
+                                    </dd>
+                                </div>
+                                <div className="flex justify-between gap-2">
+                                    <dt className="text-zinc-500">Age Limits:</dt>
+                                    <dd className="text-right text-zinc-200">
+                                        {vacancy.min_age || vacancy.max_age
+                                            ? `${vacancy.min_age ?? "?"} – ${vacancy.max_age ?? "?"} yrs`
+                                            : "Not specified"}
+                                    </dd>
+                                </div>
+                            </dl>
                         </div>
 
                         <div className="rounded-lg border border-zinc-800 bg-zinc-900/40 p-3.5">
                             <p className="text-[11px] font-semibold uppercase tracking-wider text-zinc-500">
-                                Relevance Score
+                                Personal Eligibility Check
                             </p>
-                            <p className="mt-1 font-mono text-sm font-semibold text-zinc-100">
-                                {Math.round(vacancy.relevance_score ?? 0)}/100 ({vacancy.relevance_tier})
-                            </p>
-                            {vacancy.relevance_reasons?.length > 0 && (
-                                <ul className="mt-2 list-disc space-y-1 pl-4 text-xs text-zinc-300">
-                                    {vacancy.relevance_reasons.map((r, i) => (
-                                        <li key={i}>{r}</li>
-                                    ))}
-                                </ul>
+                            {visitorEligEnabled && ve.status ? (
+                                <>
+                                    <p className="mt-1 text-sm font-semibold text-zinc-100">
+                                        {ve.status.replace(/_/g, " ").toUpperCase()}
+                                    </p>
+                                    {ve.reasons?.length > 0 && (
+                                        <ul className="mt-2 list-disc space-y-1 pl-4 text-xs text-zinc-300">
+                                            {ve.reasons.map((r, i) => (
+                                                <li key={i}>{r}</li>
+                                            ))}
+                                        </ul>
+                                    )}
+                                    {ve.missing_info?.length > 0 && (
+                                        <div className="mt-2.5 rounded border border-amber-500/20 bg-amber-500/10 p-2 text-[11px] text-amber-200">
+                                            <p className="font-semibold">Verify before applying:</p>
+                                            <ul className="mt-0.5 list-disc pl-4">
+                                                {ve.missing_info.map((m, i) => (
+                                                    <li key={i}>{m}</li>
+                                                ))}
+                                            </ul>
+                                        </div>
+                                    )}
+                                </>
+                            ) : (
+                                <div className="mt-1.5 space-y-2">
+                                    <p className="text-xs leading-relaxed text-zinc-400">
+                                        Eligibility is not pre-labeled because visitors have different degrees, branches, experience, and ages.
+                                    </p>
+                                    {onEnableVisitorElig && (
+                                        <button
+                                            type="button"
+                                            onClick={onEnableVisitorElig}
+                                            className="rounded-lg bg-indigo-500/20 px-3 py-1.5 text-xs font-medium text-indigo-200 ring-1 ring-inset ring-indigo-500/40 hover:bg-indigo-500/30"
+                                        >
+                                            Enable My Eligibility Check
+                                        </button>
+                                    )}
+                                </div>
                             )}
                         </div>
                     </div>
@@ -166,12 +227,14 @@ export default function GovtVacancyDetail({ vacancy, track = {}, onClose, onTrac
                         </p>
                         <div className="flex flex-wrap gap-1.5">
                             {ACTION_BTNS.map(([key, idle, active]) => {
-                                const on = !!track[key];
+                                const on = !!tracking[key];
                                 return (
                                     <button
                                         key={key}
                                         type="button"
-                                        onClick={() => onTrack(vacancy.vacancy_key, { [key]: !on })}
+                                        onClick={() =>
+                                            onUpdateTracking && onUpdateTracking(vacancy.vacancy_key, { [key]: !on })
+                                        }
                                         className={`rounded-md px-2.5 py-1.5 text-xs font-medium ring-1 ring-inset ${
                                             on
                                                 ? "bg-emerald-500/20 text-emerald-200 ring-emerald-500/40"

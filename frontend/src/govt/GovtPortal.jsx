@@ -1,5 +1,6 @@
 /**
  * Government Jobs Intelligence Portal - India (Second Primary Panel).
+ * Works cleanly for any public visitor with opt-in personal eligibility filtering.
  */
 import { useEffect, useMemo, useState } from "react";
 import GovtFilterPanel from "./GovtFilterPanel.jsx";
@@ -14,6 +15,10 @@ import {
     updateGovtTracking,
 } from "./api.js";
 import {
+    DEFAULT_USER_ELIGIBILITY,
+    evaluateVacancyForVisitor,
+} from "./eligibility.js";
+import {
     DEFAULT_GOVT_FILTERS,
     GOVT_PAGE_SIZE,
     GOVT_SORTS,
@@ -22,6 +27,17 @@ import {
     countGovtActiveFilters,
     sortGovtVacancies,
 } from "./filters.js";
+
+const VISITOR_ELIG_KEY = "jobscrap.govt.visitorEligibility";
+
+function loadVisitorElig() {
+    try {
+        const raw = localStorage.getItem(VISITOR_ELIG_KEY);
+        return raw ? { ...DEFAULT_USER_ELIGIBILITY, ...JSON.parse(raw) } : DEFAULT_USER_ELIGIBILITY;
+    } catch {
+        return DEFAULT_USER_ELIGIBILITY;
+    }
+}
 
 function Metric({ label, value, tone = "text-zinc-100", onClick }) {
     return (
@@ -38,6 +54,7 @@ function Metric({ label, value, tone = "text-zinc-100", onClick }) {
 
 export default function GovtPortal() {
     const [filters, setFilters] = useState(DEFAULT_GOVT_FILTERS);
+    const [visitorElig, setVisitorElig] = useState(loadVisitorElig);
     const [page, setPage] = useState(1);
     const [data, setData] = useState({
         vacancies: [],
@@ -65,15 +82,38 @@ export default function GovtPortal() {
 
     useEffect(() => refresh(), []);
 
+    const updateVisitorElig = (changes) => {
+        setVisitorElig((prev) => {
+            const next = { ...prev, ...changes };
+            try {
+                localStorage.setItem(VISITOR_ELIG_KEY, JSON.stringify(next));
+            } catch {
+                /* ignore */
+            }
+            return next;
+        });
+        setPage(1);
+    };
+
+    // Dynamically annotate vacancies against the visitor's own filter settings (if enabled)
+    const evaluatedVacancies = useMemo(
+        () =>
+            data.vacancies.map((v) => ({
+                ...v,
+                visitor_eligibility: evaluateVacancyForVisitor(v, visitorElig),
+            })),
+        [data.vacancies, visitorElig]
+    );
+
     const overview = useMemo(
-        () => computeGovtOverview(data.vacancies, data.tracking),
-        [data.vacancies, data.tracking]
+        () => computeGovtOverview(evaluatedVacancies, data.tracking),
+        [evaluatedVacancies, data.tracking]
     );
 
     const visible = useMemo(() => {
-        const filtered = applyGovtFilters(data.vacancies, filters, data.tracking);
+        const filtered = applyGovtFilters(evaluatedVacancies, filters, data.tracking);
         return sortGovtVacancies(filtered, filters.order_by);
-    }, [data.vacancies, filters, data.tracking]);
+    }, [evaluatedVacancies, filters, data.tracking]);
 
     const pages = Math.max(1, Math.ceil(visible.length / GOVT_PAGE_SIZE));
     const current = Math.min(page, pages);
@@ -99,12 +139,19 @@ export default function GovtPortal() {
         refresh();
     };
 
+    const activeDetail = selectedVacancy
+        ? evaluatedVacancies.find((v) => v.vacancy_key === selectedVacancy.vacancy_key) ||
+          selectedVacancy
+        : null;
+
     return (
         <div className="grid min-h-0 flex-1 grid-cols-1 md:grid-cols-[270px_1fr]">
             <div className="hidden min-h-0 md:block">
                 <GovtFilterPanel
                     filters={filters}
                     patch={patch}
+                    visitorElig={visitorElig}
+                    onUpdateVisitorElig={updateVisitorElig}
                     onReset={() => patch(DEFAULT_GOVT_FILTERS)}
                     activeCount={activeCount}
                     savedCount={overview.saved_jobs}
@@ -117,6 +164,8 @@ export default function GovtPortal() {
                         <GovtFilterPanel
                             filters={filters}
                             patch={patch}
+                            visitorElig={visitorElig}
+                            onUpdateVisitorElig={updateVisitorElig}
                             onReset={() => patch(DEFAULT_GOVT_FILTERS)}
                             onClose={() => setMobileFiltersOpen(false)}
                             activeCount={activeCount}
@@ -127,7 +176,6 @@ export default function GovtPortal() {
             )}
 
             <main className="min-h-0 overflow-y-auto px-4 pb-16 pt-4">
-                {/* Action & Sort Header */}
                 <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
                     <div className="flex flex-wrap items-center gap-2">
                         <button
@@ -139,17 +187,30 @@ export default function GovtPortal() {
                         </button>
                         <button
                             type="button"
-                            onClick={() => setProfileOpen(true)}
-                            className="rounded-lg bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-200 ring-1 ring-inset ring-zinc-800 hover:bg-zinc-800"
+                            onClick={() => updateVisitorElig({ enabled: !visitorElig.enabled })}
+                            className={`rounded-lg px-3 py-1.5 text-xs font-medium ring-1 ring-inset ${
+                                visitorElig.enabled
+                                    ? "bg-emerald-500/15 text-emerald-200 ring-emerald-500/40"
+                                    : "bg-zinc-900 text-zinc-300 ring-zinc-800 hover:bg-zinc-800"
+                            }`}
                         >
-                            Eligibility Profile ({data.profile?.domicile_state || "AP"} · {data.profile?.graduation_year || 2027})
+                            {visitorElig.enabled
+                                ? "My Eligibility Check: ON"
+                                : "My Eligibility Check: OFF"}
                         </button>
                         <button
                             type="button"
                             onClick={() => setSourcesOpen(true)}
                             className="rounded-lg bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-200 ring-1 ring-inset ring-zinc-800 hover:bg-zinc-800"
                         >
-                            Sources & Scrape ({data.sources.length || 38})
+                            Sources &amp; Scrape ({data.sources.length || 38})
+                        </button>
+                        <button
+                            type="button"
+                            onClick={() => setProfileOpen(true)}
+                            className="rounded-lg bg-zinc-900 px-2.5 py-1.5 text-xs text-zinc-400 ring-1 ring-inset ring-zinc-800 hover:text-zinc-200"
+                        >
+                            API Profile
                         </button>
                         <button
                             type="button"
@@ -196,18 +257,37 @@ export default function GovtPortal() {
                         value={overview.applications_open}
                         onClick={() => patch({ application_status: ["open", "closing_soon"] })}
                     />
-                    <Metric
-                        label="Eligible Now"
-                        value={overview.eligible_now}
-                        tone="text-emerald-400"
-                        onClick={() => patch({ eligibility: ["eligible_now"] })}
-                    />
-                    <Metric
-                        label="Potentially Eligible"
-                        value={overview.potentially_eligible}
-                        tone="text-sky-300"
-                        onClick={() => patch({ eligibility: ["potentially_eligible"] })}
-                    />
+                    {visitorElig.enabled ? (
+                        <>
+                            <Metric
+                                label="Eligible Now"
+                                value={overview.eligible_now}
+                                tone="text-emerald-400"
+                                onClick={() => patch({ eligibility: ["eligible_now"] })}
+                            />
+                            <Metric
+                                label="Potentially Eligible"
+                                value={overview.potentially_eligible}
+                                tone="text-sky-300"
+                                onClick={() => patch({ eligibility: ["potentially_eligible"] })}
+                            />
+                        </>
+                    ) : (
+                        <>
+                            <Metric
+                                label="Technical / Engg"
+                                value={overview.technical}
+                                tone="text-sky-300"
+                                onClick={() => patch({ technical_only: true })}
+                            />
+                            <Metric
+                                label="10th / 12th / Diploma"
+                                value={overview.entry_12th_diploma}
+                                tone="text-violet-300"
+                                onClick={() => patch({ education: ["10th", "12th", "diploma"] })}
+                            />
+                        </>
+                    )}
                     <Metric
                         label="Closing Soon"
                         value={overview.closing_soon}
@@ -222,10 +302,11 @@ export default function GovtPortal() {
                     />
                 </div>
 
-                {/* Results Count & Pagination */}
                 <div className="mb-3 flex items-center justify-between text-xs text-zinc-500">
                     <span>
-                        {loading ? "Loading government vacancies..." : `${visible.length} of ${overview.total_discovered} vacancies`}
+                        {loading
+                            ? "Loading government vacancies..."
+                            : `${visible.length} of ${overview.total_discovered} vacancies`}
                     </span>
                     {pages > 1 && (
                         <div className="flex items-center gap-2">
@@ -256,7 +337,7 @@ export default function GovtPortal() {
                     <div className="rounded-xl border border-zinc-800 bg-zinc-900/30 p-8 text-center">
                         <p className="text-sm text-zinc-300">No government vacancies match these filters.</p>
                         <p className="mt-1 text-xs text-zinc-500">
-                            Reset filters or click Sources & Scrape to trigger a live portal scan.
+                            Reset filters or click Sources &amp; Scrape to trigger a live portal scan.
                         </p>
                     </div>
                 ) : (
@@ -273,10 +354,12 @@ export default function GovtPortal() {
                 )}
             </main>
 
-            {selectedVacancy && (
+            {activeDetail && (
                 <GovtVacancyDetail
-                    vacancy={selectedVacancy}
-                    tracking={data.tracking[selectedVacancy.vacancy_key]}
+                    vacancy={activeDetail}
+                    tracking={data.tracking[activeDetail.vacancy_key]}
+                    visitorEligEnabled={visitorElig.enabled}
+                    onEnableVisitorElig={() => updateVisitorElig({ enabled: true })}
                     onClose={() => setSelectedVacancy(null)}
                     onUpdateTracking={handleUpdateTracking}
                 />

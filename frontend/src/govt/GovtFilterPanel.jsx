@@ -1,6 +1,9 @@
 /**
  * High-density advanced filtering sidebar for Government Jobs Portal.
+ * Includes opt-in personalized Eligibility Checker so public visitors only see
+ * eligibility verdicts for their own chosen profile.
  */
+import { USER_QUAL_PRESETS } from "./eligibility.js";
 import {
     APP_STATUS_OPTIONS,
     CATEGORY_OPTIONS,
@@ -48,6 +51,8 @@ function ChipGroup({ options, selected, onToggle }) {
 export default function GovtFilterPanel({
     filters,
     patch,
+    visitorElig,
+    onUpdateVisitorElig,
     onReset,
     onClose = null,
     activeCount = 0,
@@ -58,6 +63,13 @@ export default function GovtFilterPanel({
         patch({
             [key]: cur.includes(value) ? cur.filter((v) => v !== value) : [...cur, value],
         });
+    };
+
+    const toggleEligFilter = (value) => {
+        if (!visitorElig.enabled) {
+            onUpdateVisitorElig({ enabled: true });
+        }
+        toggleIn("eligibility", value);
     };
 
     const inputCls =
@@ -108,12 +120,104 @@ export default function GovtFilterPanel({
                 />
             </Section>
 
-            <Section title="Eligibility Status">
-                <ChipGroup
-                    options={ELIGIBILITY_OPTIONS}
-                    selected={filters.eligibility}
-                    onToggle={(v) => toggleIn("eligibility", v)}
-                />
+            <Section title="My Eligibility Check (Optional)">
+                <label className="flex cursor-pointer items-start gap-2 text-xs text-zinc-200">
+                    <input
+                        type="checkbox"
+                        checked={visitorElig.enabled}
+                        onChange={(e) => {
+                            const on = e.target.checked;
+                            onUpdateVisitorElig({ enabled: on });
+                            if (!on && filters.eligibility.length) {
+                                patch({ eligibility: [] });
+                            }
+                        }}
+                        className="mt-0.5 h-3.5 w-3.5 accent-emerald-500"
+                    />
+                    <span>
+                        Check my eligibility
+                        <span className="block text-[11px] text-zinc-500">
+                            Evaluates notices against your chosen education, branch &amp; age.
+                        </span>
+                    </span>
+                </label>
+
+                {visitorElig.enabled && (
+                    <div className="mt-2.5 space-y-2 rounded-lg border border-zinc-800 bg-zinc-900/50 p-2.5">
+                        <select
+                            value={visitorElig.qualification_mode}
+                            onChange={(e) =>
+                                onUpdateVisitorElig({ qualification_mode: e.target.value })
+                            }
+                            className={inputCls}
+                        >
+                            {USER_QUAL_PRESETS.map(([val, lbl]) => (
+                                <option key={val} value={val}>
+                                    {lbl}
+                                </option>
+                            ))}
+                        </select>
+
+                        {visitorElig.qualification_mode === "final_year_btech" && (
+                            <input
+                                type="number"
+                                value={visitorElig.graduation_year}
+                                onChange={(e) =>
+                                    onUpdateVisitorElig({ graduation_year: Number(e.target.value) || 2027 })
+                                }
+                                placeholder="Graduation year (e.g. 2027)"
+                                className={inputCls}
+                            />
+                        )}
+
+                        <input
+                            type="text"
+                            value={visitorElig.branch}
+                            onChange={(e) => onUpdateVisitorElig({ branch: e.target.value })}
+                            placeholder="Branch (e.g. Computer Science, Any)"
+                            className={inputCls}
+                        />
+
+                        <div className="grid grid-cols-2 gap-1.5">
+                            <input
+                                type="number"
+                                min="14"
+                                max="65"
+                                value={visitorElig.age}
+                                onChange={(e) => onUpdateVisitorElig({ age: e.target.value })}
+                                placeholder="Age (yrs)"
+                                className={inputCls}
+                            />
+                            <input
+                                type="number"
+                                step="0.5"
+                                min="0"
+                                value={visitorElig.experience_years}
+                                onChange={(e) =>
+                                    onUpdateVisitorElig({ experience_years: e.target.value })
+                                }
+                                placeholder="Exp (yrs)"
+                                className={inputCls}
+                            />
+                        </div>
+
+                        <input
+                            type="text"
+                            value={visitorElig.domicile_state}
+                            onChange={(e) => onUpdateVisitorElig({ domicile_state: e.target.value })}
+                            placeholder="Home State (e.g. Andhra Pradesh)"
+                            className={inputCls}
+                        />
+                    </div>
+                )}
+
+                <div className="mt-2.5">
+                    <ChipGroup
+                        options={ELIGIBILITY_OPTIONS}
+                        selected={filters.eligibility}
+                        onToggle={toggleEligFilter}
+                    />
+                </div>
             </Section>
 
             <Section title="Government Category">
@@ -152,7 +256,7 @@ export default function GovtFilterPanel({
                 </div>
             </Section>
 
-            <Section title="Education">
+            <Section title="Education Required">
                 <ChipGroup
                     options={EDUCATION_OPTIONS}
                     selected={filters.education}
@@ -188,7 +292,7 @@ export default function GovtFilterPanel({
                         type="text"
                         value={filters.branch}
                         onChange={(e) => patch({ branch: e.target.value })}
-                        placeholder="Branch (e.g. CSE, IT)"
+                        placeholder="Required Branch (e.g. CSE, IT)"
                         className={inputCls}
                     />
                     <div className="grid grid-cols-2 gap-2">
@@ -203,7 +307,7 @@ export default function GovtFilterPanel({
                             type="number"
                             value={filters.max_age_limit}
                             onChange={(e) => patch({ max_age_limit: e.target.value })}
-                            placeholder="Your age"
+                            placeholder="Age limit >="
                             className={inputCls}
                         />
                     </div>

@@ -22,7 +22,7 @@ export const DEFAULT_GOVT_FILTERS = {
     technical_only: null, // null = all, true = technical, false = non-technical
     saved_only: false,
     hide_not_interested: true,
-    order_by: "relevance",
+    order_by: "recently_discovered",
 };
 
 export const EDUCATION_OPTIONS = [
@@ -126,7 +126,10 @@ export function applyGovtFilters(vacancies, filters, tracking = {}) {
 
         if (filters.category.length && !filters.category.includes(v.govt_category)) return false;
         if (filters.sector.length && !filters.sector.includes(v.sector)) return false;
-        if (filters.eligibility.length && !filters.eligibility.includes(v.eligibility_status)) return false;
+        if (filters.eligibility.length) {
+            const st = v.visitor_eligibility?.status;
+            if (!st || !filters.eligibility.includes(st)) return false;
+        }
         if (filters.application_status.length && !filters.application_status.includes(v.application_status)) {
             return false;
         }
@@ -210,13 +213,18 @@ export function computeGovtOverview(vacancies, tracking = {}) {
     let eligibleNow = 0;
     let potentiallyEligible = 0;
     let closingSoon = 0;
+    let technical = 0;
+    let entry12thDiploma = 0;
 
     for (const v of vacancies) {
         if (v.first_discovered_at && new Date(v.first_discovered_at) >= todayStart) newToday += 1;
         if (v.application_status === "open" || v.application_status === "closing_soon") open += 1;
-        if (v.eligibility_status === "eligible_now") eligibleNow += 1;
-        if (v.eligibility_status === "potentially_eligible") potentiallyEligible += 1;
+        const est = v.visitor_eligibility?.status;
+        if (est === "eligible_now") eligibleNow += 1;
+        if (est === "potentially_eligible") potentiallyEligible += 1;
         if (v.application_status === "closing_soon") closingSoon += 1;
+        if (v.is_technical) technical += 1;
+        if (["10th", "12th", "diploma"].includes(v.min_qualification)) entry12thDiploma += 1;
     }
 
     const saved = Object.values(tracking).filter((t) => t?.saved).length;
@@ -227,6 +235,8 @@ export function computeGovtOverview(vacancies, tracking = {}) {
         eligible_now: eligibleNow,
         potentially_eligible: potentiallyEligible,
         closing_soon: closingSoon,
+        technical,
+        entry_12th_diploma: entry12thDiploma,
         saved_jobs: saved,
     };
 }
