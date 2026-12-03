@@ -1,0 +1,551 @@
+# Centralized Government Job Sources Registry (India)
+# Groups:
+#   A. Andhra Pradesh Government
+#   B. Central Government
+#   C. Banking
+#   D. Defence
+#   E. Engineering, IT, Research and PSUs
+#   F. Other Government Organisations
+
+schedule:
+  daily_time_ist: "07:00"
+  cron_utc: "30 1 * * *"
+
+sources:
+  # --- A. Andhra Pradesh Government ---
+  - id: appsc
+    name: APPSC
+    group: A. Andhra Pradesh Government
+    url: https://portal-psc.ap.gov.in/
+    recruitment_url: https://portal-psc.ap.gov.in/HomePages/Notifications
+    category: ap_govt
+    default_sector: administration
+    organization: Andhra Pradesh Public Service Commission
+    location_default: Andhra Pradesh
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: Public notification announcements and PDF circulars
+
+  - id: ap_slprb
+    name: AP Police Recruitment Board
+    group: A. Andhra Pradesh Government
+    url: https://slprb.ap.gov.in/
+    recruitment_url: https://slprb.ap.gov.in/
+    category: ap_govt
+    default_sector: police
+    organization: Andhra Pradesh State Level Police Recruitment Board
+    location_default: Andhra Pradesh
+    interval_hours: 24
+    enabled: true
+    fetch_mode: playwright
+    notes: Police Constable, SI, and technical police notifications (JS SPA)
+
+  - id: aphc
+    name: Andhra Pradesh High Court
+    group: A. Andhra Pradesh Government
+    url: https://aphc.gov.in/
+    recruitment_url: https://aphc.gov.in/
+    category: ap_govt
+    default_sector: administration
+    organization: High Court of Andhra Pradesh
+    location_default: Andhra Pradesh
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: Judicial, typist, examiner, and system assistant recruitments
+
+  - id: ap_gov
+    name: Andhra Pradesh Government
+    group: A. Andhra Pradesh Government
+    url: https://ap.gov.in/
+    recruitment_url: https://ap.gov.in/
+    category: ap_govt
+    default_sector: administration
+    organization: Government of Andhra Pradesh
+    location_default: Andhra Pradesh
+    interval_hours: 24
+    enabled: true
+    fetch_mode: playwright
+    notes: AP state portal recruitment & GO circulars (JS SPA)
+
+  - id: ap_sachivalayam
+    name: AP Grama/Ward Sachivalayam
+    group: A. Andhra Pradesh Government
+    url: https://apseva.ap.gov.in/
+    recruitment_url: https://apseva.ap.gov.in/
+    category: ap_govt
+    default_sector: administration
+    organization: AP Grama / Ward Sachivalayam
+    location_default: Andhra Pradesh
+    interval_hours: 24
+    enabled: true
+    fetch_mode: playwright
+    notes: AP Grama/Ward Secretariat portal (apseva.ap.gov.in)
+
+  # --- B. Central Government ---
+  - id: upsc
+    name: UPSC
+    group: B. Central Government
+    url: https://www.upsc.gov.in/
+    recruitment_url: https://www.upsc.gov.in/active-examinations/
+    category: central_govt
+    default_sector: administration
+    organization: Union Public Service Commission
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: Active Examinations & Direct Recruitment Advertisements
+
+  - id: ssc
+    name: SSC
+    group: B. Central Government
+    url: https://ssc.gov.in/
+    recruitment_url: https://ssc.gov.in/
+    category: central_govt
+    default_sector: clerical
+    organization: Staff Selection Commission
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: playwright
+    notes: Public notice board for CGL, CHSL, JE, Selection Posts (SPA)
+
+  - id: rrcb
+    name: Railway Recruitment Boards
+    group: B. Central Government
+    url: https://www.rrcb.gov.in/
+    recruitment_url: https://www.rrcb.gov.in/notifications.html
+    category: central_govt
+    default_sector: railways
+    organization: Railway Recruitment Control Board
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: RRB CEN notifications (NTPC, JE, Technician, ALP)
+
+  - id: rrb_apply
+    name: RRB Apply
+    group: B. Central Government
+    url: https://www.rrbapply.gov.in/
+    recruitment_url: https://www.rrbapply.gov.in/
+    category: central_govt
+    default_sector: railways
+    organization: Railway Recruitment Boards Portal
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: playwright
+    notes: Unified RRB recruitment portal (SPA)
+
+  - id: ncs
+    name: National Career Service
+    group: B. Central Government
+    url: https://www.ncs.gov.in/
+    recruitment_url: https://www.ncs.gov.in/
+    category: central_govt
+    default_sector: other
+    organization: Ministry of Labour & Employment (NCS)
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: playwright
+    notes: National Career Service public government vacancy feed (SPA)
+
+  - id: employment_news
+    name: Employment News
+    group: B. Central Government
+    url: https://www.employmentnews.gov.in/
+    recruitment_url: https://www.employmentnews.gov.in/NewEmp/MoreNews.aspx
+    category: central_govt
+    default_sector: administration
+    organization: Publications Division, Ministry of I&B
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: Weekly Central & PSU employment notices
+
+  # --- C. Banking ---
+  - id: ibps
+    name: IBPS
+    group: C. Banking
+    url: https://www.ibps.in/
+    recruitment_url: https://www.ibps.in/
+    category: autonomous
+    default_sector: banking
+    organization: Institute of Banking Personnel Selection
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: CRP PO/MT, Clerk, SO (IT Officer), RRB notifications
+
+  - id: sbi
+    name: SBI Careers
+    group: C. Banking
+    url: https://sbi.co.in/web/careers
+    recruitment_url: https://sbi.co.in/web/careers/current-openings
+    category: psu
+    default_sector: banking
+    organization: State Bank of India
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: SBI PO, Clerk, SO (IT/Systems), Apprentices
+
+  - id: rbi
+    name: RBI
+    group: C. Banking
+    url: https://opportunities.rbi.org.in/
+    recruitment_url: https://opportunities.rbi.org.in/Scripts/vacancies.aspx
+    category: autonomous
+    default_sector: banking
+    organization: Reserve Bank of India
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: RBI Grade B, Assistant, Specialist IT vacancies
+
+  - id: sebi
+    name: SEBI
+    group: C. Banking
+    url: https://www.sebi.gov.in/
+    recruitment_url: https://www.sebi.gov.in/sebiweb/about/AboutAction.do?doVacancies=yes
+    category: autonomous
+    default_sector: banking
+    organization: Securities and Exchange Board of India
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: SEBI Grade A (General & IT Stream)
+
+  - id: nabard
+    name: NABARD
+    group: C. Banking
+    url: https://www.nabard.org/careers-notices1.aspx
+    recruitment_url: https://www.nabard.org/careers-notices1.aspx
+    category: autonomous
+    default_sector: banking
+    organization: National Bank for Agriculture and Rural Development
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: NABARD Grade A/B, Development Assistant, IT roles
+
+  - id: sidbi
+    name: SIDBI
+    group: C. Banking
+    url: https://www.sidbi.in/
+    recruitment_url: https://www.sidbi.in/en/careers
+    category: autonomous
+    default_sector: banking
+    organization: Small Industries Development Bank of India
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: SIDBI Grade A, Specialist IT Officers
+
+  # --- D. Defence ---
+  - id: indian_army
+    name: Indian Army
+    group: D. Defence
+    url: https://joinindianarmy.nic.in/
+    recruitment_url: https://joinindianarmy.nic.in/officers-notifications.htm
+    category: central_govt
+    default_sector: defence
+    organization: Indian Army
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: Public notifications (check CAPTCHA gate on entry)
+
+  - id: indian_navy
+    name: Indian Navy
+    group: D. Defence
+    url: https://joinindiannavy.gov.in/
+    recruitment_url: https://www.joinindiannavy.gov.in/en/event/calendar.html
+    category: central_govt
+    default_sector: defence
+    organization: Indian Navy
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: UES / SSC IT / Technical Entry notifications
+
+  - id: indian_airforce
+    name: Indian Air Force
+    group: D. Defence
+    url: https://careerairforce.gov.in/
+    recruitment_url: https://careerairforce.gov.in/notification
+    category: central_govt
+    default_sector: defence
+    organization: Indian Air Force
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: AFCAT & Technical Branch notifications
+
+  - id: itbp
+    name: ITBP
+    group: D. Defence
+    url: https://recruitment.itbpolice.nic.in/
+    recruitment_url: https://recruitment.itbpolice.nic.in/
+    category: central_govt
+    default_sector: defence
+    organization: Indo-Tibetan Border Police Force
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: Constable, Head Constable, SI Telecom/IT
+
+  - id: crpf
+    name: CRPF
+    group: D. Defence
+    url: https://rect.crpf.gov.in/
+    recruitment_url: https://rect.crpf.gov.in/
+    category: central_govt
+    default_sector: defence
+    organization: Central Reserve Police Force
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: Recruitment notifications & technical trades
+
+  # --- E. Engineering, IT, Research and PSUs ---
+  - id: isro
+    name: ISRO
+    group: E. Engineering, IT, Research and PSUs
+    url: https://www.isro.gov.in/Careers.html
+    recruitment_url: https://www.isro.gov.in/Careers.html
+    category: central_govt
+    default_sector: research
+    organization: Indian Space Research Organisation
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: ICRB Scientist/Engineer CS, Technical Assistant
+
+  - id: drdo
+    name: DRDO
+    group: E. Engineering, IT, Research and PSUs
+    url: https://www.drdo.gov.in/
+    recruitment_url: https://rac.gov.in/content.php?lang=en&id=62
+    category: central_govt
+    default_sector: research
+    organization: Defence Research & Development Organisation (RAC)
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: RAC Scientist B, CEPTAM, Direct Recruitment & JRF/Apprentice
+
+  - id: barc
+    name: BARC
+    group: E. Engineering, IT, Research and PSUs
+    url: https://barc.gov.in/careers.html
+    recruitment_url: https://barc.gov.in/careers/recruitment.html
+    category: central_govt
+    default_sector: research
+    organization: Bhabha Atomic Research Centre
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: OCES/DGFS Scientific Officer & Technical Officer
+
+  - id: nielit
+    name: NIELIT
+    group: E. Engineering, IT, Research and PSUs
+    url: https://www.nielit.gov.in/
+    recruitment_url: https://www.nielit.gov.in/recruitments
+    category: autonomous
+    default_sector: it_cs
+    organization: National Institute of Electronics & IT
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: playwright
+    notes: NIC Scientist B, Scientific/Technical Assistant (JS redirect)
+
+  - id: powergrid
+    name: POWERGRID
+    group: E. Engineering, IT, Research and PSUs
+    url: https://www.powergrid.in/
+    recruitment_url: https://www.powergrid.in/job-opportunities
+    category: psu
+    default_sector: engineering
+    organization: Power Grid Corporation of India
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: Executive Trainee (CS/IT), Diploma Trainee
+
+  - id: npcil
+    name: NPCIL
+    group: E. Engineering, IT, Research and PSUs
+    url: https://www.npcil.nic.in/
+    recruitment_url: https://www.npcilcareers.co.in/
+    category: psu
+    default_sector: engineering
+    organization: Nuclear Power Corporation of India
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: Executive Trainee (GATE), Scientific Assistant
+
+  - id: gail
+    name: GAIL
+    group: E. Engineering, IT, Research and PSUs
+    url: https://www.gailonline.com/
+    recruitment_url: https://www.gailonline.com/CRApplyingGail.html
+    category: psu
+    default_sector: engineering
+    organization: GAIL (India) Limited
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: Executive Trainee (BIS/CS), Senior Officer
+
+  - id: hpcl
+    name: HPCL
+    group: E. Engineering, IT, Research and PSUs
+    url: https://www.hindustanpetroleum.com/careers
+    recruitment_url: https://www.hindustanpetroleum.com/careers
+    category: psu
+    default_sector: engineering
+    organization: Hindustan Petroleum Corporation Limited
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: Information Systems Officer, Engineering Officer
+
+  - id: ecil
+    name: ECIL
+    group: E. Engineering, IT, Research and PSUs
+    url: https://www.ecil.co.in/
+    recruitment_url: https://www.ecil.co.in/jobs.html
+    category: psu
+    default_sector: it_cs
+    organization: Electronics Corporation of India Limited
+    location_default: Hyderabad / All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: Technical Officer, Graduate Engineer Apprentice (Hyderabad/AP)
+
+  - id: bel
+    name: BEL
+    group: E. Engineering, IT, Research and PSUs
+    url: https://www.bel-india.in/
+    recruitment_url: https://bel-india.in/careers/
+    category: psu
+    default_sector: engineering
+    organization: Bharat Electronics Limited
+    location_default: All India / Machilipatnam (AP)
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: Probationary Engineer (CS/IT), Trainee Engineer
+
+  - id: nic
+    name: National Informatics Centre
+    group: E. Engineering, IT, Research and PSUs
+    url: https://www.nic.in/
+    recruitment_url: https://www.nic.in/careers/
+    category: central_govt
+    default_sector: it_cs
+    organization: National Informatics Centre (MeitY)
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: Scientist B, Scientific Officer / Technical Assistant
+
+  # --- F. Other Government Organisations ---
+  - id: india_post
+    name: India Post
+    group: F. Other Government Organisations
+    url: https://www.indiapost.gov.in/
+    recruitment_url: https://www.indiapost.gov.in/vacancies
+    category: central_govt
+    default_sector: clerical
+    organization: Department of Posts (India Post)
+    location_default: All India / Andhra Pradesh
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: GDS, Postal Assistant, Postman, IT divisions
+
+  - id: esic
+    name: ESIC
+    group: F. Other Government Organisations
+    url: https://www.esic.gov.in/recruitments
+    recruitment_url: https://www.esic.gov.in/recruitments
+    category: autonomous
+    default_sector: healthcare
+    organization: Employees' State Insurance Corporation
+    location_default: All India / Andhra Pradesh
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: UDC, MTS, SSO, Paramedical & IT posts
+
+  - id: fci
+    name: FCI
+    group: F. Other Government Organisations
+    url: https://fci.gov.in/
+    recruitment_url: https://fci.gov.in/personnel.php?view=49
+    category: psu
+    default_sector: administration
+    organization: Food Corporation of India
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: Category II/III AG-III (General, Technical, Depot)
+
+  - id: lic
+    name: LIC
+    group: F. Other Government Organisations
+    url: https://www.licindia.in/
+    recruitment_url: https://licindia.in/careers
+    category: psu
+    default_sector: banking
+    organization: Life Insurance Corporation of India
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: LIC AAO (IT / Generalist), ADO, Assistant
+
+  - id: epfo
+    name: EPFO
+    group: F. Other Government Organisations
+    url: https://www.epfo.gov.in/
+    recruitment_url: https://www.epfo.gov.in/recruitments/
+    category: autonomous
+    default_sector: administration
+    organization: Employees' Provident Fund Organisation
+    location_default: All India
+    interval_hours: 24
+    enabled: true
+    fetch_mode: curl
+    notes: EO/AO, SSA, Assistant Section Officer

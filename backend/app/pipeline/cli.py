@@ -313,6 +313,15 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--apply", action="store_true")
     p.add_argument("--recent", action="store_true", help="2024-26 batches only")
 
+    p = sub.add_parser("govt-scrape", help="scrape enabled government recruitment portals")
+    p.add_argument("--source", help="scrape only this source_id")
+    p.add_argument("--no-pdf", action="store_true", help="skip notification PDF parsing")
+
+    p = sub.add_parser("govt-export", help="export govt vacancies snapshot for the frontend")
+    p.add_argument("--out", default="../frontend/public/govt_jobs.json")
+
+    sub.add_parser("govt-health", help="government portals scrape status and summary")
+    sub.add_parser("govt-reevaluate", help="re-evaluate stored govt vacancies against profile")
 
     return ap
 
@@ -410,6 +419,58 @@ def main(argv: list[str] | None = None) -> int:
         from app.pipeline.yc import discover_yc
 
         asyncio.run(discover_yc(apply=args.apply, recent_only=args.recent))
+        return 0
+    if args.command == "govt-scrape":
+        from app.govt.pipeline.orchestrator import GovtIngestPipeline
+
+        targets = [args.source] if args.source else None
+        res = asyncio.run(GovtIngestPipeline(enrich_pdfs=not args.no_pdf).run_sources(targets))
+        table = Table(title="govt portal health", header_style="bold")
+        for col in ("source", "status", "found", "new", "updated", "secs", "note"):
+            table.add_column(col)
+        for r in sorted(res.runs, key=lambda x: x.source_id):
+            colour = "green" if r.status.value == "ok" else ("yellow" if r.status.value == "empty" else "red")
+            table.add_row(
+                r.source_id,
+                f"[{colour}]{r.status.value}[/]",
+                str(r.vacancies_found),
+                str(r.vacancies_new),
+                str(r.vacancies_updated),
+                f"{r.duration_seconds:.1f}" if r.duration_seconds else "-",
+                (r.error_message or "")[:55],
+            )
+        console.print(table)
+        console.print(
+            f"govt found [bold]{res.total_found}[/] | new [bold green]{res.total_new}[/] | updated [bold]{res.total_updated}[/]"
+        )
+        return 0
+    if args.command == "govt-export":
+        from app.govt.pipeline.export import export_govt_snapshot
+
+        out = export_govt_snapshot(args.out)
+        console.print(
+            f"wrote [bold]{out['vacancies']}[/] govt vacancies across [bold]{out['sources']}[/] sources "
+            f"to {out['path']} · {out['kb']} kB"
+        )
+        return 0
+    if args.command == "govt-health":
+        from app.govt.db.repository import GovtRepository
+
+        with session_scope() as s:
+            repo = GovtRepository(s)
+            st = repo.stats()
+            runs = repo.latest_source_runs()
+        console.print(
+            f"discovered [bold]{st['total_discovered']}[/] | open [bold green]{st['applications_open']}[/] | "
+            f"eligible [bold cyan]{st['eligible_now']}[/] | potentially [bold]{st['potentially_eligible']}[/] | "
+            f"sources tracked [bold]{len(runs)}[/]"
+        )
+        return 0
+    if args.command == "govt-reevaluate":
+        from app.govt.pipeline.orchestrator import reevaluate_all_vacancies
+
+        n = reevaluate_all_vacancies()
+        console.print(f"re-evaluated [bold]{n}[/] govt vacancies")
         return 0
     return 1
 

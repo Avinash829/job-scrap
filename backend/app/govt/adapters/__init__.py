@@ -1,0 +1,1 @@
+"""Government recruitment adapters package."""

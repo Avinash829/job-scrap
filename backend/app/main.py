@@ -14,7 +14,7 @@ from fastapi.middleware.gzip import GZipMiddleware
 
 from app.core.config import get_settings
 from app.db.session import init_db
-from app.api.v1.routes import jobs
+from app.api.v1.routes import govt, jobs
 
 log = logging.getLogger(__name__)
 
@@ -81,7 +81,7 @@ def create_app() -> FastAPI:
         allow_origins=settings.cors_origins,
         allow_origin_regex=settings.cors_origin_regex or None,
         allow_credentials=False,
-        allow_methods=["GET"],
+        allow_methods=["GET", "POST", "PUT", "PATCH", "OPTIONS"],
         allow_headers=["*"],
     )
     # descriptions compress well; listings are mostly text
@@ -89,6 +89,7 @@ def create_app() -> FastAPI:
 
     app.include_router(health_router)
     app.include_router(jobs.router, prefix="/api/v1")
+    app.include_router(govt.router, prefix="/api/v1")
     return app
 
 

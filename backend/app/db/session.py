@@ -55,6 +55,8 @@ def get_sessionmaker() -> sessionmaker[Session]:
 
 
 def init_db() -> None:
+    import app.govt.db.models  # noqa: F401 - ensure govt tables are registered
+
     engine = get_engine()
     Base.metadata.create_all(engine)
     _migrate(engine)

@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import FilterPanel from "./components/FilterPanel.jsx";
 import JobCard from "./components/JobCard.jsx";
+import GovtPortal from "./govt/GovtPortal.jsx";
 import { loadJobs } from "./api/jobs.js";
 import {
   DEFAULT_FILTERS,
@@ -114,6 +115,13 @@ function Pager({ page, pages, onPage }) {
 }
 
 export default function App() {
+  const [activePanel, setActivePanel] = useState(() => {
+    try {
+      return localStorage.getItem("jobscrap.activePanel") || "tech";
+    } catch {
+      return "tech";
+    }
+  });
   const [filters, setFilters] = useState(DEFAULT_FILTERS);
   const [page, setPage] = useState(1);
   const [sheetOpen, setSheetOpen] = useState(false);
@@ -121,6 +129,15 @@ export default function App() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
   const [nonce, setNonce] = useState(0);
+
+  const switchPanel = (next) => {
+    setActivePanel(next);
+    try {
+      localStorage.setItem("jobscrap.activePanel", next);
+    } catch {
+      /* ignore */
+    }
+  };
 
   const [tracking, setTracking] = useState(() => loadTracking());
   const lastVisit = useRef(readAndStampVisit()).current;
@@ -180,40 +197,76 @@ export default function App() {
     <div className="flex h-[100dvh] flex-col bg-zinc-950">
       <header className="shrink-0 border-b border-zinc-800/80 bg-zinc-950/95 px-4 py-3 backdrop-blur sm:px-5">
         <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
-          <div className="flex min-w-0 flex-wrap items-baseline gap-x-3 gap-y-1">
+          <div className="flex min-w-0 flex-wrap items-center gap-x-4 gap-y-2">
             <h1 className="font-mono text-sm font-semibold tracking-tight text-zinc-100">jobscrap</h1>
-            <p className="flex flex-wrap items-center gap-x-3 text-xs text-zinc-500">
-              <span>
-                <span className="font-mono text-zinc-300">{stats.total}</span> matches
-              </span>
-              <span>
-                <span className="font-mono text-violet-300">{stats.internships}</span> internships
-              </span>
-              {data.generatedAt && <span className="hidden sm:inline">updated {relativeTime(data.generatedAt)}</span>}
-            </p>
-          </div>
 
-          <div className="-mx-4 flex items-center gap-1.5 overflow-x-auto px-4 pb-0.5 sm:mx-0 sm:px-0">
-            {SORTS.map(([value, label]) => (
+            <nav className="inline-flex rounded-lg border border-zinc-800 bg-zinc-900 p-0.5" aria-label="Search Panels">
               <button
-                key={value}
                 type="button"
-                aria-pressed={filters.order_by === value}
-                onClick={() => patch({ order_by: value })}
-                className={`shrink-0 whitespace-nowrap rounded-lg px-3 py-1.5 text-xs font-medium ring-1 ring-inset transition ${
-                  filters.order_by === value
-                    ? "bg-zinc-100 text-zinc-900 ring-zinc-100"
-                    : "bg-zinc-900 text-zinc-400 ring-zinc-800 hover:text-zinc-200"
+                aria-pressed={activePanel === "tech"}
+                onClick={() => switchPanel("tech")}
+                className={`rounded-md px-3 py-1 text-xs font-medium transition ${
+                  activePanel === "tech"
+                    ? "bg-zinc-100 text-zinc-900"
+                    : "text-zinc-400 hover:text-zinc-200"
                 }`}
               >
-                {label}
+                Tech Jobs
               </button>
-            ))}
+              <button
+                type="button"
+                aria-pressed={activePanel === "govt"}
+                onClick={() => switchPanel("govt")}
+                className={`rounded-md px-3 py-1 text-xs font-medium transition ${
+                  activePanel === "govt"
+                    ? "bg-emerald-500 text-zinc-950 font-semibold"
+                    : "text-zinc-400 hover:text-zinc-200"
+                }`}
+              >
+                Govt Jobs (India)
+              </button>
+            </nav>
+
+            {activePanel === "tech" && (
+              <p className="flex flex-wrap items-center gap-x-3 text-xs text-zinc-500">
+                <span>
+                  <span className="font-mono text-zinc-300">{stats.total}</span> matches
+                </span>
+                <span>
+                  <span className="font-mono text-violet-300">{stats.internships}</span> internships
+                </span>
+                {data.generatedAt && <span className="hidden sm:inline">updated {relativeTime(data.generatedAt)}</span>}
+              </p>
+            )}
           </div>
+
+          {activePanel === "tech" && (
+            <div className="-mx-4 flex items-center gap-1.5 overflow-x-auto px-4 pb-0.5 sm:mx-0 sm:px-0">
+              {SORTS.map(([value, label]) => (
+                <button
+                  key={value}
+                  type="button"
+                  aria-pressed={filters.order_by === value}
+                  onClick={() => patch({ order_by: value })}
+                  className={`shrink-0 whitespace-nowrap rounded-lg px-3 py-1.5 text-xs font-medium ring-1 ring-inset transition ${
+                    filters.order_by === value
+                      ? "bg-zinc-100 text-zinc-900 ring-zinc-100"
+                      : "bg-zinc-900 text-zinc-400 ring-zinc-800 hover:text-zinc-200"
+                  }`}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+          )}
         </div>
       </header>
 
-      <div className="grid min-h-0 flex-1 grid-cols-1 md:grid-cols-[256px_1fr]">
+      {activePanel === "govt" ? (
+        <GovtPortal />
+      ) : (
+        <>
+          <div className="grid min-h-0 flex-1 grid-cols-1 md:grid-cols-[256px_1fr]">
         <div className="hidden min-h-0 md:block">{panel(null)}</div>
 
         <FilterSheet open={sheetOpen} onClose={() => setSheetOpen(false)} count={visible.length}>
@@ -304,6 +357,8 @@ export default function App() {
           </span>
         )}
       </button>
+        </>
+      )}
     </div>
   );
 }
