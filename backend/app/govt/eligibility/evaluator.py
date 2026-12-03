@@ -163,12 +163,20 @@ def evaluate_eligibility(
                 hard_ineligible = True
                 reasons.append("Notification explicitly excludes final-year / appearing students.")
             elif vacancy.final_year_eligible is True:
-                reasons.append("Final-year / appearing students explicitly allowed by notification.")
                 if vacancy.qualification_cutoff_date and vacancy.qualification_cutoff_date < expected_grad:
-                    potentially_eligible = True
-                    missing.append(
-                        f"Verify provisional degree submission deadline ({vacancy.qualification_cutoff_date.strftime('%d %b %Y')})."
+                    hard_ineligible = True
+                    reasons.append(
+                        f"Final-year allowance requires degree completion by {vacancy.qualification_cutoff_date.strftime('%d %b %Y')} (before {profile.graduation_year} graduation)."
                     )
+                elif vacancy.qualification_cutoff_date is not None:
+                    potentially_eligible = True
+                    reasons.append(
+                        f"Final-year students allowed; cutoff ({vacancy.qualification_cutoff_date.strftime('%d %b %Y')}) fits {profile.graduation_year} graduation."
+                    )
+                else:
+                    potentially_eligible = True
+                    reasons.append("Final-year / appearing students explicitly allowed by notification.")
+                    missing.append(f"Verify qualification cutoff date matches {profile.graduation_year} graduation.")
             elif vacancy.qualification_cutoff_date is not None:
                 if vacancy.qualification_cutoff_date >= expected_grad:
                     potentially_eligible = True

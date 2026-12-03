@@ -73,12 +73,15 @@ _CLOSING_DATE = re.compile(
 )
 _QUAL_CUTOFF = re.compile(
     r"(?:essential\s+qualification\s+as\s+on|crucial\s+date(?:\s+for\s+(?:eligibility|qualification))?|"
-    r"must\s+possess[^\n]{0,40}on\s+or\s+before)\s*[:\-]?\s*([^\n]{6,60})",
+    r"must\s+possess[^\n]{0,40}on\s+or\s+before|"
+    r"submit\s+(?:the\s+|their\s+)?degree(?:\s*/\s*provisional\s+degree)?\s+certificate\s+on\s+or\s+before|"
+    r"provisional\s+degree\s+certificate\s+on\s+or\s+before)\s*[:\-]?\s*([^\n]{6,60})",
     re.I,
 )
 _FINAL_YEAR_OK = re.compile(
     r"\b(final\s+year\s+(?:students?|candidates?)\s+(?:are\s+)?(?:eligible|can\s+apply|may\s+apply)|"
-    r"appearing\s+(?:in|for)\s+(?:the\s+)?final\s+(?:year|semester)|awaiting\s+(?:final\s+)?results?)\b",
+    r"(?:appearing|appeared)\s+(?:in|for)\s+(?:their\s+|the\s+)?final\s+(?:year|semester)|"
+    r"final\s+year\s+appearing|awaiting\s+(?:final\s+)?results?)\b",
     re.I,
 )
 _FINAL_YEAR_NO = re.compile(
@@ -96,20 +99,30 @@ _DEGREE_KEYWORDS: list[tuple[re.Pattern[str], QualificationLevel, str]] = [
     (re.compile(r"\bm\.?\s*tech\b|\bm\.?\s*e\.?\b", re.I), QualificationLevel.MTECH, "M.Tech / M.E."),
     (re.compile(r"\bmca\b", re.I), QualificationLevel.MCA, "MCA"),
     (re.compile(r"\bb\.?\s*tech\b", re.I), QualificationLevel.BTECH, "B.Tech"),
-    (re.compile(r"\bb\.?\s*e\.?\b", re.I), QualificationLevel.BE, "B.E."),
+    (re.compile(r"\bb\.?\s*e\.?\b|\b(?:graduate\s+engineers?|engineering\s+graduates?)\b", re.I), QualificationLevel.BE, "B.E. / B.Tech"),
     (re.compile(r"\bbca\b", re.I), QualificationLevel.BCA, "BCA"),
     (re.compile(r"\bb\.?\s*sc\b", re.I), QualificationLevel.BSC, "B.Sc"),
     (re.compile(r"\bany\s+graduat|\bgraduation\b|\bbachelor'?s\s+degree\b", re.I), QualificationLevel.ANY_GRADUATE, "Graduate"),
     (re.compile(r"\bdiploma\b", re.I), QualificationLevel.DIPLOMA, "Diploma"),
     (re.compile(r"\b12th\b|\b10\+2\b|\bintermediate\b|\bhsc\b|\bsenior\s+secondary\b", re.I), QualificationLevel.TWELFTH, "12th / Intermediate"),
-    (re.compile(r"\b10th\b|\bmatriculation\b|\bssc\b", re.I), QualificationLevel.TENTH, "10th / SSC"),
+    (re.compile(r"\b10th\b|\bmatriculation\b|\b10th\s+pass\b", re.I), QualificationLevel.TENTH, "10th / Matriculation"),
 ]
 
-_BRANCH_RE = re.compile(
-    r"\b(computer\s+science(?:\s*(?:&|and)\s*engineering)?|cse|information\s+technology|\bit\b|"
-    r"electronics\s*(?:&|and)\s*communication|ece|artificial\s+intelligence|data\s+science)\b",
+_DOB_MATRIC_NOISE = re.compile(
+    r"(date\s+of\s+birth|dob|age\s+proof|testimonials|certificate|name\s+and\s+date|verification|declared)",
     re.I,
 )
+_DIPLOMA_CGPA_NOISE = re.compile(
+    r"(degree\s*/\s*diploma|cgpa|ogpa|dgpa|conversion|percentage|equivalent)",
+    re.I,
+)
+
+_BRANCH_NAME_RE = re.compile(
+    r"\b(computer\s+science(?:\s*(?:&|and)\s*engineering)?|information\s+technology|"
+    r"electronics\s*(?:&|and)\s*communication|artificial\s+intelligence|data\s+science)\b",
+    re.I,
+)
+_BRANCH_ACRONYM_RE = re.compile(r"\b(CSE|IT|ECE|CS)\b")
 
 
 def extract_text_from_pdf_bytes(pdf_bytes: bytes) -> tuple[str, bool]:
@@ -202,17 +215,40 @@ def parse_notification_fields(text: str) -> dict:
 
     quals: list[str] = []
     min_qual: QualificationLevel | None = None
-    # Collect mentioned qualifications; pick lowest eligible tier if multiple (e.g., 12th OR Graduate)
     found_levels: list[QualificationLevel] = []
+
+    def _valid_qual_match(level: QualificationLevel, m: re.Match[str]) -> bool:
+        win = text[max(0, m.start() - 90) : min(len(text), m.end() + 90)]
+        if level == QualificationLevel.TENTH and _DOB_MATRIC_NOISE.search(win):
+            return False
+        if level == QualificationLevel.DIPLOMA and _DIPLOMA_CGPA_NOISE.search(win):
+            return False
+        return True
+
     for pat, level, label in _DEGREE_KEYWORDS:
-        if pat.search(text):
+        if any(_valid_qual_match(level, m) for m in pat.finditer(text)):
             if label not in quals:
                 quals.append(label)
-            found_levels.append(level)
+            if level not in found_levels:
+                found_levels.append(level)
+
+    # Do not let incidental 10th/12th/diploma mentions downgrade a primary engineering/grad post
+    primary_header = text[:2200]
+    has_primary_eng_or_grad = any(
+        lvl in found_levels
+        for lvl in (QualificationLevel.BTECH, QualificationLevel.BE, QualificationLevel.ANY_GRADUATE)
+    ) and bool(
+        re.search(
+            r"\b(b\.?\s*e\.?|b\.?\s*tech|graduate\s+engineers?|engineering\s+graduates?|"
+            r"bachelor'?s\s+degree|scientist|engineer\s+trainee)\b",
+            primary_header,
+            re.I,
+        )
+    )
+
     if quals:
         out["educational_qualifications"] = quals
         out["required_degree"] = ", ".join(quals[:3])
-        # Ordered lowest -> highest so min_qualification reflects minimum entry bar
         rank = [
             QualificationLevel.TENTH,
             QualificationLevel.TWELFTH,
@@ -226,17 +262,22 @@ def parse_notification_fields(text: str) -> dict:
             QualificationLevel.MTECH,
         ]
         for lvl in rank:
-            if lvl in found_levels:
-                min_qual = lvl
-                break
+            if lvl not in found_levels:
+                continue
+            if has_primary_eng_or_grad and lvl in (QualificationLevel.TENTH, QualificationLevel.TWELFTH, QualificationLevel.DIPLOMA):
+                # Only treat 10th/12th/Diploma as min bar if no higher degree is the primary entry bar
+                continue
+            min_qual = lvl
+            break
         if min_qual:
             out["min_qualification"] = min_qual
 
-    branches = []
-    for bm in _BRANCH_RE.finditer(text):
-        val = " ".join(bm.group(1).split())
-        if val.lower() not in [b.lower() for b in branches]:
-            branches.append(val)
+    branches: list[str] = []
+    for pat in (_BRANCH_NAME_RE, _BRANCH_ACRONYM_RE):
+        for bm in pat.finditer(text):
+            val = " ".join(bm.group(1).split())
+            if val.lower() not in [b.lower() for b in branches]:
+                branches.append(val)
     if branches:
         out["required_specialization"] = ", ".join(branches[:4])
 

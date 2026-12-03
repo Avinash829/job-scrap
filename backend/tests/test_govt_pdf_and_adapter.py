@@ -110,3 +110,33 @@ def test_adapter_extract_notice_links():
     assert notices[0].pdf_url == "https://www.isro.gov.in/media_isro/pdf/icrb_2026.pdf"
     assert notices[0].sector == GovtSector.IT_CS
     assert notices[0].is_technical is True
+
+
+def test_matriculation_dob_and_pronoun_it_not_misclassified():
+    text = (
+        "RAC invites online applications from graduate engineers for Scientist 'B' in "
+        "Computer Science and Engineering. Mention it carefully when submitting. "
+        "Wherever CGPA in a degree / diploma is awarded, conversion applies. "
+        "Candidates must submit Date of Birth (Matriculation certificate) on verification."
+    )
+    fields = parse_notification_fields(text)
+    assert fields["min_qualification"] == QualificationLevel.BE
+    assert "it" not in (fields.get("required_specialization") or "").lower().split(", ")
+
+
+
+def test_dob_matriculation_and_lowercase_it_not_misclassified():
+    text = (
+        "RAC invites online applications from graduate engineers for Scientist 'B' in DRDO.\n"
+        "Candidates who have appeared in their final semester examinations may apply and "
+        "submit the degree/provisional degree certificate on or before 31 Jul 2026.\n"
+        "Note: When it is required, submit attested certificates regarding Date of Birth (Matriculation / 10th).\n"
+        "Wherever CGPA in a degree / diploma is awarded, conversion formula applies.\n"
+        "Disciplines: Computer Science and Engineering.\n"
+    )
+    fields = parse_notification_fields(text)
+    assert fields["min_qualification"] == QualificationLevel.BE
+    assert fields["final_year_eligible"] is True
+    assert fields["qualification_cutoff_date"].year == 2026
+    assert "it" not in (fields.get("required_specialization") or "").lower().split(", ")
+
