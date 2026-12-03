@@ -194,69 +194,92 @@ export default function App() {
   );
 
   return (
-    <div className="flex h-[100dvh] flex-col bg-zinc-950">
-      <header className="shrink-0 border-b border-zinc-800/80 bg-zinc-950/95 px-4 py-3 backdrop-blur sm:px-5">
-        <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
-          <div className="flex min-w-0 flex-wrap items-center gap-x-4 gap-y-2">
-            <h1 className="font-mono text-sm font-semibold tracking-tight text-zinc-100">jobscrap</h1>
+    <div className="flex h-[100dvh] flex-col bg-zinc-950 text-zinc-100">
+      <header className="shrink-0 border-b border-zinc-800/80 bg-zinc-950/90 px-3.5 py-2.5 backdrop-blur-md sm:px-5 sm:py-3">
+        <div className="mx-auto flex max-w-[1600px] flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
+          <div className="flex min-w-0 items-center justify-between gap-2 sm:justify-start sm:gap-4">
+            <div className="flex min-w-0 items-center gap-2.5 sm:gap-4">
+              <div className="flex items-center gap-2">
+                <span className="h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.75)]" />
+                <h1 className="font-mono text-sm font-semibold tracking-tight text-zinc-100">
+                  jobscrap
+                </h1>
+              </div>
 
-            <nav className="inline-flex rounded-lg border border-zinc-800 bg-zinc-900 p-0.5" aria-label="Search Panels">
-              <button
-                type="button"
-                aria-pressed={activePanel === "tech"}
-                onClick={() => switchPanel("tech")}
-                className={`rounded-md px-3 py-1 text-xs font-medium transition ${
-                  activePanel === "tech"
-                    ? "bg-zinc-100 text-zinc-900"
-                    : "text-zinc-400 hover:text-zinc-200"
-                }`}
+              <nav
+                className="inline-flex rounded-xl border border-zinc-800/90 bg-zinc-900/90 p-0.5 shadow-inner"
+                aria-label="Search Panels"
               >
-                Tech Jobs
-              </button>
-              <button
-                type="button"
-                aria-pressed={activePanel === "govt"}
-                onClick={() => switchPanel("govt")}
-                className={`rounded-md px-3 py-1 text-xs font-medium transition ${
-                  activePanel === "govt"
-                    ? "bg-emerald-500 text-zinc-950 font-semibold"
-                    : "text-zinc-400 hover:text-zinc-200"
-                }`}
-              >
-                Govt Jobs (India)
-              </button>
-            </nav>
+                <button
+                  type="button"
+                  aria-pressed={activePanel === "tech"}
+                  onClick={() => switchPanel("tech")}
+                  className={`rounded-lg px-2.5 py-1 text-xs font-medium transition sm:px-3 sm:py-1.5 ${
+                    activePanel === "tech"
+                      ? "bg-zinc-100 text-zinc-950 shadow-sm"
+                      : "text-zinc-400 hover:text-zinc-200"
+                  }`}
+                >
+                  Tech Jobs
+                </button>
+                <button
+                  type="button"
+                  aria-pressed={activePanel === "govt"}
+                  onClick={() => switchPanel("govt")}
+                  className={`rounded-lg px-2.5 py-1 text-xs font-medium transition sm:px-3 sm:py-1.5 ${
+                    activePanel === "govt"
+                      ? "bg-emerald-500 font-semibold text-zinc-950 shadow-sm"
+                      : "text-zinc-400 hover:text-zinc-200"
+                  }`}
+                >
+                  Govt Jobs (India)
+                </button>
+              </nav>
+            </div>
 
             {activePanel === "tech" && (
-              <p className="flex flex-wrap items-center gap-x-3 text-xs text-zinc-500">
-                <span>
-                  <span className="font-mono text-zinc-300">{stats.total}</span> matches
+              <p className="hidden flex-wrap items-center gap-x-2.5 text-xs text-zinc-500 lg:flex">
+                <span className="rounded-md bg-zinc-900/80 px-2 py-0.5 ring-1 ring-inset ring-zinc-800">
+                  <span className="font-mono font-medium text-zinc-200">{stats.total}</span> matches
                 </span>
-                <span>
-                  <span className="font-mono text-violet-300">{stats.internships}</span> internships
+                <span className="rounded-md bg-violet-500/10 px-2 py-0.5 text-violet-300 ring-1 ring-inset ring-violet-500/20">
+                  <span className="font-mono font-medium">{stats.internships}</span> internships
                 </span>
-                {data.generatedAt && <span className="hidden sm:inline">updated {relativeTime(data.generatedAt)}</span>}
+                {data.generatedAt && (
+                  <span className="text-zinc-500">updated {relativeTime(data.generatedAt)}</span>
+                )}
               </p>
             )}
           </div>
 
           {activePanel === "tech" && (
-            <div className="-mx-4 flex items-center gap-1.5 overflow-x-auto px-4 pb-0.5 sm:mx-0 sm:px-0">
-              {SORTS.map(([value, label]) => (
-                <button
-                  key={value}
-                  type="button"
-                  aria-pressed={filters.order_by === value}
-                  onClick={() => patch({ order_by: value })}
-                  className={`shrink-0 whitespace-nowrap rounded-lg px-3 py-1.5 text-xs font-medium ring-1 ring-inset transition ${
-                    filters.order_by === value
-                      ? "bg-zinc-100 text-zinc-900 ring-zinc-100"
-                      : "bg-zinc-900 text-zinc-400 ring-zinc-800 hover:text-zinc-200"
-                  }`}
-                >
-                  {label}
-                </button>
-              ))}
+            <div className="flex items-center justify-between gap-2 sm:justify-end">
+              <p className="flex shrink-0 items-center gap-2 text-[11px] text-zinc-500 lg:hidden">
+                <span>
+                  <span className="font-mono text-zinc-200">{stats.total}</span> jobs
+                </span>
+                <span className="text-zinc-700">·</span>
+                <span>
+                  <span className="font-mono text-violet-300">{stats.internships}</span> intern
+                </span>
+              </p>
+              <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5 sm:pb-0">
+                {SORTS.map(([value, label]) => (
+                  <button
+                    key={value}
+                    type="button"
+                    aria-pressed={filters.order_by === value}
+                    onClick={() => patch({ order_by: value })}
+                    className={`shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1.5 text-xs font-medium ring-1 ring-inset transition sm:px-3 ${
+                      filters.order_by === value
+                        ? "bg-zinc-100 text-zinc-900 ring-zinc-100"
+                        : "bg-zinc-900/80 text-zinc-400 ring-zinc-800 hover:bg-zinc-800 hover:text-zinc-200"
+                    }`}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </div>
             </div>
           )}
         </div>
@@ -266,24 +289,27 @@ export default function App() {
         <GovtPortal />
       ) : (
         <>
-          <div className="grid min-h-0 flex-1 grid-cols-1 md:grid-cols-[256px_1fr]">
+          <div className="grid min-h-0 flex-1 grid-cols-1 md:grid-cols-[264px_1fr] lg:grid-cols-[276px_1fr]">
         <div className="hidden min-h-0 md:block">{panel(null)}</div>
 
         <FilterSheet open={sheetOpen} onClose={() => setSheetOpen(false)} count={visible.length}>
           {panel(() => setSheetOpen(false))}
         </FilterSheet>
 
-        <main ref={resultsRef} className="min-h-0 overflow-y-auto px-3 pb-24 pt-3 sm:px-4 sm:pb-6 sm:pt-4">
-          <div className="mb-3 md:hidden">
-            <input
-              type="search"
-              value={filters.q}
-              onChange={(e) => patch({ q: e.target.value })}
-              placeholder="Search role, company or city"
-              aria-label="Search role, company or city"
-              className="w-full rounded-xl border border-zinc-800 bg-zinc-900 px-3.5 py-3 text-base text-zinc-100 placeholder-zinc-600 outline-none focus:border-zinc-600"
-            />
-          </div>
+        <main ref={resultsRef} className="min-h-0 overflow-y-auto px-3.5 pb-24 pt-3 sm:px-5 sm:pb-8 sm:pt-4">
+          <div className="mx-auto max-w-5xl">
+            <div className="mb-3 md:hidden">
+              <div className="relative">
+                <input
+                  type="search"
+                  value={filters.q}
+                  onChange={(e) => patch({ q: e.target.value })}
+                  placeholder="Search role, company or city..."
+                  aria-label="Search role, company or city"
+                  className="w-full rounded-xl border border-zinc-800 bg-zinc-900/90 px-3.5 py-2.5 text-base text-zinc-100 placeholder-zinc-500 outline-none focus:border-emerald-500/50"
+                />
+              </div>
+            </div>
 
           <div className="mb-3 flex items-center justify-between gap-3">
             <p className="text-xs text-zinc-500">
@@ -336,6 +362,7 @@ export default function App() {
               <Pager page={current} pages={pages} onPage={goToPage} />
             </div>
           )}
+          </div>
         </main>
       </div>
 

@@ -34,7 +34,7 @@ function ChipGroup({ options, selected, onToggle }) {
                         type="button"
                         aria-pressed={active}
                         onClick={() => onToggle(value)}
-                        className={`rounded-md px-2 py-1 text-xs font-medium ring-1 ring-inset transition ${
+                        className={`rounded-lg px-2.5 py-1.5 text-xs font-medium ring-1 ring-inset transition md:px-2 md:py-1 ${
                             active
                                 ? "bg-emerald-500/15 text-emerald-200 ring-emerald-500/40"
                                 : "bg-zinc-900 text-zinc-400 ring-zinc-800 hover:bg-zinc-800 hover:text-zinc-200"
@@ -73,7 +73,7 @@ export default function GovtFilterPanel({
     };
 
     const inputCls =
-        "w-full rounded-lg border border-zinc-800 bg-zinc-900 px-2.5 py-1.5 text-xs text-zinc-100 placeholder-zinc-600 outline-none focus:border-zinc-600";
+        "w-full rounded-lg border border-zinc-800 bg-zinc-900 px-3 py-2 text-base text-zinc-100 placeholder-zinc-600 outline-none focus:border-emerald-500/50 md:px-2.5 md:py-1.5 md:text-xs";
 
     return (
         <aside
@@ -81,7 +81,11 @@ export default function GovtFilterPanel({
                 onClose ? "" : "h-full overflow-y-auto border-r border-zinc-800/80"
             }`}
         >
-            <div className="flex items-center justify-between border-b border-zinc-800/80 px-4 py-3">
+            <div
+                className={`flex items-center justify-between border-b border-zinc-800/80 px-4 py-3 ${
+                    onClose ? "sticky top-0 z-10 bg-zinc-950/95 backdrop-blur" : ""
+                }`}
+            >
                 <span className="text-sm font-semibold text-zinc-100">
                     Govt Filters
                     {activeCount > 0 && (
@@ -90,11 +94,11 @@ export default function GovtFilterPanel({
                         </span>
                     )}
                 </span>
-                <div className="flex items-center gap-2">
+                <div className="flex items-center gap-1.5">
                     <button
                         type="button"
                         onClick={onReset}
-                        className="text-xs text-zinc-400 hover:text-zinc-200"
+                        className="rounded-md px-2 py-1.5 text-xs text-zinc-400 hover:text-zinc-200 md:px-0 md:py-0 md:text-[11px]"
                     >
                         Reset
                     </button>
@@ -102,26 +106,31 @@ export default function GovtFilterPanel({
                         <button
                             type="button"
                             onClick={onClose}
-                            className="rounded px-2 py-1 text-xs text-zinc-400 hover:bg-zinc-800"
+                            aria-label="Close filters"
+                            className="rounded-md p-2 text-zinc-400 hover:bg-zinc-800 hover:text-zinc-200"
                         >
-                            Done
+                            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" className="h-4 w-4">
+                                <path d="M4.3 4.3a1 1 0 0 1 1.4 0L10 8.6l4.3-4.3a1 1 0 1 1 1.4 1.4L11.4 10l4.3 4.3a1 1 0 0 1-1.4 1.4L10 11.4l-4.3 4.3a1 1 0 0 1-1.4-1.4L8.6 10 4.3 5.7a1 1 0 0 1 0-1.4Z" />
+                            </svg>
                         </button>
                     )}
                 </div>
             </div>
 
-            <Section title="Search">
-                <input
-                    type="search"
-                    value={filters.q}
-                    onChange={(e) => patch({ q: e.target.value })}
-                    placeholder="Title, org, advt no., branch..."
-                    className={inputCls}
-                />
-            </Section>
+            {!onClose && (
+                <Section title="Search">
+                    <input
+                        type="search"
+                        value={filters.q}
+                        onChange={(e) => patch({ q: e.target.value })}
+                        placeholder="Title, org, advt no., branch..."
+                        className={inputCls}
+                    />
+                </Section>
+            )}
 
             <Section title="My Eligibility Check (Optional)">
-                <label className="flex cursor-pointer items-start gap-2 text-xs text-zinc-200">
+                <label className="flex cursor-pointer items-start gap-2.5 py-1 text-xs text-zinc-200">
                     <input
                         type="checkbox"
                         checked={visitorElig.enabled}
@@ -132,18 +141,18 @@ export default function GovtFilterPanel({
                                 patch({ eligibility: [] });
                             }
                         }}
-                        className="mt-0.5 h-3.5 w-3.5 accent-emerald-500"
+                        className="mt-0.5 h-4 w-4 shrink-0 accent-emerald-500 md:h-3.5 md:w-3.5"
                     />
                     <span>
-                        Check my eligibility
-                        <span className="block text-[11px] text-zinc-500">
+                        <span className="font-medium text-zinc-100">Check my eligibility</span>
+                        <span className="mt-0.5 block text-[11px] text-zinc-500">
                             Evaluates notices against your chosen education, branch &amp; age.
                         </span>
                     </span>
                 </label>
 
                 {visitorElig.enabled && (
-                    <div className="mt-2.5 space-y-2 rounded-lg border border-zinc-800 bg-zinc-900/50 p-2.5">
+                    <div className="mt-2.5 space-y-2 rounded-xl border border-emerald-500/25 bg-emerald-500/[0.04] p-2.5">
                         <select
                             value={visitorElig.qualification_mode}
                             onChange={(e) =>
@@ -244,7 +253,7 @@ export default function GovtFilterPanel({
                             key={lbl}
                             type="button"
                             onClick={() => patch({ technical_only: val })}
-                            className={`rounded-md px-2 py-1 text-xs font-medium ring-1 ring-inset ${
+                            className={`rounded-lg px-2.5 py-1.5 text-xs font-medium ring-1 ring-inset transition md:px-2 md:py-1 ${
                                 filters.technical_only === val
                                     ? "bg-zinc-100 text-zinc-900 ring-zinc-100"
                                     : "bg-zinc-900 text-zinc-400 ring-zinc-800 hover:text-zinc-200"
@@ -340,21 +349,21 @@ export default function GovtFilterPanel({
             </Section>
 
             <Section title="Personal Tracking">
-                <label className="flex cursor-pointer items-center gap-2 py-1 text-xs text-zinc-300">
+                <label className="flex cursor-pointer items-center gap-2.5 py-1.5 text-sm text-zinc-300 md:py-1 md:text-xs">
                     <input
                         type="checkbox"
                         checked={filters.saved_only}
                         onChange={(e) => patch({ saved_only: e.target.checked })}
-                        className="h-3.5 w-3.5 accent-emerald-500"
+                        className="h-4 w-4 accent-emerald-500 md:h-3.5 md:w-3.5"
                     />
                     Saved only ({savedCount})
                 </label>
-                <label className="flex cursor-pointer items-center gap-2 py-1 text-xs text-zinc-300">
+                <label className="flex cursor-pointer items-center gap-2.5 py-1.5 text-sm text-zinc-300 md:py-1 md:text-xs">
                     <input
                         type="checkbox"
                         checked={filters.hide_not_interested}
                         onChange={(e) => patch({ hide_not_interested: e.target.checked })}
-                        className="h-3.5 w-3.5 accent-emerald-500"
+                        className="h-4 w-4 accent-emerald-500 md:h-3.5 md:w-3.5"
                     />
                     Hide not interested
                 </label>

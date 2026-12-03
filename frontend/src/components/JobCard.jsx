@@ -77,7 +77,7 @@ function IconButton({ active, onClick, label, activeLabel, className = "" }) {
       onClick={onClick}
       aria-pressed={active}
       title={active ? activeLabel : label}
-      className={`shrink-0 rounded-lg px-2.5 py-1.5 text-xs font-medium ring-1 ring-inset transition ${className}`}
+      className={`shrink-0 rounded-lg px-2.5 py-2 text-xs font-medium ring-1 ring-inset transition sm:py-1.5 ${className}`}
     >
       {active ? activeLabel : label}
     </button>
@@ -91,8 +91,8 @@ export default function JobCard({ job, lastVisit, saved, applied, onSave, onAppl
 
   return (
     <article
-      className={`group rounded-xl border bg-zinc-900/40 p-3.5 transition hover:border-zinc-700 hover:bg-zinc-900/70 sm:p-4 ${
-        applied ? "border-zinc-800/60 opacity-60" : "border-zinc-800"
+      className={`group rounded-2xl border bg-zinc-900/45 p-3.5 transition-all hover:border-zinc-700/90 hover:bg-zinc-900/75 sm:p-4 ${
+        applied ? "border-zinc-800/50 opacity-60" : "border-zinc-800/80"
       }`}
     >
       <div className="flex items-start justify-between gap-3">
@@ -101,17 +101,17 @@ export default function JobCard({ job, lastVisit, saved, applied, onSave, onAppl
             href={job.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="line-clamp-2 break-words font-medium text-zinc-100 hover:text-white hover:underline"
+            className="line-clamp-2 break-words text-[15px] font-semibold leading-snug text-zinc-100 transition-colors hover:text-emerald-300"
             title={job.title}
           >
             {job.title}
           </a>
-          <div className="mt-1 flex min-w-0 flex-wrap items-center gap-x-2 text-sm text-zinc-400">
-            <span className="truncate font-medium text-zinc-300">{job.company}</span>
+          <div className="mt-1 flex min-w-0 flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-zinc-400 sm:text-sm">
+            <span className="truncate font-medium text-zinc-200">{job.company}</span>
             {job.location_raw && (
               <>
                 <span className="text-zinc-700" aria-hidden="true">•</span>
-                <span className="min-w-0 truncate">{job.location_raw}</span>
+                <span className="min-w-0 truncate text-zinc-400">{job.location_raw}</span>
               </>
             )}
           </div>
@@ -134,7 +134,7 @@ export default function JobCard({ job, lastVisit, saved, applied, onSave, onAppl
         })()}
       </div>
 
-      <div className="mt-3 flex items-center justify-between gap-2">
+      <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2.5 border-t border-zinc-800/60 pt-3">
         <span className="min-w-0 truncate text-xs text-zinc-500">{ageLabel(job)}</span>
         <div className="flex shrink-0 items-center gap-1.5">
           <IconButton
@@ -144,7 +144,7 @@ export default function JobCard({ job, lastVisit, saved, applied, onSave, onAppl
             activeLabel="★ Saved"
             className={saved
               ? "bg-amber-500/15 text-amber-200 ring-amber-500/30"
-              : "bg-zinc-900 text-zinc-400 ring-zinc-800 hover:text-zinc-200"}
+              : "bg-zinc-900 text-zinc-400 ring-zinc-800 hover:bg-zinc-800 hover:text-zinc-200"}
           />
           <IconButton
             active={applied}
@@ -153,13 +153,13 @@ export default function JobCard({ job, lastVisit, saved, applied, onSave, onAppl
             activeLabel="✓ Applied"
             className={applied
               ? "bg-emerald-500/15 text-emerald-200 ring-emerald-500/30"
-              : "bg-zinc-900 text-zinc-400 ring-zinc-800 hover:text-zinc-200"}
+              : "bg-zinc-900 text-zinc-400 ring-zinc-800 hover:bg-zinc-800 hover:text-zinc-200"}
           />
           <a
             href={job.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="shrink-0 rounded-lg bg-zinc-100 px-3 py-1.5 text-xs font-semibold text-zinc-900 transition hover:bg-white"
+            className="shrink-0 rounded-lg bg-zinc-100 px-3 py-2 text-xs font-semibold text-zinc-900 transition hover:bg-white sm:py-1.5"
           >
             Apply →
           </a>

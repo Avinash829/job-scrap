@@ -176,7 +176,7 @@ export default function FilterPanel({
             value={filters.q}
             onChange={(e) => patch({ q: e.target.value })}
             placeholder="e.g. frontend intern, react, Swiggy…"
-            className="w-full rounded-lg border border-zinc-800 bg-zinc-900 px-2.5 py-2 text-sm text-zinc-100 placeholder-zinc-600 outline-none focus:border-zinc-600"
+            className="w-full rounded-lg border border-zinc-800 bg-zinc-900 px-3 py-2 text-base text-zinc-100 placeholder-zinc-600 outline-none focus:border-emerald-500/50 md:text-sm"
           />
         </Section>
       )}

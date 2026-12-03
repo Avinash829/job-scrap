@@ -6,12 +6,32 @@
   color-scheme: dark;
 }
 
+html,
 body {
-  @apply bg-zinc-950 text-zinc-200 antialiased;
+  @apply bg-zinc-950 text-zinc-200 antialiased selection:bg-emerald-500/25 selection:text-emerald-100;
+  overscroll-behavior-y: contain;
 }
 
-/* thin scrollbars so dense lists don't feel heavy */
-::-webkit-scrollbar { width: 10px; height: 10px; }
-::-webkit-scrollbar-track { @apply bg-zinc-950; }
-::-webkit-scrollbar-thumb { @apply bg-zinc-800 rounded-full; }
-::-webkit-scrollbar-thumb:hover { @apply bg-zinc-700; }
+/* Crisp subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply rounded-full bg-zinc-800/90;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-zinc-700;
+}
+
+/* Hide scrollbars cleanly on horizontal mobile strips */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
