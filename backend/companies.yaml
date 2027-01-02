@@ -2414,8 +2414,33 @@ greenhouse:
   - slug: yuma
     tier: 2
     note: 1 jobs
+  - slug: oportun
+    tier: 2
+    name: Oportun
+    note: vc careers page · India 8, intern 0
+    website: https://oportun.com
+  - slug: qualtrics
+    tier: 2
+    name: Qualtrics
+    note: vc careers page · India 1, intern 0
+    website: vc-board:qualtrics
+  - slug: lookout
+    tier: 2
+    name: Lookout
+    note: vc careers page · India 1, intern 0
+    website: vc-board:lookout
+  - slug: pindropsecurity
+    tier: 2
+    name: Pindrop Security
+    note: vc careers page · India 0, intern 0
+    website: https://pindrop.com
+  - slug: 67streetdental
+    tier: 2
+    note: 2 jobs
+  - slug: tinfoil
+    tier: 2
+    note: 3 jobs
   candidates:
-  - 67streetdental
   - adjacentservices
   - ethicinvesting
   - figment
@@ -2463,6 +2488,7 @@ greenhouse:
   - adentris
   - adialante
   - adyn
+  - ae-dyn
   - aemon
   - afriex
   - afriexapp
@@ -2500,6 +2526,7 @@ greenhouse:
   - akutehealth
   - alaan
   - alder
+  - aldro
   - alemhealth
   - aleph
   - alex
@@ -2527,6 +2554,7 @@ greenhouse:
   - ambientai
   - amboras
   - ambral
+  - anakin
   - anara
   - andco
   - andromeda-surgical
@@ -2551,6 +2579,8 @@ greenhouse:
   - apollo-io
   - apollofirst
   - apollographql
+  - applied-electrodynamics-inc
+  - appliedelectrodynamicsinc
   - apprentice-health
   - apprenticehealth
   - aptdeco
@@ -2562,6 +2592,9 @@ greenhouse:
   - aragorn-ai
   - aragornai
   - aravolta
+  - archean
+  - archean-sciences
+  - archeansciences
   - archform
   - archilabs
   - archon
@@ -2591,9 +2624,11 @@ greenhouse:
   - arva-ai
   - arvaai
   - arzana
+  - asakana
   - asendia
   - asendia-ai
   - asendiaai
+  - aseon
   - aseon-labs
   - aseonlabs
   - asha
@@ -2625,6 +2660,7 @@ greenhouse:
   - atlas
   - atlas-3
   - atlascard
+  - atlia
   - atlog
   - atob
   - atomic
@@ -2664,10 +2700,12 @@ greenhouse:
   - avallonai
   - avent
   - aventindustrial
+  - averyiq
   - aviaryai
   - aviator
   - avoca
   - avora
+  - axal
   - axel-travel
   - axeltravel
   - axle-health
@@ -2687,6 +2725,12 @@ greenhouse:
   - be-go
   - beacons
   - becomeautonomous
+  - beesafe
+  - beesafe-ai
+  - beesafeai
+  - before
+  - before-health
+  - beforehealth
   - beglaubigt
   - beglaubigtde
   - bego
@@ -2694,6 +2738,7 @@ greenhouse:
   - belvo
   - bemlo
   - benepass
+  - beparallel
   - berry
   - berryai
   - besimple
@@ -2736,6 +2781,7 @@ greenhouse:
   - bluejay
   - bluelight
   - blueonion
+  - bluumbio
   - boldvoice
   - bolna
   - bolna-ai
@@ -2791,6 +2837,7 @@ greenhouse:
   - business
   - businessonbot
   - bymason
+  - cactus
   - cair-health
   - cairhealth
   - callab
@@ -2826,6 +2873,7 @@ greenhouse:
   - cardinalgray
   - careforce
   - careswift
+  - carewithcova
   - cargo
   - carma
   - cartage
@@ -2834,6 +2882,7 @@ greenhouse:
   - cascadespace
   - cascading
   - casco
+  - casehelp
   - cashfree
   - cashfree-payments
   - cashfreepayments
@@ -2910,6 +2959,7 @@ greenhouse:
   - collectly
   - collectpure
   - collectwise
+  - colony
   - coloop
   - comena
   - commodityai
@@ -2933,6 +2983,10 @@ greenhouse:
   - confidentai
   - confido
   - confidotech
+  - constant
+  - constellation
+  - constellation-space
+  - constellationspace
   - consus
   - conta-simples
   - contasimples
@@ -2957,6 +3011,8 @@ greenhouse:
   - coris
   - corvera
   - cosine
+  - cosmic-robotics
+  - cosmicrobotics
   - cotera
   - cotool
   - coulomb
@@ -3059,6 +3115,7 @@ greenhouse:
   - directshifts
   - discovered-materials
   - discoveredmaterials
+  - distr
   - ditto
   - dittowords
   - docura-health
@@ -3157,7 +3214,11 @@ greenhouse:
   - eventual
   - every
   - evidence
+  - exin-therapeutics
+  - exintherapeutics
   - exonic
+  - experiential-labs
+  - experientiallabs
   - explorex
   - eze
   - ezeit
@@ -3175,6 +3236,8 @@ greenhouse:
   - fieldguide
   - fifth-door
   - fifthdoor
+  - financial-datasets
+  - financialdatasets
   - finch
   - finku
   - finn
@@ -3211,6 +3274,8 @@ greenhouse:
   - flockjay
   - flocksafety
   - floot
+  - florin
+  - flowmingo
   - flowscope
   - flowtel
   - flutterflow
@@ -3237,6 +3302,9 @@ greenhouse:
   - freya
   - freyavoice
   - front
+  - frontier
+  - frontier-computing
+  - frontiercomputing
   - frontpage
   - function-of-beauty
   - functionofbeauty
@@ -3271,6 +3339,7 @@ greenhouse:
   - getburnt
   - getcargo
   - getcoach
+  - getconduit
   - getcrux
   - getdailyagape
   - getdexter
@@ -3300,6 +3369,7 @@ greenhouse:
   - getthera
   - getunbound
   - getzep
+  - getzorba
   - getzuma
   - ghosteye
   - giga
@@ -3309,6 +3379,7 @@ greenhouse:
   - glass
   - glass-health
   - glasshealth
+  - glasskube
   - glen
   - glimpse
   - glimpse-2
@@ -3325,6 +3396,7 @@ greenhouse:
   - gojiberry
   - gojiberry-ai
   - gojiberryai
+  - gojinko
   - goldbelly
   - golinks
   - goodfin
@@ -3337,6 +3409,7 @@ greenhouse:
   - govdash
   - goveagle
   - governgpt
+  - gradon
   - great-question
   - greatquestion
   - greenboard
@@ -3368,6 +3441,7 @@ greenhouse:
   - happl
   - happyrobot
   - harbera
+  - harnessrouter
   - harper
   - harperinsure
   - haven-2
@@ -3521,6 +3595,7 @@ greenhouse:
   - jetlenses
   - jiga
   - jinba
+  - jinko
   - jitx
   - joinattain
   - joincandidhealth
@@ -3546,6 +3621,9 @@ greenhouse:
   - kabilah
   - kaipod-learning
   - kaipodlearning
+  - kairox-systems
+  - kairoxsys
+  - kairoxsystems
   - kaizen
   - kaizenautomation
   - kalam-labs
@@ -3571,6 +3649,7 @@ greenhouse:
   - kinoai
   - kinro
   - kinter
+  - kita
   - kivo-health
   - kivohealth
   - klaimee
@@ -3634,6 +3713,7 @@ greenhouse:
   - letter
   - letter-ai
   - letterai
+  - letterdrop
   - lfcarry
   - lightberry
   - lightdash
@@ -3663,6 +3743,7 @@ greenhouse:
   - logical
   - loombotic
   - loopfour
+  - loops
   - lootrush
   - lua-global-inc
   - luaglobalinc
@@ -3696,6 +3777,8 @@ greenhouse:
   - malamahealth
   - mangodesk
   - manicule
+  - mantle-machines
+  - mantlemachines
   - manufact
   - manufacturingintelligence
   - marble
@@ -3712,6 +3795,7 @@ greenhouse:
   - maven-bio
   - mavenbio
   - may-mobility
+  - mayter
   - maywood
   - maywoodai
   - mbodi
@@ -3765,6 +3849,8 @@ greenhouse:
   - mixrank
   - miyagi-labs
   - miyagilabs
+  - mobius-materials
+  - mobiusmaterials
   - mochacare
   - mochi
   - moda
@@ -3793,6 +3879,7 @@ greenhouse:
   - moss
   - motion
   - mspilot
+  - multifactor
   - multiplier
   - multiply-labs
   - multiplylabs
@@ -3859,6 +3946,7 @@ greenhouse:
   - nourish
   - nova-credit
   - novaflow
+  - novelcare
   - novig
   - novoflow
   - nowadays
@@ -3872,6 +3960,9 @@ greenhouse:
   - numeral
   - numero
   - octapulse
+  - octolane
+  - octolane-ai
+  - octolaneai
   - ocular-ai
   - ocularai
   - odys-aviation
@@ -3883,7 +3974,11 @@ greenhouse:
   - okteto
   - olympian-motors
   - olympianmotors
+  - olympus
+  - olympus-auto
+  - olympusauto
   - omnistrate
+  - oncactus
   - ondeck-ai
   - ondeckai
   - one-robot
@@ -3895,6 +3990,7 @@ greenhouse:
   - oneschema
   - onesignal
   - onestop
+  - onetext
   - onlook
   - ooak-data
   - ooakdata
@@ -3963,6 +4059,9 @@ greenhouse:
   - pangeaapp
   - pango
   - pangolin
+  - parabolic
+  - parabolic-bio
+  - parabolicbio
   - paradedb
   - paradev
   - paradevformerlysuperset
@@ -4001,6 +4100,8 @@ greenhouse:
   - perfectbit
   - perfectbit-inc
   - perfectbitinc
+  - perit
+  - peritai
   - permitflow
   - permitportal
   - permitportalapp
@@ -4011,6 +4112,8 @@ greenhouse:
   - pgdog
   - pharos
   - phoenix
+  - phone-harness
+  - phoneharness
   - phonely
   - photonium
   - photoniumoptics
@@ -4064,6 +4167,11 @@ greenhouse:
   - posturehealth-inc
   - powder
   - powderfi
+  - prana
+  - prana-health
+  - pranadoc
+  - praxis-robotics
+  - praxisrobotics
   - prelim
   - prembly
   - premblyformerlyidentitypass
@@ -4128,6 +4236,8 @@ greenhouse:
   - quill-bills
   - quillbills
   - quindar
+  - radical
+  - radicalaero
   - rainbrand
   - raindrop
   - rally
@@ -4149,6 +4259,7 @@ greenhouse:
   - ready
   - reality-defender
   - realitydefender
+  - reason
   - reason-machines
   - reasonmachines
   - rebill
@@ -4222,6 +4333,7 @@ greenhouse:
   - rivia
   - rivia-ai
   - riviaai
+  - rmfg
   - roame
   - robby
   - roboflow
@@ -4256,6 +4368,7 @@ greenhouse:
   - runcopycat
   - rungroundcontrol
   - runharbor
+  - runlatent
   - runparagon
   - runpulse
   - runtime
@@ -4292,6 +4405,7 @@ greenhouse:
   - saplingai
   - saturn
   - saturnos
+  - sauna
   - sava
   - sava-trust-company
   - savahq
@@ -4339,7 +4453,11 @@ greenhouse:
   - shiboleth
   - shimmer
   - shipbob
+  - shiraz
+  - shiraz-ai
+  - shirazai
   - shopgarage
+  - shoptiques
   - short-story
   - shortkit
   - shortloop
@@ -4359,6 +4477,7 @@ greenhouse:
   - signoz
   - silimate
   - silkchart
+  - silmaril
   - silurian
   - sim
   - simantic
@@ -4439,6 +4558,7 @@ greenhouse:
   - spotdx
   - spothealth
   - spott
+  - sprites
   - spruceid
   - spur
   - spurtest
@@ -4456,6 +4576,7 @@ greenhouse:
   - stardex
   - stardrift
   - startraven
+  - statular
   - stayflexi
   - steinmetz
   - steinmetzmotors
@@ -4493,16 +4614,20 @@ greenhouse:
   - superkalam
   - superpowersmobilityspm
   - supertokens
+  - superunit
   - surebright
   - surface-labs
   - surfacelabs
   - svix
   - swadesh
+  - swarmageddon
   - sweep
   - sweetspot
   - swif
   - swif-ai
   - swifai
+  - swifai-uem
+  - swifaiuem
   - swiftsku
   - sygaldry
   - sygaldry-technologies
@@ -4528,6 +4653,8 @@ greenhouse:
   - taktile
   - talentpluto
   - talkable
+  - talos
+  - talos-us
   - tamarind
   - tamarind-bio
   - tamarindbio
@@ -4637,6 +4764,7 @@ greenhouse:
   - trueclaim
   - truemetrics
   - trueplace
+  - truevault
   - truewind
   - truss
   - trusspayments
@@ -4656,6 +4784,7 @@ greenhouse:
   - tryglimpse
   - tryhelium
   - trykarat
+  - trylatent
   - trymeasured
   - trynarrative
   - trynearby
@@ -4714,6 +4843,7 @@ greenhouse:
   - upsolve
   - upsolve-ai
   - upsolveai
+  - upstream
   - useagave
   - useandco
   - useautumn
@@ -4721,6 +4851,7 @@ greenhouse:
   - usebluelight
   - usecaribou
   - usecentralize
+  - useconstant
   - usedill
   - usedots
   - useelevate
@@ -4787,6 +4918,8 @@ greenhouse:
   - vernius
   - vernius-systems-inc
   - verniussystemsinc
+  - verno
+  - verno-ai
   - versable
   - versableai
   - versemedical
@@ -4854,7 +4987,10 @@ greenhouse:
   - wefunder
   - westgate
   - westgatesupply
+  - whalesync
   - whatnot
+  - whitespace
+  - whitespacehq
   - wifi-dabba-inc
   - wifidabbainc
   - wild-card
@@ -4903,6 +5039,8 @@ greenhouse:
   - yhangry
   - yn
   - yondu
+  - yoneda-labs
+  - yonedalabs
   - you-shift
   - youshift
   - yuma-ai
@@ -4932,6 +5070,7 @@ greenhouse:
   - ziphq
   - zippi
   - zolvo
+  - zorba
   - zscc
   - zuddl
   - zudo
@@ -6008,8 +6147,16 @@ lever:
   - slug: blue
     tier: 2
     note: 12 jobs
+  - slug: auxia
+    tier: 2
+    name: Auxia
+    note: yc careers page · India 1, intern 0
+  - slug: sysdig
+    tier: 2
+    name: Sysdig
+    note: vc careers page · India 1, intern 0
+    website: vc-board:sysdig
   candidates:
-  - 3pillarglobal
   - accurate
   - aigen
   - aisafety
@@ -6018,8 +6165,6 @@ lever:
   - siepe
   - signal
   - silasg
-  - sta
-  - surfshark
   - asendia
   - conviction
   - curri
@@ -6041,6 +6186,7 @@ lever:
   - 1stcollab
   - '222'
   - 3eco
+  - 3pillarglobal
   - 83-sciences
   - 83sciences
   - 9-mothers-corporation
@@ -6065,6 +6211,7 @@ lever:
   - adentris
   - adialante
   - adyn
+  - ae-dyn
   - aemon
   - afriex
   - afriexapp
@@ -6105,6 +6252,7 @@ lever:
   - alaan
   - albedo
   - alder
+  - aldro
   - alemhealth
   - alex
   - alex-com
@@ -6134,6 +6282,7 @@ lever:
   - ambientai
   - amboras
   - ambral
+  - anakin
   - anara
   - andco
   - andromeda-surgical
@@ -6161,6 +6310,8 @@ lever:
   - apollofirst
   - apollographql
   - apolloio
+  - applied-electrodynamics-inc
+  - appliedelectrodynamicsinc
   - apprentice-health
   - apprenticehealth
   - aptdeco
@@ -6172,6 +6323,9 @@ lever:
   - aragorn-ai
   - aragornai
   - aravolta
+  - archean
+  - archean-sciences
+  - archeansciences
   - archform
   - archilabs
   - archon
@@ -6201,8 +6355,10 @@ lever:
   - arva-ai
   - arvaai
   - arzana
+  - asakana
   - asendia-ai
   - asendiaai
+  - aseon
   - aseon-labs
   - aseonlabs
   - asha
@@ -6236,6 +6392,7 @@ lever:
   - atlas
   - atlas-3
   - atlascard
+  - atlia
   - atlog
   - atob
   - atomic
@@ -6276,10 +6433,12 @@ lever:
   - avallonai
   - avent
   - aventindustrial
+  - averyiq
   - aviaryai
   - aviator
   - avoca
   - avora
+  - axal
   - axel-travel
   - axeltravel
   - axiom
@@ -6302,6 +6461,12 @@ lever:
   - beacons
   - beam
   - becomeautonomous
+  - beesafe
+  - beesafe-ai
+  - beesafeai
+  - before
+  - before-health
+  - beforehealth
   - beglaubigt
   - beglaubigtde
   - bego
@@ -6309,6 +6474,7 @@ lever:
   - belvo
   - bemlo
   - benepass
+  - beparallel
   - berry
   - berryai
   - besimple
@@ -6350,6 +6516,7 @@ lever:
   - bluejay
   - bluelight
   - blueonion
+  - bluumbio
   - boldvoice
   - bolna
   - bolna-ai
@@ -6405,6 +6572,7 @@ lever:
   - business
   - businessonbot
   - bymason
+  - cactus
   - cair-health
   - cairhealth
   - callab
@@ -6439,6 +6607,7 @@ lever:
   - cardinalgray
   - careforce
   - careswift
+  - carewithcova
   - cargo
   - caribou
   - carma
@@ -6448,6 +6617,7 @@ lever:
   - cascadespace
   - cascading
   - casco
+  - casehelp
   - cashfree
   - cashfree-payments
   - cashfreepayments
@@ -6527,6 +6697,7 @@ lever:
   - collectly
   - collectpure
   - collectwise
+  - colony
   - coloop
   - comena
   - commodityai
@@ -6550,6 +6721,10 @@ lever:
   - confidentai
   - confido
   - confidotech
+  - constant
+  - constellation
+  - constellation-space
+  - constellationspace
   - consus
   - conta-simples
   - contasimples
@@ -6573,6 +6748,8 @@ lever:
   - coris
   - corvera
   - cosine
+  - cosmic-robotics
+  - cosmicrobotics
   - cotera
   - cotool
   - coulomb
@@ -6675,6 +6852,7 @@ lever:
   - discovered-materials
   - discoveredmaterials
   - dispatch
+  - distr
   - ditto
   - dittowords
   - docura-health
@@ -6771,7 +6949,11 @@ lever:
   - eventual
   - every
   - evidence
+  - exin-therapeutics
+  - exintherapeutics
   - exonic
+  - experiential-labs
+  - experientiallabs
   - explorex
   - eze
   - ezeit
@@ -6789,6 +6971,8 @@ lever:
   - fieldguide
   - fifth-door
   - fifthdoor
+  - financial-datasets
+  - financialdatasets
   - finku
   - finni-health
   - finnihealth
@@ -6825,6 +7009,8 @@ lever:
   - flockjay
   - flocksafety
   - floot
+  - florin
+  - flowmingo
   - flowscope
   - flowtel
   - flutterflow
@@ -6850,6 +7036,9 @@ lever:
   - freya
   - freyavoice
   - front
+  - frontier
+  - frontier-computing
+  - frontiercomputing
   - frontpage
   - function-of-beauty
   - functionofbeauty
@@ -6886,6 +7075,7 @@ lever:
   - getburnt
   - getcargo
   - getcoach
+  - getconduit
   - getcrux
   - getdailyagape
   - getdexter
@@ -6915,6 +7105,7 @@ lever:
   - getthera
   - getunbound
   - getzep
+  - getzorba
   - ghosteye
   - giga
   - gigs
@@ -6925,6 +7116,7 @@ lever:
   - glass
   - glass-health
   - glasshealth
+  - glasskube
   - glen
   - glimpse
   - glimpse-2
@@ -6942,6 +7134,7 @@ lever:
   - gojiberry
   - gojiberry-ai
   - gojiberryai
+  - gojinko
   - goldbelly
   - golinks
   - goodfin
@@ -6954,6 +7147,7 @@ lever:
   - govdash
   - goveagle
   - governgpt
+  - gradon
   - great-question
   - greatquestion
   - greenboard
@@ -6987,6 +7181,7 @@ lever:
   - happyrobot
   - harbera
   - harbor
+  - harnessrouter
   - harper
   - harperinsure
   - haven
@@ -7146,6 +7341,7 @@ lever:
   - jetlenses
   - jiga
   - jinba
+  - jinko
   - jitx
   - joinattain
   - joincandidhealth
@@ -7172,6 +7368,9 @@ lever:
   - kabilah
   - kaipod-learning
   - kaipodlearning
+  - kairox-systems
+  - kairoxsys
+  - kairoxsystems
   - kaizen
   - kaizenautomation
   - kalam-labs
@@ -7197,6 +7396,7 @@ lever:
   - kino-ai
   - kinoai
   - kinro
+  - kita
   - kivo-health
   - kivohealth
   - klaimee
@@ -7263,6 +7463,7 @@ lever:
   - letter
   - letter-ai
   - letterai
+  - letterdrop
   - lfcarry
   - lightberry
   - lightdash
@@ -7293,6 +7494,7 @@ lever:
   - logical
   - loombotic
   - loopfour
+  - loops
   - lootrush
   - lua-global-inc
   - luaglobalinc
@@ -7327,6 +7529,8 @@ lever:
   - malamahealth
   - mangodesk
   - manicule
+  - mantle-machines
+  - mantlemachines
   - manufact
   - manufacturingintelligence
   - marble
@@ -7343,6 +7547,7 @@ lever:
   - mavenbio
   - may-mobility
   - maymobility
+  - mayter
   - maywood
   - maywoodai
   - mbodi
@@ -7398,6 +7603,8 @@ lever:
   - mixrank
   - miyagi-labs
   - miyagilabs
+  - mobius-materials
+  - mobiusmaterials
   - mochacare
   - mochi
   - moda
@@ -7427,6 +7634,7 @@ lever:
   - moss
   - motion
   - mspilot
+  - multifactor
   - multiplier
   - multiply-labs
   - mutiny
@@ -7493,6 +7701,7 @@ lever:
   - nova-credit
   - novacredit
   - novaflow
+  - novelcare
   - novig
   - novoflow
   - nowadays
@@ -7506,6 +7715,9 @@ lever:
   - numeral
   - numero
   - octapulse
+  - octolane
+  - octolane-ai
+  - octolaneai
   - ocular-ai
   - ocularai
   - odeko
@@ -7518,7 +7730,11 @@ lever:
   - okteto
   - olympian-motors
   - olympianmotors
+  - olympus
+  - olympus-auto
+  - olympusauto
   - omnistrate
+  - oncactus
   - ondeck-ai
   - ondeckai
   - one-robot
@@ -7530,6 +7746,7 @@ lever:
   - oneschema
   - onesignal
   - onestop
+  - onetext
   - onlook
   - ooak-data
   - ooakdata
@@ -7603,6 +7820,9 @@ lever:
   - pangeaapp
   - pango
   - pangolin
+  - parabolic
+  - parabolic-bio
+  - parabolicbio
   - paradedb
   - paradev
   - paradevformerlysuperset
@@ -7643,6 +7863,8 @@ lever:
   - perfectbit
   - perfectbit-inc
   - perfectbitinc
+  - perit
+  - peritai
   - permitflow
   - permitportal
   - permitportalapp
@@ -7653,6 +7875,8 @@ lever:
   - pgdog
   - pharos
   - phoenix
+  - phone-harness
+  - phoneharness
   - phonely
   - photonium
   - photoniumoptics
@@ -7706,6 +7930,11 @@ lever:
   - posturehealth-inc
   - powder
   - powderfi
+  - prana
+  - prana-health
+  - pranadoc
+  - praxis-robotics
+  - praxisrobotics
   - preload
   - prembly
   - premblyformerlyidentitypass
@@ -7775,6 +8004,8 @@ lever:
   - quindar
   - qventus
   - radar
+  - radical
+  - radicalaero
   - rainbrand
   - raindrop
   - rally
@@ -7796,6 +8027,7 @@ lever:
   - ready
   - reality-defender
   - realitydefender
+  - reason
   - reason-machines
   - reasonmachines
   - rebill
@@ -7873,6 +8105,7 @@ lever:
   - rivia
   - rivia-ai
   - riviaai
+  - rmfg
   - roame
   - robby
   - roboflow
@@ -7907,6 +8140,7 @@ lever:
   - runcopycat
   - rungroundcontrol
   - runharbor
+  - runlatent
   - runparagon
   - runpulse
   - runtime
@@ -7942,6 +8176,7 @@ lever:
   - saplingai
   - saturn
   - saturnos
+  - sauna
   - sava
   - sava-trust-company
   - savahq
@@ -7993,7 +8228,11 @@ lever:
   - shiboleth
   - shimmer
   - shipbob
+  - shiraz
+  - shiraz-ai
+  - shirazai
   - shopgarage
+  - shoptiques
   - short-story
   - shortkit
   - shortloop
@@ -8013,6 +8252,7 @@ lever:
   - signoz
   - silimate
   - silkchart
+  - silmaril
   - silurian
   - sim
   - simantic
@@ -8094,10 +8334,12 @@ lever:
   - spotdx
   - spothealth
   - spott
+  - sprites
   - spruceid
   - spur
   - spurtest
   - squid
+  - sta
   - stable
   - stacksync
   - stackup
@@ -8112,6 +8354,7 @@ lever:
   - stardrift
   - startraven
   - startuptap
+  - statular
   - stayflexi
   - steinmetz
   - steinmetzmotors
@@ -8150,17 +8393,22 @@ lever:
   - superpowersmobilityspm
   - superset
   - supertokens
+  - superunit
   - surebright
   - surface-labs
   - surfacelabs
+  - surfshark
   - svix
   - swadesh
+  - swarmageddon
   - swayable
   - sweep
   - sweetspot
   - swif
   - swif-ai
   - swifai
+  - swifai-uem
+  - swifaiuem
   - swiftsku
   - sygaldry
   - sygaldry-technologies
@@ -8186,6 +8434,8 @@ lever:
   - taktile
   - talentpluto
   - talkable
+  - talos
+  - talos-us
   - tamarind
   - tamarind-bio
   - tamarindbio
@@ -8253,6 +8503,7 @@ lever:
   - tilt
   - tilt-fka-delphia
   - tiltfkadelphia
+  - tinfoil
   - tint
   - titan
   - tivara
@@ -8293,6 +8544,7 @@ lever:
   - trueclaim
   - truemetrics
   - trueplace
+  - truevault
   - truewind
   - truss
   - trusspayments
@@ -8312,6 +8564,7 @@ lever:
   - tryglimpse
   - tryhelium
   - trykarat
+  - trylatent
   - trymeasured
   - trynarrative
   - trynearby
@@ -8367,6 +8620,7 @@ lever:
   - upsolve
   - upsolve-ai
   - upsolveai
+  - upstream
   - useagave
   - useandco
   - useautumn
@@ -8374,6 +8628,7 @@ lever:
   - usebluelight
   - usecaribou
   - usecentralize
+  - useconstant
   - usedill
   - usedots
   - useelevate
@@ -8439,6 +8694,8 @@ lever:
   - vernius
   - vernius-systems-inc
   - verniussystemsinc
+  - verno
+  - verno-ai
   - versable
   - versableai
   - versemedical
@@ -8507,7 +8764,10 @@ lever:
   - wefunder
   - westgate
   - westgatesupply
+  - whalesync
   - whatnot
+  - whitespace
+  - whitespacehq
   - wifi-dabba-inc
   - wifidabbainc
   - wild-card
@@ -8557,6 +8817,8 @@ lever:
   - yhangry
   - yn
   - yondu
+  - yoneda-labs
+  - yonedalabs
   - you-shift
   - youshift
   - yuma
@@ -8586,6 +8848,7 @@ lever:
   - zip
   - ziphq
   - zolvo
+  - zorba
   - zscc
   - zuddl
   - zudo
@@ -10665,6 +10928,80 @@ ashby:
   - slug: render
     tier: 2
     note: 39 jobs
+  - slug: servicetitan
+    tier: 2
+    name: Servicetitan
+    note: yc careers page · India 17, intern 0
+  - slug: apollo
+    tier: 2
+    name: Apollo.io
+    note: yc careers page · India 4, intern 0
+    website: https://www.apollo.io/
+  - slug: partsbase
+    tier: 2
+    name: Partsbase
+    note: yc careers page · India 1, intern 0
+  - slug: skydio
+    tier: 2
+    name: Skydio
+    note: yc careers page · India 1, intern 0
+  - slug: trailhq
+    tier: 2
+    name: trailhq
+    note: vc careers page · India 12, intern 0
+    website: vc-board:trailhq
+  - slug: jobber
+    tier: 2
+    name: Jobber
+    note: vc careers page · India 4, intern 0
+    website: vc-board:jobber
+  - slug: sycamore
+    tier: 2
+    name: Sycamore
+    note: vc careers page · India 1, intern 0
+    website: https://sycamore.so
+  - slug: blackpoint%20cyber
+    tier: 2
+    name: BlackPoint
+    note: vc careers page · India 1, intern 0
+    website: vc-board:blackpoint
+  - slug: factory
+    tier: 2
+    name: Factory
+    note: vc careers page · India 1, intern 0
+    website: vc-board:factory
+  - slug: xbowcareers
+    tier: 2
+    name: XBOW
+    note: vc careers page · India 0, intern 0
+    website: https://xbow.com
+  - slug: letterai
+    tier: 2
+    note: 16 jobs
+  - slug: kaizen
+    tier: 2
+    note: 7 jobs
+  - slug: beparallel
+    tier: 2
+    note: 19 jobs
+  - slug: constellation
+    tier: 2
+    note: 8 jobs
+  - slug: constellationspace
+    tier: 2
+    note: 4 jobs
+  - slug: cosmic-robotics
+    tier: 2
+    note: 7 jobs
+  - slug: frontier
+    tier: 2
+    note: 10 jobs
+  - slug: olympus
+    tier: 2
+    note: 2 jobs
+  - slug: praxisrobotics
+    tier: 2
+    note: 4 jobs
   candidates:
   - turing
   - anara
@@ -10674,10 +11011,8 @@ ashby:
   - hadrius
   - infracost
   - juno
-  - letterai
   - new-story
   - pave
-  - pave-robotics
   - pesto
   - podium
   - recurrency
@@ -10686,8 +11021,6 @@ ashby:
   - thesis
   - vela
   - withflex
-  - kaizen
-  - revyl
   - centaur
   - corvera
   - hazel
@@ -10720,6 +11053,7 @@ ashby:
   - adentris
   - adialante
   - adyn
+  - ae-dyn
   - aemon
   - afriex
   - afriexapp
@@ -10753,6 +11087,7 @@ ashby:
   - alaan
   - albedo
   - alder
+  - aldro
   - alemhealth
   - alex
   - alex-com
@@ -10780,6 +11115,7 @@ ashby:
   - ambient-ai
   - ambientai
   - amboras
+  - anakin
   - andco
   - andromeda-surgical
   - andson-biotech
@@ -10801,6 +11137,8 @@ ashby:
   - apollofirst
   - apollographql
   - apolloio
+  - applied-electrodynamics-inc
+  - appliedelectrodynamicsinc
   - apprentice-health
   - apprenticehealth
   - aptdeco
@@ -10811,6 +11149,9 @@ ashby:
   - aragorn-ai
   - aragornai
   - aravolta
+  - archean
+  - archean-sciences
+  - archeansciences
   - archform
   - archilabs
   - archon
@@ -10834,9 +11175,11 @@ ashby:
   - arva-ai
   - arvaai
   - arzana
+  - asakana
   - asendia
   - asendia-ai
   - asendiaai
+  - aseon
   - aseon-labs
   - aseonlabs
   - asha
@@ -10865,6 +11208,7 @@ ashby:
   - athenahq
   - atlas-3
   - atlascard
+  - atlia
   - atlog
   - atomic-industries
   - atomicvest
@@ -10897,9 +11241,11 @@ ashby:
   - avallonai
   - avent
   - aventindustrial
+  - averyiq
   - aviaryai
   - aviator
   - avora
+  - axal
   - axel-travel
   - axeltravel
   - axle
@@ -10919,6 +11265,12 @@ ashby:
   - be-go
   - beam
   - becomeautonomous
+  - beesafe
+  - beesafe-ai
+  - beesafeai
+  - before
+  - before-health
+  - beforehealth
   - beglaubigt
   - beglaubigtde
   - bego
@@ -10962,6 +11314,7 @@ ashby:
   - bluejay
   - bluelight
   - blueonion
+  - bluumbio
   - boldvoice
   - bolna-ai
   - bolnaai
@@ -11010,6 +11363,7 @@ ashby:
   - business
   - businessonbot
   - bymason
+  - cactus
   - cair-health
   - cairhealth
   - callab
@@ -11037,12 +11391,14 @@ ashby:
   - cardinal-gray
   - cardinalgray
   - careforce
+  - carewithcova
   - cargo
   - carma
   - cartage
   - cascade-space
   - cascadespace
   - cascading
+  - casehelp
   - cashfree
   - cashfree-payments
   - cashfreepayments
@@ -11105,6 +11461,7 @@ ashby:
   - collectly
   - collectpure
   - collectwise
+  - colony
   - coloop
   - community-phone-company
   - communityphone
@@ -11120,6 +11477,8 @@ ashby:
   - confident-ai
   - confidentai
   - confidotech
+  - constant
+  - constellation-space
   - consus
   - conta-simples
   - contasimples
@@ -11138,6 +11497,7 @@ ashby:
   - corgi-insurance
   - corgiinsurance
   - coris
+  - cosmicrobotics
   - cotera
   - cotool
   - coulomb
@@ -11227,6 +11587,7 @@ ashby:
   - directshifts
   - discovered-materials
   - discoveredmaterials
+  - distr
   - dittowords
   - docura-health
   - docurahealth
@@ -11309,7 +11670,11 @@ ashby:
   - eventhorizonlabs
   - every
   - evidence
+  - exin-therapeutics
+  - exintherapeutics
   - exonic
+  - experiential-labs
+  - experientiallabs
   - explorex
   - eze
   - ezeit
@@ -11325,6 +11690,8 @@ ashby:
   - fenrockai
   - fifth-door
   - fifthdoor
+  - financial-datasets
+  - financialdatasets
   - finku
   - finn
   - finnihealth
@@ -11352,6 +11719,8 @@ ashby:
   - flockjay
   - flocksafety
   - floot
+  - florin
+  - flowmingo
   - flowscope
   - fluxcap
   - fondo
@@ -11372,6 +11741,8 @@ ashby:
   - freya
   - freyavoice
   - front
+  - frontier-computing
+  - frontiercomputing
   - frontpage
   - function-of-beauty
   - functionofbeauty
@@ -11405,6 +11776,7 @@ ashby:
   - getburnt
   - getcargo
   - getcoach
+  - getconduit
   - getcrux
   - getdailyagape
   - getdexter
@@ -11434,6 +11806,7 @@ ashby:
   - getthera
   - getunbound
   - getzep
+  - getzorba
   - getzuma
   - ghosteye
   - giga
@@ -11444,6 +11817,7 @@ ashby:
   - glass
   - glass-health
   - glasshealth
+  - glasskube
   - glen
   - glimpse-2
   - gloglo
@@ -11460,6 +11834,7 @@ ashby:
   - gojiberry
   - gojiberry-ai
   - gojiberryai
+  - gojinko
   - goldbelly
   - goodfin
   - gooseworks
@@ -11469,6 +11844,7 @@ ashby:
   - gotlanded
   - gotrebol
   - governgpt
+  - gradon
   - great-question
   - gridware
   - gromo
@@ -11496,6 +11872,7 @@ ashby:
   - haplotypelabs
   - happyrobot
   - harbera
+  - harnessrouter
   - harper
   - haven
   - haven-2
@@ -11631,6 +12008,7 @@ ashby:
   - jeevy-fabrication
   - jetlenses
   - jinba
+  - jinko
   - jitx
   - joinattain
   - joincandidhealth
@@ -11653,6 +12031,9 @@ ashby:
   - kabilah
   - kaipod-learning
   - kaipodlearning
+  - kairox-systems
+  - kairoxsys
+  - kairoxsystems
   - kaizenautomation
   - kalam-labs
   - kalamlabs
@@ -11675,6 +12056,7 @@ ashby:
   - kinoai
   - kinro
   - kinter
+  - kita
   - kivohealth
   - klaimee
   - klavis
@@ -11728,6 +12110,7 @@ ashby:
   - lemonlime
   - letter
   - letter-ai
+  - letterdrop
   - lfcarry
   - lightberry
   - lighthouz
@@ -11753,6 +12136,7 @@ ashby:
   - logical
   - loombotic
   - loopfour
+  - loops
   - lootrush
   - lua-global-inc
   - luaglobalinc
@@ -11782,6 +12166,8 @@ ashby:
   - malama-health
   - malamahealth
   - manicule
+  - mantle-machines
+  - mantlemachines
   - manufact
   - manufacturingintelligence
   - marengo
@@ -11798,6 +12184,7 @@ ashby:
   - mavenbio
   - may-mobility
   - maymobility
+  - mayter
   - maywood
   - maywoodai
   - mbodi
@@ -11843,6 +12230,8 @@ ashby:
   - mixrank
   - miyagi-labs
   - miyagilabs
+  - mobius-materials
+  - mobiusmaterials
   - mochacare
   - mochi
   - moda
@@ -11868,6 +12257,7 @@ ashby:
   - mosaic-2
   - motion
   - mspilot
+  - multifactor
   - multiplier
   - multiply-labs
   - multiplylabs
@@ -11932,6 +12322,7 @@ ashby:
   - nova-credit
   - novacredit
   - novaflow
+  - novelcare
   - novoflow
   - noxmetals
   - nozomio
@@ -11941,6 +12332,9 @@ ashby:
   - numen
   - numero
   - octapulse
+  - octolane
+  - octolane-ai
+  - octolaneai
   - ocular-ai
   - ocularai
   - odeko
@@ -11950,7 +12344,10 @@ ashby:
   - okteto
   - olympian-motors
   - olympianmotors
+  - olympus-auto
+  - olympusauto
   - omnistrate
+  - oncactus
   - ondeck-ai
   - ondeckai
   - one-robot
@@ -11958,6 +12355,7 @@ ashby:
   - onelocal
   - onesignal
   - onestop
+  - onetext
   - onlook
   - ooak-data
   - ooakdata
@@ -12026,6 +12424,9 @@ ashby:
   - pangeaapp
   - pango
   - pangolin
+  - parabolic
+  - parabolic-bio
+  - parabolicbio
   - paradedb
   - paradev
   - paradevformerlysuperset
@@ -12039,6 +12440,7 @@ ashby:
   - partcl
   - pasito
   - pave-2
+  - pave-robotics
   - pax
   - pax-markets
   - paxai
@@ -12060,12 +12462,16 @@ ashby:
   - perfectbit
   - perfectbit-inc
   - perfectbitinc
+  - perit
+  - peritai
   - permitportal
   - permitportalapp
   - perseus-defense
   - perseusdefense
   - petrarch
   - pgdog
+  - phone-harness
+  - phoneharness
   - photonium
   - photoniumoptics
   - picnic
@@ -12113,6 +12519,10 @@ ashby:
   - posturehealth-inc
   - powder
   - powderfi
+  - prana
+  - prana-health
+  - pranadoc
+  - praxis-robotics
   - preload
   - prembly
   - premblyformerlyidentitypass
@@ -12174,6 +12584,8 @@ ashby:
   - quill-bills
   - quillbills
   - qventus
+  - radical
+  - radicalaero
   - rainbrand
   - rally
   - ralo
@@ -12190,6 +12602,7 @@ ashby:
   - reactwise
   - readily
   - reality-defender
+  - reason
   - reason-machines
   - reasonmachines
   - rebill
@@ -12238,6 +12651,7 @@ ashby:
   - reviving-mind
   - revivingmind
   - revnu
+  - revyl
   - rex
   - rex-inc
   - rhem
@@ -12252,6 +12666,7 @@ ashby:
   - rippling
   - rivia-ai
   - riviaai
+  - rmfg
   - roame
   - robby
   - roboticscenter
@@ -12283,6 +12698,7 @@ ashby:
   - runcopycat
   - rungroundcontrol
   - runharbor
+  - runlatent
   - runparagon
   - runpulse
   - runtime
@@ -12311,6 +12727,7 @@ ashby:
   - sapling-ai
   - saplingai
   - saturnos
+  - sauna
   - sava
   - sava-trust-company
   - savahq
@@ -12354,7 +12771,11 @@ ashby:
   - shiboleth
   - shimmer
   - shipbob
+  - shiraz
+  - shiraz-ai
+  - shirazai
   - shopgarage
+  - shoptiques
   - short-story
   - shortkit
   - shortloop
@@ -12370,6 +12791,7 @@ ashby:
   - signaturbiosciences
   - silimate
   - silkchart
+  - silmaril
   - silurian
   - simantic
   - simbie
@@ -12439,6 +12861,7 @@ ashby:
   - spotdx
   - spothealth
   - spott
+  - sprites
   - spurtest
   - squid
   - stacksync
@@ -12453,6 +12876,7 @@ ashby:
   - stardex
   - stardrift
   - startraven
+  - statular
   - stayflexi
   - steinmetz
   - steinmetzmotors
@@ -12487,15 +12911,19 @@ ashby:
   - superpowersmobilityspm
   - superset
   - supertokens
+  - superunit
   - surebright
   - surface-labs
   - surfacelabs
   - swadesh
+  - swarmageddon
   - swayable
   - sweetspot
   - swif
   - swif-ai
   - swifai
+  - swifai-uem
+  - swifaiuem
   - swiftsku
   - sygaldry
   - sygaldrytechnologies
@@ -12518,6 +12946,8 @@ ashby:
   - taiv
   - talentpluto
   - talkable
+  - talos
+  - talos-us
   - tamarind
   - tamarind-bio
   - tandem
@@ -12574,6 +13004,7 @@ ashby:
   - thunkable
   - tilt-fka-delphia
   - tiltfkadelphia
+  - tinfoil
   - tint
   - tivara
   - toothy
@@ -12612,6 +13043,7 @@ ashby:
   - trueclaim
   - truemetrics
   - trueplace
+  - truevault
   - truewind
   - truss
   - trusspayments
@@ -12631,6 +13063,7 @@ ashby:
   - tryglimpse
   - tryhelium
   - trykarat
+  - trylatent
   - trymeasured
   - trynarrative
   - trynearby
@@ -12680,6 +13113,7 @@ ashby:
   - upsolve
   - upsolve-ai
   - upsolveai
+  - upstream
   - useagave
   - useandco
   - useautumn
@@ -12687,6 +13121,7 @@ ashby:
   - usebluelight
   - usecaribou
   - usecentralize
+  - useconstant
   - usedill
   - usedots
   - useelevate
@@ -12745,6 +13180,8 @@ ashby:
   - vernius
   - vernius-systems-inc
   - verniussystemsinc
+  - verno
+  - verno-ai
   - versable
   - versableai
   - vertofx
@@ -12804,7 +13241,10 @@ ashby:
   - wefunder
   - westgate
   - westgatesupply
+  - whalesync
   - whatnot
+  - whitespace
+  - whitespacehq
   - wifi-dabba-inc
   - wifidabbainc
   - wild-card
@@ -12850,6 +13290,8 @@ ashby:
   - yhangry
   - yn
   - yondu
+  - yoneda-labs
+  - yonedalabs
   - you-shift
   - youshift
   - yuma
@@ -12874,6 +13316,7 @@ ashby:
   - ziphq
   - zippi
   - zolvo
+  - zorba
   - zscc
   - zuddl
   - zudo
@@ -13445,6 +13888,7 @@ smartrecruiters:
   - adentris
   - adialante
   - adyn
+  - ae-dyn
   - aemon
   - afriex
   - afriexapp
@@ -13484,6 +13928,7 @@ smartrecruiters:
   - alaan
   - albedo
   - alder
+  - aldro
   - aleph
   - alex
   - alex-com
@@ -13512,6 +13957,7 @@ smartrecruiters:
   - ambientai
   - amboras
   - ambral
+  - anakin
   - anara
   - andco
   - andromeda-surgical
@@ -13541,6 +13987,8 @@ smartrecruiters:
   - apollofirst
   - apollographql
   - apolloio
+  - applied-electrodynamics-inc
+  - appliedelectrodynamicsinc
   - apprentice-health
   - apprenticehealth
   - aptdeco
@@ -13552,6 +14000,9 @@ smartrecruiters:
   - aragorn-ai
   - aragornai
   - aravolta
+  - archean
+  - archean-sciences
+  - archeansciences
   - archform
   - archilabs
   - archon
@@ -13583,9 +14034,11 @@ smartrecruiters:
   - arva-ai
   - arvaai
   - arzana
+  - asakana
   - asendia
   - asendia-ai
   - asendiaai
+  - aseon
   - aseon-labs
   - aseonlabs
   - asha
@@ -13623,6 +14076,7 @@ smartrecruiters:
   - atlas-3
   - atlascard
   - atlasgrid
+  - atlia
   - atlog
   - atob
   - atomic
@@ -13669,6 +14123,7 @@ smartrecruiters:
   - aviator
   - avoca
   - avora
+  - axal
   - axel-travel
   - axeltravel
   - axiom
@@ -13691,6 +14146,12 @@ smartrecruiters:
   - beacons
   - beam
   - becomeautonomous
+  - beesafe
+  - beesafe-ai
+  - beesafeai
+  - before
+  - before-health
+  - beforehealth
   - beglaubigt
   - beglaubigtde
   - bego
@@ -13698,6 +14159,7 @@ smartrecruiters:
   - belvo
   - bemlo
   - benepass
+  - beparallel
   - berry
   - berryai
   - besimple
@@ -13746,6 +14208,7 @@ smartrecruiters:
   - bluejay
   - bluelight
   - blueonion
+  - bluumbio
   - boldvoice
   - bolna
   - bolna-ai
@@ -13806,6 +14269,7 @@ smartrecruiters:
   - businessonbot
   - byjus
   - bymason
+  - cactus
   - cair-health
   - cairhealth
   - callab
@@ -13844,6 +14308,7 @@ smartrecruiters:
   - cardinalgray
   - careforce
   - careswift
+  - carewithcova
   - cargo
   - caribou
   - carma
@@ -13853,6 +14318,7 @@ smartrecruiters:
   - cascadespace
   - cascading
   - casco
+  - casehelp
   - cashfree
   - cashfree-payments
   - cashfreepayments
@@ -13937,6 +14403,7 @@ smartrecruiters:
   - collectly
   - collectpure
   - collectwise
+  - colony
   - coloop
   - comena
   - commodityai
@@ -13961,6 +14428,9 @@ smartrecruiters:
   - confido
   - confidotech
   - constant
+  - constellation
+  - constellation-space
+  - constellationspace
   - consus
   - conta-simples
   - contasimples
@@ -13985,6 +14455,8 @@ smartrecruiters:
   - coris
   - corvera
   - cosine
+  - cosmic-robotics
+  - cosmicrobotics
   - cotera
   - cotool
   - coulomb
@@ -14104,6 +14576,7 @@ smartrecruiters:
   - discovered-materials
   - discoveredmaterials
   - dispatch
+  - distr
   - ditto
   - dittowords
   - docura-health
@@ -14212,8 +14685,12 @@ smartrecruiters:
   - eventual
   - every
   - evidence
+  - exin-therapeutics
+  - exintherapeutics
   - exonic
   - exotel
+  - experiential-labs
+  - experientiallabs
   - explorex
   - eze
   - ezeit
@@ -14236,6 +14713,8 @@ smartrecruiters:
   - fifth-door
   - fifthdoor
   - fimoney
+  - financial-datasets
+  - financialdatasets
   - finch
   - finn
   - finni-health
@@ -14274,6 +14753,8 @@ smartrecruiters:
   - flockjay
   - flocksafety
   - floot
+  - florin
+  - flowmingo
   - flowscope
   - flowtel
   - flutterflow
@@ -14304,6 +14785,9 @@ smartrecruiters:
   - freya
   - freyavoice
   - front
+  - frontier
+  - frontier-computing
+  - frontiercomputing
   - frontpage
   - function-of-beauty
   - functionofbeauty
@@ -14342,6 +14826,7 @@ smartrecruiters:
   - getburnt
   - getcargo
   - getcoach
+  - getconduit
   - getcrux
   - getdailyagape
   - getdayjob
@@ -14373,6 +14858,7 @@ smartrecruiters:
   - getthera
   - getunbound
   - getzep
+  - getzorba
   - getzuma
   - ghosteye
   - giga
@@ -14384,6 +14870,7 @@ smartrecruiters:
   - glass
   - glass-health
   - glasshealth
+  - glasskube
   - glen
   - glimpse
   - glimpse-2
@@ -14402,6 +14889,7 @@ smartrecruiters:
   - gojiberry
   - gojiberry-ai
   - gojiberryai
+  - gojinko
   - goldbelly
   - golinks
   - goodfin
@@ -14415,6 +14903,7 @@ smartrecruiters:
   - goveagle
   - governgpt
   - govly
+  - gradon
   - great-question
   - greatquestion
   - greenboard
@@ -14456,6 +14945,7 @@ smartrecruiters:
   - harbera
   - harbor
   - harness
+  - harnessrouter
   - harper
   - harperinsure
   - hasura
@@ -14631,6 +15121,7 @@ smartrecruiters:
   - jetlenses
   - jiga
   - jinba
+  - jinko
   - jio
   - jitx
   - joinattain
@@ -14660,6 +15151,9 @@ smartrecruiters:
   - kabilah
   - kaipod-learning
   - kaipodlearning
+  - kairox-systems
+  - kairoxsys
+  - kairoxsystems
   - kaizen
   - kaizenautomation
   - kalam-labs
@@ -14691,6 +15185,7 @@ smartrecruiters:
   - kinoai
   - kinro
   - kinter
+  - kita
   - kivo-health
   - kivohealth
   - klaimee
@@ -14792,6 +15287,7 @@ smartrecruiters:
   - logical
   - loombotic
   - loopfour
+  - loops
   - lootrush
   - lua-global-inc
   - luaglobalinc
@@ -14830,6 +15326,8 @@ smartrecruiters:
   - manicule
   - mantis
   - mantisbiotech
+  - mantle-machines
+  - mantlemachines
   - manufact
   - manufacturingintelligence
   - marble
@@ -14849,6 +15347,7 @@ smartrecruiters:
   - mavenbio
   - may-mobility
   - maymobility
+  - mayter
   - maywood
   - maywoodai
   - mbodi
@@ -14912,6 +15411,8 @@ smartrecruiters:
   - mixrank
   - miyagi-labs
   - miyagilabs
+  - mobius-materials
+  - mobiusmaterials
   - mochacare
   - mochi
   - moda
@@ -15023,6 +15524,7 @@ smartrecruiters:
   - nova-credit
   - novacredit
   - novaflow
+  - novelcare
   - novig
   - novoflow
   - nowadays
@@ -15038,6 +15540,9 @@ smartrecruiters:
   - nykaa
   - observeai
   - octapulse
+  - octolane
+  - octolane-ai
+  - octolaneai
   - ocular-ai
   - ocularai
   - odeko
@@ -15053,7 +15558,11 @@ smartrecruiters:
   - olaelectric
   - olympian-motors
   - olympianmotors
+  - olympus
+  - olympus-auto
+  - olympusauto
   - omnistrate
+  - oncactus
   - ondeck-ai
   - ondeckai
   - one-robot
@@ -15064,6 +15573,7 @@ smartrecruiters:
   - oneschema
   - onesignal
   - onestop
+  - onetext
   - onlook
   - onsurity
   - ooak-data
@@ -15142,6 +15652,9 @@ smartrecruiters:
   - pangeaapp
   - pango
   - pangolin
+  - parabolic
+  - parabolic-bio
+  - parabolicbio
   - paradedb
   - paradev
   - paradevformerlysuperset
@@ -15190,6 +15703,8 @@ smartrecruiters:
   - perfectbit
   - perfectbit-inc
   - perfectbitinc
+  - perit
+  - peritai
   - permitflow
   - permitportal
   - permitportalapp
@@ -15203,6 +15718,8 @@ smartrecruiters:
   - pgdog
   - pharos
   - phoenix
+  - phone-harness
+  - phoneharness
   - phonely
   - phonepe
   - photonium
@@ -15265,6 +15782,11 @@ smartrecruiters:
   - powder
   - powderfi
   - practo
+  - prana
+  - prana-health
+  - pranadoc
+  - praxis-robotics
+  - praxisrobotics
   - prelim
   - preload
   - prembly
@@ -15342,6 +15864,8 @@ smartrecruiters:
   - quinnbio
   - qventus
   - radar
+  - radical
+  - radicalaero
   - rafay
   - rainbrand
   - raindrop
@@ -15367,6 +15891,7 @@ smartrecruiters:
   - ready
   - reality-defender
   - realitydefender
+  - reason
   - reason-machines
   - reasonmachines
   - rebill
@@ -15449,6 +15974,7 @@ smartrecruiters:
   - rivia
   - rivia-ai
   - riviaai
+  - rmfg
   - roame
   - robby
   - roboflow
@@ -15483,6 +16009,7 @@ smartrecruiters:
   - runcopycat
   - rungroundcontrol
   - runharbor
+  - runlatent
   - runparagon
   - runpulse
   - runtime
@@ -15522,6 +16049,7 @@ smartrecruiters:
   - saplingai
   - saturn
   - saturnos
+  - sauna
   - sava
   - sava-trust-company
   - savahq
@@ -15582,7 +16110,11 @@ smartrecruiters:
   - shimmer
   - shipbob
   - shiprocket
+  - shiraz
+  - shiraz-ai
+  - shirazai
   - shopgarage
+  - shoptiques
   - short-story
   - shortkit
   - shortloop
@@ -15603,6 +16135,7 @@ smartrecruiters:
   - signoz
   - silimate
   - silkchart
+  - silmaril
   - silurian
   - sim
   - simantic
@@ -15693,6 +16226,7 @@ smartrecruiters:
   - springverify
   - springworks
   - sprinto
+  - sprites
   - spruceid
   - spur
   - spurtest
@@ -15714,6 +16248,7 @@ smartrecruiters:
   - starling
   - starlingmedical
   - startraven
+  - statular
   - stayflexi
   - steinmetz
   - steinmetzmotors
@@ -15754,18 +16289,22 @@ smartrecruiters:
   - superkalam
   - superpowersmobilityspm
   - supertokens
+  - superunit
   - superwall
   - surebright
   - surface-labs
   - surfacelabs
   - svix
   - swadesh
+  - swarmageddon
   - swayable
   - sweep
   - sweetspot
   - swif
   - swif-ai
   - swifai
+  - swifai-uem
+  - swifaiuem
   - swiftsku
   - swiggyin
   - sygaldry
@@ -15792,6 +16331,8 @@ smartrecruiters:
   - taktile
   - talentpluto
   - talkable
+  - talos
+  - talos-us
   - tamarind
   - tamarind-bio
   - tamarindbio
@@ -15874,6 +16415,7 @@ smartrecruiters:
   - tilt
   - tilt-fka-delphia
   - tiltfkadelphia
+  - tinfoil
   - tint
   - titan
   - tivara
@@ -15917,6 +16459,7 @@ smartrecruiters:
   - trueclaim
   - truemetrics
   - trueplace
+  - truevault
   - truewind
   - truss
   - trusspayments
@@ -15936,6 +16479,7 @@ smartrecruiters:
   - tryglimpse
   - tryhelium
   - trykarat
+  - trylatent
   - trymaitai
   - trymeasured
   - trynarrative
@@ -16002,6 +16546,7 @@ smartrecruiters:
   - upsolve
   - upsolve-ai
   - upsolveai
+  - upstream
   - urbanclap
   - urbancompany
   - useagave
@@ -16081,6 +16626,8 @@ smartrecruiters:
   - vernius
   - vernius-systems-inc
   - verniussystemsinc
+  - verno
+  - verno-ai
   - versable
   - versableai
   - versemedical
@@ -16150,7 +16697,10 @@ smartrecruiters:
   - wellfound
   - westgate
   - westgatesupply
+  - whalesync
   - whatnot
+  - whitespace
+  - whitespacehq
   - wifi-dabba-inc
   - wifidabbainc
   - wild-card
@@ -16203,6 +16753,8 @@ smartrecruiters:
   - yhangry
   - yn
   - yondu
+  - yoneda-labs
+  - yonedalabs
   - you-shift
   - youshift
   - yubi
@@ -16244,6 +16796,7 @@ smartrecruiters:
   - zohorecruit
   - zolvo
   - zomato
+  - zorba
   - zscc
   - zuddl
   - zudo
@@ -21703,6 +22256,16 @@ keka:
     name: Constelli
     note: vc careers page · India 3, intern 0
     website: vc-board:constelli
+  - slug: openfinancial
+    tier: 2
+    name: Open Financial Technologies
+    note: vc careers page · India 1, intern 0
+    website: vc-board:open financial technologies
+  - slug: coverself
+    tier: 2
+    name: Coverself
+    note: vc careers page · India 1, intern 0
+    website: vc-board:coverself
   candidates: []
 successfactors:
   verified:
@@ -22022,4 +22585,17 @@ zoho_recruit:
     name: Catalyx Space
     note: vc careers page · India 1, intern 0
     website: vc-board:catalyx space
+  - slug: fulcrumdigital.zohorecruit.com
+    tier: 1
+    name: Fulcrumdigital
+    note: yc careers page · India 83, intern 2
+  - slug: neuiq.zohorecruit.in
+    tier: 2
+    name: Neuiq
+    note: yc careers page · India 3, intern 0
+  - slug: e6data.zohorecruit.in
+    tier: 2
+    name: e6data
+    note: vc careers page · India 5, intern 0
+    website: vc-board:e6data
   candidates: []

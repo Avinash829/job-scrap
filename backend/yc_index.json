@@ -1,6 +1,6 @@
 {
  "10x-dental": {
-  "team_size": 4,
+  "team_size": 5,
   "yc_batch": "Winter 2025",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "10x Dental",
@@ -14,7 +14,7 @@
   "yc_one_liner": "The AI-native platform for next-generation protein characterization."
  },
  "10xdental": {
-  "team_size": 4,
+  "team_size": 5,
   "yc_batch": "Winter 2025",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "10x Dental",
@@ -60,7 +60,7 @@
   "yc_batch": "Winter 2020",
   "yc_locations": "Mexico City, CDMX, Mexico; Santiago, Santiago Metropolitan Region, Chile; Bogot\u00e1, Bogota, Colombia; Lima, Callao Region, Peru",
   "yc_name": "99minutos",
-  "yc_one_liner": "The fastest shipping for online shopping "
+  "yc_one_liner": "The smartest supply chain for latin america"
  },
  "9mothers": {
   "team_size": 35,
@@ -188,19 +188,19 @@
   "yc_name": "Adentris",
   "yc_one_liner": "Real-time AI Compliance & Revenue Integrity for Medical Providers"
  },
- "adialante": {
-  "team_size": 4,
-  "yc_batch": "Spring 2026",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Adialante",
-  "yc_one_liner": "Cancer screening without barriers"
- },
  "adyn": {
   "team_size": 7,
   "yc_batch": "Summer 2020",
   "yc_locations": "Seattle, WA, USA; Remote",
   "yc_name": "adyn",
   "yc_one_liner": "The first test designed to prevent birth control side effects"
+ },
+ "ae-dyn": {
+  "team_size": 5,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Applied Electrodynamics, Inc.",
+  "yc_one_liner": "A new kind of camera that can see through walls."
  },
  "aemon": {
   "team_size": 3,
@@ -275,7 +275,7 @@
  "agentphone": {
   "team_size": 2,
   "yc_batch": "Spring 2026",
-  "yc_locations": "San Francisco, CA, USA",
+  "yc_locations": "New York City, NY, USA",
   "yc_name": "AgentPhone",
   "yc_one_liner": "Phone Numbers for AI Agents"
  },
@@ -310,7 +310,7 @@
  "ai-coach": {
   "team_size": 4,
   "yc_batch": "Summer 2026",
-  "yc_locations": "San Francisco, CA, USA",
+  "yc_locations": "Paris, \u00cele-de-France, France",
   "yc_name": "COACH",
   "yc_one_liner": "The AI Coach for in person sales reps."
  },
@@ -362,20 +362,6 @@
   "yc_locations": "Los Angeles, CA, USA",
   "yc_name": "Airhart Aeronautics",
   "yc_one_liner": "Airplanes anyone can fly"
- },
- "airmyne": {
-  "team_size": 11,
-  "yc_batch": "Winter 2022",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "AirMyne",
-  "yc_one_liner": "Building systems to remove carbon dioxide from air at industrial scale"
- },
- "airweave": {
-  "team_size": 7,
-  "yc_batch": "Spring 2025",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Airweave",
-  "yc_one_liner": "The open-source context retrieval layer for agents"
  },
  "aivideo": {
   "team_size": 12,
@@ -438,7 +424,7 @@
   "yc_batch": "Winter 2023",
   "yc_locations": "Dubai, Dubai, United Arab Emirates",
   "yc_name": "Alaan",
-  "yc_one_liner": "Ai-native finance platform for the Middle East"
+  "yc_one_liner": "AI-native finance platform for the Middle East"
  },
  "albedo": {
   "team_size": 55,
@@ -453,6 +439,13 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Alder",
   "yc_one_liner": "AI employees for finance and accounting"
+ },
+ "aldro": {
+  "team_size": 8,
+  "yc_batch": "Winter 2022",
+  "yc_locations": "Vancouver, BC, Canada",
+  "yc_name": "Aldro",
+  "yc_one_liner": "Accounting for small businesses "
  },
  "alemhealth": {
   "team_size": 25,
@@ -469,11 +462,11 @@
   "yc_one_liner": "One source of truth for financial data."
  },
  "alex": {
-  "team_size": 3,
-  "yc_batch": "Fall 2024",
+  "team_size": 30,
+  "yc_batch": "Winter 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Alex",
-  "yc_one_liner": "The Cursor for Xcode"
+  "yc_one_liner": "Alex is the AI recruiter for hiring great people."
  },
  "alex-com": {
   "team_size": 30,
@@ -482,26 +475,12 @@
   "yc_name": "Alex",
   "yc_one_liner": "Alex is the AI recruiter for hiring great people."
  },
- "alexcodes": {
-  "team_size": 3,
-  "yc_batch": "Fall 2024",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Alex",
-  "yc_one_liner": "The Cursor for Xcode"
- },
  "algolia": {
   "team_size": 810,
   "yc_batch": "Winter 2014",
   "yc_locations": "San Francisco, CA, USA; Paris, \u00cele-de-France, France",
   "yc_name": "Algolia",
   "yc_one_liner": "A developer-friendly and enterprise-grade search API."
- },
- "algotest": {
-  "team_size": 40,
-  "yc_batch": "Summer 2022",
-  "yc_locations": "Delhi, DL, India",
-  "yc_name": "AlgoTest",
-  "yc_one_liner": "Ecosystem for options trading in India"
  },
  "algouniversity": {
   "team_size": 40,
@@ -530,6 +509,13 @@
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Alinea",
   "yc_one_liner": "Automated investing for the next generation \ud83d\udcb8"
+ },
+ "alkali": {
+  "team_size": 2,
+  "yc_batch": "Spring 2025",
+  "yc_locations": "Houston, TX, USA",
+  "yc_name": "Alkali",
+  "yc_one_liner": "The smarter way to estimate steel."
  },
  "allia": {
   "team_size": 3,
@@ -574,25 +560,25 @@
   "yc_one_liner": "Transforming manufacturing with our next-gen Vision Foundation Model"
  },
  "almond": {
-  "team_size": 6,
+  "team_size": 9,
   "yc_batch": "Spring 2025",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Almond",
   "yc_one_liner": "America's robot factory"
  },
  "almond-2": {
-  "team_size": 6,
+  "team_size": 9,
   "yc_batch": "Spring 2025",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Almond",
   "yc_one_liner": "America's robot factory"
  },
  "alpaca": {
-  "team_size": 150,
+  "team_size": 550,
   "yc_batch": "Winter 2019",
   "yc_locations": "San Francisco, CA, USA; San Mateo, CA, USA; Remote",
   "yc_name": "Alpaca",
-  "yc_one_liner": "API-first stock and crypto brokerage platform"
+  "yc_one_liner": "Agent-first brokerage and clearing infrastructure"
  },
  "alpha-vantage": {
   "team_size": 25,
@@ -637,18 +623,18 @@
   "yc_one_liner": "AI company transforming enterprise physical security to prevent\u2026"
  },
  "amboras": {
-  "team_size": 3,
+  "team_size": 18,
   "yc_batch": "Spring 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Amboras",
   "yc_one_liner": "AI Native Shopify"
  },
- "ambral": {
-  "team_size": 4,
-  "yc_batch": "Summer 2025",
-  "yc_locations": "New York City, NY, USA",
-  "yc_name": "Ambral",
-  "yc_one_liner": "AI for account management and customer success"
+ "anakin": {
+  "team_size": 70,
+  "yc_batch": "Summer 2021",
+  "yc_locations": "Austin, TX, USA",
+  "yc_name": "Anakin",
+  "yc_one_liner": "One API to get clean data from any website for your AI agents at scale"
  },
  "andromeda-surgical": {
   "team_size": 12,
@@ -804,6 +790,20 @@
   "yc_name": "Apollo.io",
   "yc_one_liner": "Apollo is the foundation of your entire go-to-market strategy."
  },
+ "applied-electrodynamics-inc": {
+  "team_size": 5,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Applied Electrodynamics, Inc.",
+  "yc_one_liner": "A new kind of camera that can see through walls."
+ },
+ "appliedelectrodynamicsinc": {
+  "team_size": 5,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Applied Electrodynamics, Inc.",
+  "yc_one_liner": "A new kind of camera that can see through walls."
+ },
  "apprentice-health": {
   "team_size": 6,
   "yc_batch": "Summer 2018",
@@ -858,21 +858,21 @@
   "yc_batch": "Summer 2022",
   "yc_locations": "Dallas, TX, USA",
   "yc_name": "Aragorn AI",
-  "yc_one_liner": "Operating system for HR in the AI era"
+  "yc_one_liner": "The AI-native People Data Platform for workforce analytics"
  },
  "aragorn-ai": {
   "team_size": 4,
   "yc_batch": "Summer 2022",
   "yc_locations": "Dallas, TX, USA",
   "yc_name": "Aragorn AI",
-  "yc_one_liner": "Operating system for HR in the AI era"
+  "yc_one_liner": "The AI-native People Data Platform for workforce analytics"
  },
  "aragornai": {
   "team_size": 4,
   "yc_batch": "Summer 2022",
   "yc_locations": "Dallas, TX, USA",
   "yc_name": "Aragorn AI",
-  "yc_one_liner": "Operating system for HR in the AI era"
+  "yc_one_liner": "The AI-native People Data Platform for workforce analytics"
  },
  "aravolta": {
   "team_size": 4,
@@ -880,6 +880,27 @@
   "yc_locations": "Indianapolis, IN, USA",
   "yc_name": "Aravolta",
   "yc_one_liner": "Software to monitor, control, and optimize data centers."
+ },
+ "archean": {
+  "team_size": 3,
+  "yc_batch": "Winter 2027",
+  "yc_locations": "Champaign, IL, USA",
+  "yc_name": "Archean Sciences",
+  "yc_one_liner": "Engineered neural tissue for human health and biohybrid computing."
+ },
+ "archean-sciences": {
+  "team_size": 3,
+  "yc_batch": "Winter 2027",
+  "yc_locations": "Champaign, IL, USA",
+  "yc_name": "Archean Sciences",
+  "yc_one_liner": "Engineered neural tissue for human health and biohybrid computing."
+ },
+ "archeansciences": {
+  "team_size": 3,
+  "yc_batch": "Winter 2027",
+  "yc_locations": "Champaign, IL, USA",
+  "yc_name": "Archean Sciences",
+  "yc_one_liner": "Engineered neural tissue for human health and biohybrid computing."
  },
  "archform": {
   "team_size": 23,
@@ -894,13 +915,6 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "ArchiLabs",
   "yc_one_liner": "AI Data Center Design"
- },
- "archon": {
-  "team_size": 3,
-  "yc_batch": "Winter 2025",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Archon",
-  "yc_one_liner": "We help software companies sell to government."
  },
  "arden": {
   "team_size": 3,
@@ -943,27 +957,6 @@
   "yc_locations": "New York City, NY, USA; Remote",
   "yc_name": "Arketa",
   "yc_one_liner": "Everything for your fitness or wellness business."
- },
- "arlo-industries": {
-  "team_size": 3,
-  "yc_batch": "Spring 2026",
-  "yc_locations": "New York City, NY, USA",
-  "yc_name": "Arlo Industries",
-  "yc_one_liner": "Track drones and missiles without radars - Accurate, Passive, Scalable"
- },
- "arlo1": {
-  "team_size": 3,
-  "yc_batch": "Spring 2026",
-  "yc_locations": "New York City, NY, USA",
-  "yc_name": "Arlo Industries",
-  "yc_one_liner": "Track drones and missiles without radars - Accurate, Passive, Scalable"
- },
- "arloindustries": {
-  "team_size": 3,
-  "yc_batch": "Spring 2026",
-  "yc_locations": "New York City, NY, USA",
-  "yc_name": "Arlo Industries",
-  "yc_one_liner": "Track drones and missiles without radars - Accurate, Passive, Scalable"
  },
  "armature": {
   "team_size": 3,
@@ -1019,14 +1012,14 @@
   "yc_batch": "Winter 2025",
   "yc_locations": "Los Angeles, CA, USA",
   "yc_name": "Artifact",
-  "yc_one_liner": "A Collaborative, AI-native IDE for Hardware Engineers"
+  "yc_one_liner": "Electrical System and Wire Harness Design Software"
  },
  "artifact-2": {
   "team_size": 4,
   "yc_batch": "Winter 2025",
   "yc_locations": "Los Angeles, CA, USA",
   "yc_name": "Artifact",
-  "yc_one_liner": "A Collaborative, AI-native IDE for Hardware Engineers"
+  "yc_one_liner": "Electrical System and Wire Harness Design Software"
  },
  "artisan": {
   "team_size": 50,
@@ -1070,6 +1063,20 @@
   "yc_name": "Arva AI",
   "yc_one_liner": "AI for critical banking operations"
  },
+ "arzana": {
+  "team_size": 15,
+  "yc_batch": "Spring 2026",
+  "yc_locations": "New York City, NY, USA",
+  "yc_name": "Arzana",
+  "yc_one_liner": "Adaptive AI built for manufacturers"
+ },
+ "asakana": {
+  "team_size": 4,
+  "yc_batch": "Fall 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Asakana",
+  "yc_one_liner": "Back-office automation for food distributors, no behavior change"
+ },
  "asendia": {
   "team_size": 10,
   "yc_batch": "Spring 2026",
@@ -1090,6 +1097,13 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Asendia AI",
   "yc_one_liner": "AI recruiters for staffing agencies"
+ },
+ "aseon": {
+  "team_size": 5,
+  "yc_batch": "Spring 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Aseon Labs",
+  "yc_one_liner": "Robotic pitstops for self-driving cars"
  },
  "aseon-labs": {
   "team_size": 5,
@@ -1161,20 +1175,6 @@
   "yc_name": "Clara",
   "yc_one_liner": "AI primary care doctor"
  },
- "aspect": {
-  "team_size": 3,
-  "yc_batch": "Fall 2025",
-  "yc_locations": "New York City, NY, USA",
-  "yc_name": "Aspect",
-  "yc_one_liner": "Intelligent media storage for creative teams."
- },
- "aspect-inc": {
-  "team_size": 3,
-  "yc_batch": "Fall 2025",
-  "yc_locations": "New York City, NY, USA",
-  "yc_name": "Aspect",
-  "yc_one_liner": "Intelligent media storage for creative teams."
- },
  "aspire": {
   "team_size": 500,
   "yc_batch": "Winter 2018",
@@ -1213,7 +1213,7 @@
  "assemblyai": {
   "team_size": 65,
   "yc_batch": "Summer 2017",
-  "yc_locations": "New York City, NY, USA; Remote",
+  "yc_locations": "San Francisco, CA, USA; Remote",
   "yc_name": "AssemblyAI",
   "yc_one_liner": "The best way to build Voice AI apps"
  },
@@ -1293,6 +1293,13 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Atlas",
   "yc_one_liner": "Modern spend management & concierge."
+ },
+ "atlia": {
+  "team_size": 2,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "San Diego, CA, USA",
+  "yc_name": "Atlia",
+  "yc_one_liner": "The AI-native property management company for short-term rentals"
  },
  "atob": {
   "team_size": 75,
@@ -1406,20 +1413,6 @@
   "yc_name": "Audun",
   "yc_one_liner": "AI-native debt collection company"
  },
- "augment-inc": {
-  "team_size": 2,
-  "yc_batch": "Summer 2024",
-  "yc_locations": "Austin, TX, USA",
-  "yc_name": "Augment Inc.",
-  "yc_one_liner": "Everything. All at once."
- },
- "augmentinc": {
-  "team_size": 2,
-  "yc_batch": "Summer 2024",
-  "yc_locations": "Austin, TX, USA",
-  "yc_name": "Augment Inc.",
-  "yc_one_liner": "Everything. All at once."
- },
  "aurelian": {
   "team_size": 45,
   "yc_batch": "Summer 2022",
@@ -1440,6 +1433,13 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Aurorin CAD",
   "yc_one_liner": "Claude code for Mechanical Engineers"
+ },
+ "authologic": {
+  "team_size": 44,
+  "yc_batch": "Winter 2021",
+  "yc_locations": "Warsaw, Masovian Voivodeship, Poland; Remote",
+  "yc_name": "Authologic",
+  "yc_one_liner": "eID-native identity infrastructure for regulated businesses"
  },
  "authzed": {
   "team_size": 31,
@@ -1491,11 +1491,11 @@
   "yc_one_liner": "Scaling autoformalization to the entire world"
  },
  "autosana": {
-  "team_size": 5,
+  "team_size": 6,
   "yc_batch": "Summer 2025",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Autosana",
-  "yc_one_liner": "AI agents for E2E testing across mobile & web"
+  "yc_one_liner": "AI infra to ship mobile apps at scale"
  },
  "autositu": {
   "team_size": 2,
@@ -1560,6 +1560,13 @@
   "yc_name": "Avent",
   "yc_one_liner": "AI agents for industrial commerce"
  },
+ "averyiq": {
+  "team_size": 3,
+  "yc_batch": "Winter 2024",
+  "yc_locations": "Austin, TX, USA",
+  "yc_name": "AveryIQ",
+  "yc_one_liner": "Automating the busy work for real estate agents"
+ },
  "aviaryai": {
   "team_size": 10,
   "yc_batch": "Summer 2022",
@@ -1572,7 +1579,7 @@
   "yc_batch": "Summer 2021",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Aviator",
-  "yc_one_liner": "Google-level engineering productivity suite"
+  "yc_one_liner": "Code review, merge queue and releases for teams shipping with AI\u2026"
  },
  "avoca": {
   "team_size": 85,
@@ -1587,6 +1594,13 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Avora",
   "yc_one_liner": "Agents for dental operations"
+ },
+ "axal": {
+  "team_size": 3,
+  "yc_batch": "Winter 2025",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Axal",
+  "yc_one_liner": "We assemble PCBs in under 48 hours for quantities under 10"
  },
  "axel-travel": {
   "team_size": 20,
@@ -1633,21 +1647,21 @@
  "axross": {
   "team_size": 10,
   "yc_batch": "Winter 2022",
-  "yc_locations": "Singapore, Singapore; Jakarta, Jakarta, Indonesia",
+  "yc_locations": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia; Jakarta, Jakarta, Indonesia",
   "yc_name": "Axross Pte Ltd",
   "yc_one_liner": "AI-driven HVAC control system for improved energy performance"
  },
  "axross-pte-ltd": {
   "team_size": 10,
   "yc_batch": "Winter 2022",
-  "yc_locations": "Singapore, Singapore; Jakarta, Jakarta, Indonesia",
+  "yc_locations": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia; Jakarta, Jakarta, Indonesia",
   "yc_name": "Axross Pte Ltd",
   "yc_one_liner": "AI-driven HVAC control system for improved energy performance"
  },
  "axrosspteltd": {
   "team_size": 10,
   "yc_batch": "Winter 2022",
-  "yc_locations": "Singapore, Singapore; Jakarta, Jakarta, Indonesia",
+  "yc_locations": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia; Jakarta, Jakarta, Indonesia",
   "yc_name": "Axross Pte Ltd",
   "yc_one_liner": "AI-driven HVAC control system for improved energy performance"
  },
@@ -1714,13 +1728,6 @@
   "yc_name": "BeGo",
   "yc_one_liner": "BeGo Connects cargo shippers with truck suppliers in Mexico and US"
  },
- "beacons": {
-  "team_size": 25,
-  "yc_batch": "Summer 2019",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Beacons",
-  "yc_one_liner": "An AI-powered, all-in-one business platform for content creators"
- },
  "beam": {
   "team_size": 5,
   "yc_batch": "Winter 2022",
@@ -1734,6 +1741,48 @@
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Autonomous Technologies Group",
   "yc_one_liner": "Superintelligent financial advisor"
+ },
+ "beesafe": {
+  "team_size": 3,
+  "yc_batch": "Winter 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "BeeSafe AI",
+  "yc_one_liner": "Frontier AI Defenses for Social Engineering Attacks"
+ },
+ "beesafe-ai": {
+  "team_size": 3,
+  "yc_batch": "Winter 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "BeeSafe AI",
+  "yc_one_liner": "Frontier AI Defenses for Social Engineering Attacks"
+ },
+ "beesafeai": {
+  "team_size": 3,
+  "yc_batch": "Winter 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "BeeSafe AI",
+  "yc_one_liner": "Frontier AI Defenses for Social Engineering Attacks"
+ },
+ "before": {
+  "team_size": 2,
+  "yc_batch": "Winter 2027",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Before Health",
+  "yc_one_liner": "Building the last wearable you'll ever need."
+ },
+ "before-health": {
+  "team_size": 2,
+  "yc_batch": "Winter 2027",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Before Health",
+  "yc_one_liner": "Building the last wearable you'll ever need."
+ },
+ "beforehealth": {
+  "team_size": 2,
+  "yc_batch": "Winter 2027",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Before Health",
+  "yc_one_liner": "Building the last wearable you'll ever need."
  },
  "beglaubigt": {
   "team_size": 30,
@@ -1783,6 +1832,13 @@
   "yc_locations": "New York City, NY, USA; New York, NY, USA",
   "yc_name": "Benepass",
   "yc_one_liner": "Pre-tax and lifestyle benefits, managed in one place."
+ },
+ "beparallel": {
+  "team_size": 40,
+  "yc_batch": "Winter 2024",
+  "yc_locations": "Paris, \u00cele-de-France, France",
+  "yc_name": "Parallel",
+  "yc_one_liner": "AI agents that run hospitals' hardest workflows"
  },
  "berry": {
   "team_size": 8,
@@ -1894,17 +1950,17 @@
   "yc_batch": "Winter 2018",
   "yc_locations": "Toronto, ON, Canada; Remote",
   "yc_name": "BioRender",
-  "yc_one_liner": "'Figma/Canva for scientists\u2019"
+  "yc_one_liner": "Visual source of truth for science and medicine"
  },
  "biostack-platforms": {
-  "team_size": 13,
+  "team_size": 14,
   "yc_batch": "Spring 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "BioStack Platforms",
   "yc_one_liner": "Real world training envs for healthcare AI models"
  },
  "biostackplatforms": {
-  "team_size": 13,
+  "team_size": 14,
   "yc_batch": "Spring 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "BioStack Platforms",
@@ -1946,18 +2002,11 @@
   "yc_one_liner": "The enterprise platform for AI phone calls"
  },
  "blaze": {
-  "team_size": 5,
-  "yc_batch": "Summer 2024",
-  "yc_locations": "Remote",
-  "yc_name": "Blaze",
-  "yc_one_liner": "Agentic Finance for your Life and Business"
- },
- "blaze-2": {
-  "team_size": 5,
-  "yc_batch": "Summer 2024",
-  "yc_locations": "Remote",
-  "yc_name": "Blaze",
-  "yc_one_liner": "Agentic Finance for your Life and Business"
+  "team_size": 9,
+  "yc_batch": "Winter 2021",
+  "yc_locations": "San Francisco, CA, USA; Remote",
+  "yc_name": "Text Blaze",
+  "yc_one_liner": "Slash commands anywhere"
  },
  "blee": {
   "team_size": 15,
@@ -2057,6 +2106,13 @@
   "yc_name": "Blue Onion",
   "yc_one_liner": "Financial data layer for AI-powered finance and accounting"
  },
+ "bluumbio": {
+  "team_size": 5,
+  "yc_batch": "Summer 2021",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "BLUUMBIO",
+  "yc_one_liner": "We make bacteria and plants that clean up pollution."
+ },
  "boldvoice": {
   "team_size": 12,
   "yc_batch": "Summer 2021",
@@ -2098,27 +2154,6 @@
   "yc_locations": "Calgary, AB, Canada",
   "yc_name": "Bolster",
   "yc_one_liner": "The platform for buying, selling and managing residential construction"
- },
- "bolto": {
-  "team_size": 20,
-  "yc_batch": "Summer 2023",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Bolto",
-  "yc_one_liner": "AI Powered All-In-One Payroll, HR + Recruiting "
- },
- "bond": {
-  "team_size": 3,
-  "yc_batch": "Spring 2025",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Bond",
-  "yc_one_liner": "Your AI Chief of Staff"
- },
- "bondapp": {
-  "team_size": 3,
-  "yc_batch": "Spring 2025",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Bond",
-  "yc_one_liner": "Your AI Chief of Staff"
  },
  "book": {
   "team_size": 28,
@@ -2211,13 +2246,6 @@
   "yc_name": "Branch8",
   "yc_one_liner": "Branch8 helps sellers to list and manage products on e-commerce\u2026"
  },
- "bravi": {
-  "team_size": 8,
-  "yc_batch": "Fall 2025",
-  "yc_locations": "New York City, NY, USA",
-  "yc_name": "Bravi",
-  "yc_one_liner": "AI operating system for home improvement manufacturers"
- },
  "bree": {
   "team_size": 2,
   "yc_batch": "Summer 2021",
@@ -2226,32 +2254,46 @@
   "yc_one_liner": "Chime for Canada, starting with cash advances"
  },
  "bretton": {
-  "team_size": 34,
+  "team_size": 55,
   "yc_batch": "Summer 2023",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Bretton AI",
-  "yc_one_liner": "AI-native operations for the banks"
+  "yc_one_liner": "Frontier AI for Financial Services"
  },
  "bretton-ai": {
-  "team_size": 34,
+  "team_size": 55,
   "yc_batch": "Summer 2023",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Bretton AI",
-  "yc_one_liner": "AI-native operations for the banks"
+  "yc_one_liner": "Frontier AI for Financial Services"
  },
  "brettonai": {
-  "team_size": 34,
+  "team_size": 55,
   "yc_batch": "Summer 2023",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Bretton AI",
-  "yc_one_liner": "AI-native operations for the banks"
+  "yc_one_liner": "Frontier AI for Financial Services"
  },
  "brickanta": {
-  "team_size": 25,
+  "team_size": 20,
   "yc_batch": "Fall 2025",
   "yc_locations": "Stockholm, Stockholm County, Sweden",
   "yc_name": "Brickanta",
   "yc_one_liner": "Agentic AI for Society Builders"
+ },
+ "brickwise": {
+  "team_size": 12,
+  "yc_batch": "Fall 2025",
+  "yc_locations": "London, England, United Kingdom",
+  "yc_name": "Brickwise",
+  "yc_one_liner": "AI property manager for landlords and estate agents"
+ },
+ "brickwiseai": {
+  "team_size": 12,
+  "yc_batch": "Fall 2025",
+  "yc_locations": "London, England, United Kingdom",
+  "yc_name": "Brickwise",
+  "yc_one_liner": "AI property manager for landlords and estate agents"
  },
  "brighterway": {
   "team_size": 14,
@@ -2294,34 +2336,6 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Browser Use",
   "yc_one_liner": "Agents that use the browser."
- },
- "brumby": {
-  "team_size": 3,
-  "yc_batch": "Winter 2026",
-  "yc_locations": "Sydney, NSW, Australia",
-  "yc_name": "Brumby",
-  "yc_one_liner": "Robot Cowboys that Herd Cattle with AI Drones"
- },
- "bucket": {
-  "team_size": 8,
-  "yc_batch": "Summer 2024",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Bucket Robotics",
-  "yc_one_liner": "Defect detection for manufacturing built from CAD and synthetic data."
- },
- "bucket-robotics": {
-  "team_size": 8,
-  "yc_batch": "Summer 2024",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Bucket Robotics",
-  "yc_one_liner": "Defect detection for manufacturing built from CAD and synthetic data."
- },
- "bucketrobotics": {
-  "team_size": 8,
-  "yc_batch": "Summer 2024",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Bucket Robotics",
-  "yc_one_liner": "Defect detection for manufacturing built from CAD and synthetic data."
  },
  "buildbuddy": {
   "team_size": 15,
@@ -2401,11 +2415,11 @@
   "yc_one_liner": "Agentic Operating System for Food Supply Chain"
  },
  "business": {
-  "team_size": 58,
-  "yc_batch": "Winter 2021",
+  "team_size": 7,
+  "yc_batch": "Summer 2015",
   "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Stayflexi",
-  "yc_one_liner": "Operating System for Hotels and Vacation Rentals"
+  "yc_name": "ShapeScale",
+  "yc_one_liner": "3D body scanner for clinics, med spas, and gyms."
  },
  "businessonbot": {
   "team_size": 25,
@@ -2420,6 +2434,13 @@
   "yc_locations": "Seattle, WA, USA",
   "yc_name": "Mason",
   "yc_one_liner": "Mason is the fastest way to take smart devices from idea to end user"
+ },
+ "cactus": {
+  "team_size": 10,
+  "yc_batch": "Spring 2025",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Cactus",
+  "yc_one_liner": "All-In-One AI Growth Partner. Built for Trades."
  },
  "cair-health": {
   "team_size": 6,
@@ -2492,32 +2513,32 @@
   "yc_one_liner": "The AI Native ERP for the fastest growing companies."
  },
  "canary-technologies": {
-  "team_size": 150,
+  "team_size": 450,
   "yc_batch": "Summer 2018",
   "yc_locations": "New York City, NY, USA; San Francisco, CA, USA",
   "yc_name": "Canary Technologies",
-  "yc_one_liner": "Modernizing the hospitality tech stack. "
+  "yc_one_liner": "The hospitality AI platform powering 20,000+ hotels worldwide"
  },
  "canarytechnologies": {
-  "team_size": 150,
+  "team_size": 450,
   "yc_batch": "Summer 2018",
   "yc_locations": "New York City, NY, USA; San Francisco, CA, USA",
   "yc_name": "Canary Technologies",
-  "yc_one_liner": "Modernizing the hospitality tech stack. "
+  "yc_one_liner": "The hospitality AI platform powering 20,000+ hotels worldwide"
  },
  "candid-health": {
   "team_size": 200,
   "yc_batch": "Winter 2020",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Candid Health",
-  "yc_one_liner": "The autonomous revenue cycle management platform."
+  "yc_one_liner": "The autonomous revenue cycle management platform that eliminates work."
  },
  "candidhealth": {
   "team_size": 200,
   "yc_batch": "Winter 2020",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Candid Health",
-  "yc_one_liner": "The autonomous revenue cycle management platform."
+  "yc_one_liner": "The autonomous revenue cycle management platform that eliminates work."
  },
  "candle": {
   "team_size": 2,
@@ -2590,18 +2611,11 @@
   "yc_one_liner": "Agile commission software to design, deploy & adapt commission plans."
  },
  "capy": {
-  "team_size": 6,
+  "team_size": 7,
   "yc_batch": "Fall 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Capy",
-  "yc_one_liner": "The IDE for the parallel age"
- },
- "carbonchain": {
-  "team_size": 16,
-  "yc_batch": "Summer 2020",
-  "yc_locations": "London, England, United Kingdom",
-  "yc_name": "CarbonChain",
-  "yc_one_liner": "We help companies automate the accounting of their carbon emissions"
+  "yc_one_liner": "Agent swarms for your engineering team"
  },
  "cardboard": {
   "team_size": 8,
@@ -2645,6 +2659,13 @@
   "yc_name": "CareSwift",
   "yc_one_liner": "AI scribe for Ambulance Reports"
  },
+ "carewithcova": {
+  "team_size": 2,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "New York City, NY, USA",
+  "yc_name": "Cova",
+  "yc_one_liner": "Financial infrastructure for family caregiving"
+ },
  "cargo": {
   "team_size": 5,
   "yc_batch": "Summer 2023",
@@ -2658,13 +2679,6 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Carma",
   "yc_one_liner": "The agentic workspace that runs construction operations for profit"
- },
- "cartage": {
-  "team_size": 12,
-  "yc_batch": "Summer 2024",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Cartage",
-  "yc_one_liner": "Autonomous freight coordination"
  },
  "casca": {
   "team_size": 40,
@@ -2695,11 +2709,18 @@
   "yc_one_liner": "Make Banking Magical"
  },
  "casco": {
-  "team_size": 10,
+  "team_size": 20,
   "yc_batch": "Spring 2025",
-  "yc_locations": "",
+  "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Casco",
   "yc_one_liner": "Autonomous security testing for web apps, APIs, cloud, and AI systems"
+ },
+ "casehelp": {
+  "team_size": 4,
+  "yc_batch": "Winter 2026",
+  "yc_locations": "New York City, NY, USA",
+  "yc_name": "Wayco",
+  "yc_one_liner": "AI operator for medlegal cases"
  },
  "cashfree": {
   "team_size": 200,
@@ -2750,13 +2771,6 @@
   "yc_name": "CatchBack Cards",
   "yc_one_liner": "The most thrilling way to create and rip digital collectible packs"
  },
- "cedana": {
-  "team_size": 5,
-  "yc_batch": "Summer 2023",
-  "yc_locations": "New York City, NY, USA; Remote",
-  "yc_name": "Cedana",
-  "yc_one_liner": "Fast, reliable, reproducible AI with GPU live migration"
- },
  "cekura": {
   "team_size": 15,
   "yc_batch": "Fall 2024",
@@ -2806,17 +2820,10 @@
   "yc_name": "Cerulion",
   "yc_one_liner": "Open source operating system for robots"
  },
- "channel3": {
-  "team_size": 5,
-  "yc_batch": "Summer 2025",
-  "yc_locations": "New York City, NY, USA",
-  "yc_name": "Channel3",
-  "yc_one_liner": "Database of every product on the internet"
- },
  "characterquilt": {
   "team_size": 10,
   "yc_batch": "Spring 2026",
-  "yc_locations": "San Francisco, CA, USA",
+  "yc_locations": "New York City, NY, USA",
   "yc_name": "CharacterQuilt",
   "yc_one_liner": "Computer use agents to deploy enterprise marketing campaigns"
  },
@@ -2849,7 +2856,7 @@
   "yc_one_liner": "A payment network connecting nonprofits to the $326B in DAFs"
  },
  "chasi": {
-  "team_size": 2,
+  "team_size": 9,
   "yc_batch": "Winter 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Chasi",
@@ -2860,7 +2867,7 @@
   "yc_batch": "Summer 2014",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Checkr",
-  "yc_one_liner": "People infrastructure for the future of work"
+  "yc_one_liner": "The data platform to verify identity and credentials"
  },
  "chestnut": {
   "team_size": 2,
@@ -2882,6 +2889,13 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Chima",
   "yc_one_liner": "Building infrastructure tools to help large companies customize their\u2026"
+ },
+ "cifrato": {
+  "team_size": 17,
+  "yc_batch": "Winter 2025",
+  "yc_locations": "Bogot\u00e1, Bogota, Colombia; Remote",
+  "yc_name": "Cifrato",
+  "yc_one_liner": "AI Accountant for Accounting Firms"
  },
  "cinder": {
   "team_size": 30,
@@ -3070,14 +3084,7 @@
   "yc_batch": "Winter 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "CloudCruise",
-  "yc_one_liner": "The developer platform for fast and reliable browser agents"
- },
- "cloudglue": {
-  "team_size": 4,
-  "yc_batch": "Summer 2024",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Cloudglue",
-  "yc_one_liner": "The video context layer for AI."
+  "yc_one_liner": "The developer platform for deterministic computer use"
  },
  "cmux": {
   "team_size": 3,
@@ -3089,7 +3096,7 @@
  "coach": {
   "team_size": 4,
   "yc_batch": "Summer 2026",
-  "yc_locations": "San Francisco, CA, USA",
+  "yc_locations": "Paris, \u00cele-de-France, France",
   "yc_name": "COACH",
   "yc_one_liner": "The AI Coach for in person sales reps."
  },
@@ -3115,25 +3122,25 @@
   "yc_one_liner": "Modernizing the police workflow."
  },
  "codeant": {
-  "team_size": 25,
+  "team_size": 30,
   "yc_batch": "Winter 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "CodeAnt AI",
-  "yc_one_liner": "Autonomous offensive and defensive cybersecurity platform"
+  "yc_one_liner": "All-in-one AI security platform: pentesting, code, cloud and network"
  },
  "codeant-ai": {
-  "team_size": 25,
+  "team_size": 30,
   "yc_batch": "Winter 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "CodeAnt AI",
-  "yc_one_liner": "Autonomous offensive and defensive cybersecurity platform"
+  "yc_one_liner": "All-in-one AI security platform: pentesting, code, cloud and network"
  },
  "codeantai": {
-  "team_size": 25,
+  "team_size": 30,
   "yc_batch": "Winter 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "CodeAnt AI",
-  "yc_one_liner": "Autonomous offensive and defensive cybersecurity platform"
+  "yc_one_liner": "All-in-one AI security platform: pentesting, code, cloud and network"
  },
  "codefour": {
   "team_size": 3,
@@ -3211,6 +3218,13 @@
   "yc_locations": "New York City, NY, USA",
   "yc_name": "CollectWise",
   "yc_one_liner": "Automating consumer debt collection with AI"
+ },
+ "colony": {
+  "team_size": 3,
+  "yc_batch": "Winter 2027",
+  "yc_locations": "Waterloo, ON, Canada",
+  "yc_name": "Colony",
+  "yc_one_liner": "Long-range drone network for world data collection "
  },
  "coloop": {
   "team_size": 16,
@@ -3332,7 +3346,7 @@
   "yc_one_liner": "The operating system for shipping and receiving."
  },
  "conduit-ai": {
-  "team_size": 15,
+  "team_size": 24,
   "yc_batch": "Winter 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Conduit",
@@ -3365,6 +3379,34 @@
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Confido",
   "yc_one_liner": "AI-enabled financial automation and intelligence for CPG Brands"
+ },
+ "constant": {
+  "team_size": 2,
+  "yc_batch": "Winter 2023",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Constant",
+  "yc_one_liner": "AI Analysts for the Buy-Side"
+ },
+ "constellation": {
+  "team_size": 6,
+  "yc_batch": "Winter 2026",
+  "yc_locations": "Seattle, WA, USA",
+  "yc_name": "Constellation Space",
+  "yc_one_liner": "Physics-grounded autonomy for satellite link forecasts and fleet ops."
+ },
+ "constellation-space": {
+  "team_size": 6,
+  "yc_batch": "Winter 2026",
+  "yc_locations": "Seattle, WA, USA",
+  "yc_name": "Constellation Space",
+  "yc_one_liner": "Physics-grounded autonomy for satellite link forecasts and fleet ops."
+ },
+ "constellationspace": {
+  "team_size": 6,
+  "yc_batch": "Winter 2026",
+  "yc_locations": "Seattle, WA, USA",
+  "yc_name": "Constellation Space",
+  "yc_one_liner": "Physics-grounded autonomy for satellite link forecasts and fleet ops."
  },
  "conta-simples": {
   "team_size": 130,
@@ -3437,11 +3479,25 @@
   "yc_one_liner": "Workflow software for solar & energy contractors \u2600\ufe0f\ud83d\ude0e"
  },
  "copperlane": {
-  "team_size": 3,
+  "team_size": 4,
   "yc_batch": "Winter 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Copperlane",
   "yc_one_liner": "Agentic Mortgage Origination"
+ },
+ "copycat-ai": {
+  "team_size": 4,
+  "yc_batch": "Winter 2025",
+  "yc_locations": "Seattle, WA, USA",
+  "yc_name": "CopyCat AI",
+  "yc_one_liner": "AI for Commercial Insurance Agencies"
+ },
+ "copycatai": {
+  "team_size": 4,
+  "yc_batch": "Winter 2025",
+  "yc_locations": "Seattle, WA, USA",
+  "yc_name": "CopyCat AI",
+  "yc_one_liner": "AI for Commercial Insurance Agencies"
  },
  "corelayer": {
   "team_size": 3,
@@ -3450,15 +3506,8 @@
   "yc_name": "Corelayer",
   "yc_one_liner": "AI production engineer for regulated industries"
  },
- "corgea": {
-  "team_size": 6,
-  "yc_batch": "Summer 2023",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Corgea",
-  "yc_one_liner": "Corgea finds, and fixes insecure code and packages autonomously. "
- },
  "corgi": {
-  "team_size": 450,
+  "team_size": 600,
   "yc_batch": "Summer 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Corgi",
@@ -3471,19 +3520,19 @@
   "yc_name": "Coris",
   "yc_one_liner": "AI risk and ops platform for Payment Processors, Banks, SaaS\u2026"
  },
- "cosine": {
-  "team_size": 12,
-  "yc_batch": "Winter 2023",
-  "yc_locations": "London, England, United Kingdom",
-  "yc_name": "Cosine",
-  "yc_one_liner": "Fully Agentic SWE"
- },
- "cotera": {
+ "cosmic-robotics": {
   "team_size": 8,
-  "yc_batch": "Winter 2022",
-  "yc_locations": "New York City, NY, USA",
-  "yc_name": "Cotera",
-  "yc_one_liner": "The fastest way to build an AI agent"
+  "yc_batch": "Summer 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Cosmic Robotics",
+  "yc_one_liner": "Autonomous construction on Earth and beyond"
+ },
+ "cosmicrobotics": {
+  "team_size": 8,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Cosmic Robotics",
+  "yc_one_liner": "Autonomous construction on Earth and beyond"
  },
  "cotool": {
   "team_size": 8,
@@ -3527,15 +3576,29 @@
   "yc_name": "Coval",
   "yc_one_liner": "Simulation & Evaluation that scales voice and chat AI agents"
  },
+ "covera": {
+  "team_size": 2,
+  "yc_batch": "Fall 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Covera",
+  "yc_one_liner": "The AI quoting system for insurance brokers"
+ },
+ "covera-agents": {
+  "team_size": 2,
+  "yc_batch": "Fall 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Covera",
+  "yc_one_liner": "The AI quoting system for insurance brokers"
+ },
  "coverage-cat": {
-  "team_size": 4,
+  "team_size": 5,
   "yc_batch": "Summer 2022",
   "yc_locations": "New York City, NY, USA; Remote",
   "yc_name": "Coverage Cat",
   "yc_one_liner": "Consumer Optimized Insurance"
  },
  "coveragecat": {
-  "team_size": 4,
+  "team_size": 5,
   "yc_batch": "Summer 2022",
   "yc_locations": "New York City, NY, USA; Remote",
   "yc_name": "Coverage Cat",
@@ -3554,13 +3617,6 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Cozmo AI",
   "yc_one_liner": "End-to-end AI agents for property claims, from loss report to estimate"
- },
- "cpgscout": {
-  "team_size": 3,
-  "yc_batch": "Winter 2024",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Scout",
-  "yc_one_liner": "AI insights for consumer products"
  },
  "craftwork": {
   "team_size": 50,
@@ -3623,7 +3679,7 @@
   "yc_batch": "Fall 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "CTGT",
-  "yc_one_liner": "The deterministic layer for frontier intelligence"
+  "yc_one_liner": "Applied interpretability lab for AI that has to follow rules"
  },
  "cua": {
   "team_size": 3,
@@ -3631,27 +3687,6 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Cua",
   "yc_one_liner": "Give every agent a cloud desktop"
- },
- "cubic": {
-  "team_size": 6,
-  "yc_batch": "Spring 2025",
-  "yc_locations": "London, England, United Kingdom",
-  "yc_name": "cubic",
-  "yc_one_liner": "AI-powered code review platform"
- },
- "cumulus-labs": {
-  "team_size": 2,
-  "yc_batch": "Winter 2026",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Cumulus Labs",
-  "yc_one_liner": "The Fastest Multimodal Inference OS"
- },
- "cumuluslabs": {
-  "team_size": 2,
-  "yc_batch": "Winter 2026",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Cumulus Labs",
-  "yc_one_liner": "The Fastest Multimodal Inference OS"
  },
  "curacel": {
   "team_size": 30,
@@ -3661,11 +3696,11 @@
   "yc_one_liner": "AI-Powered Infrastructure for Insurance & Healthcare"
  },
  "curri": {
-  "team_size": 104,
+  "team_size": 300,
   "yc_batch": "Summer 2019",
-  "yc_locations": "Los Angeles, CA, USA",
+  "yc_locations": "Ventura, CA, USA",
   "yc_name": "Curri",
-  "yc_one_liner": "Construction & industrial logistics platform."
+  "yc_one_liner": "Moving the world's goods with speed, intelligence, and trust."
  },
  "cyble": {
   "team_size": 197,
@@ -3836,14 +3871,14 @@
   "yc_one_liner": "The all-in-one EMR built for med spas and elective care"
  },
  "dedalus-labs": {
-  "team_size": 8,
+  "team_size": 6,
   "yc_batch": "Summer 2025",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Dedalus Labs",
   "yc_one_liner": "Persistent computers for AI agents"
  },
  "dedaluslabs": {
-  "team_size": 8,
+  "team_size": 6,
   "yc_batch": "Summer 2025",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Dedalus Labs",
@@ -3871,11 +3906,11 @@
   "yc_one_liner": "Robots, parts & RL envs & evals - delivered in 48 hrs / pickup in SF."
  },
  "deepgram": {
-  "team_size": 115,
+  "team_size": 280,
   "yc_batch": "Winter 2016",
-  "yc_locations": "San Francisco, CA, USA; Remote",
+  "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Deepgram",
-  "yc_one_liner": "Building foundational AI for speech transcription and understanding."
+  "yc_one_liner": "Making voice AI conversations actually conversational "
  },
  "deepgrove": {
   "team_size": 3,
@@ -3897,6 +3932,27 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Deepnote",
   "yc_one_liner": "A better data science notebook."
+ },
+ "deepreach": {
+  "team_size": 6,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "DeepReach Inc.",
+  "yc_one_liner": "Network for Physical AI Data Business"
+ },
+ "deepreach-inc": {
+  "team_size": 6,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "DeepReach Inc.",
+  "yc_one_liner": "Network for Physical AI Data Business"
+ },
+ "deepreachinc": {
+  "team_size": 6,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "DeepReach Inc.",
+  "yc_one_liner": "Network for Physical AI Data Business"
  },
  "deeptrace": {
   "team_size": 4,
@@ -3931,28 +3987,28 @@
   "yc_batch": "Summer 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Dench.com",
-  "yc_one_liner": "Workspace for your AI Agents, Build any Workflow."
+  "yc_one_liner": "Find your next customers, run outreach, send gifts, keep deals moving"
  },
  "dench-com": {
   "team_size": 6,
   "yc_batch": "Summer 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Dench.com",
-  "yc_one_liner": "Workspace for your AI Agents, Build any Workflow."
+  "yc_one_liner": "Find your next customers, run outreach, send gifts, keep deals moving"
  },
  "denchcom": {
   "team_size": 6,
   "yc_batch": "Summer 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Dench.com",
-  "yc_one_liner": "Workspace for your AI Agents, Build any Workflow."
+  "yc_one_liner": "Find your next customers, run outreach, send gifts, keep deals moving"
  },
  "denta": {
   "team_size": 3,
   "yc_batch": "Summer 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Denta",
-  "yc_one_liner": "Fortune 500 Dental Benefits"
+  "yc_one_liner": "Health Insurance for Startups"
  },
  "deployparagon": {
   "team_size": 2,
@@ -4059,13 +4115,6 @@
   "yc_name": "Diligent",
   "yc_one_liner": "AI agents for fintech risk and compliance operations"
  },
- "dill": {
-  "team_size": null,
-  "yc_batch": "Winter 2023",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Dill",
-  "yc_one_liner": "Dill is the leading credit-to-cash platform for construction\u2026"
- },
  "dime": {
   "team_size": 3,
   "yc_batch": "Winter 2024",
@@ -4086,13 +4135,6 @@
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Dime",
   "yc_one_liner": "Dime automates administrative busywork at healthcare clinics"
- },
- "dimely": {
-  "team_size": 3,
-  "yc_batch": "Summer 2024",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Dimely",
-  "yc_one_liner": "AI-Powered Spreadsheet for Billing Automation"
  },
  "diode": {
   "team_size": 10,
@@ -4143,6 +4185,13 @@
   "yc_name": "Dispatch",
   "yc_one_liner": "Satellites for Manufacturing in Space"
  },
+ "distr": {
+  "team_size": 4,
+  "yc_batch": "Summer 2024",
+  "yc_locations": "",
+  "yc_name": "Glasskube",
+  "yc_one_liner": "Ship self-hosted software with Distr"
+ },
  "ditto": {
   "team_size": 14,
   "yc_batch": "Winter 2020",
@@ -4179,25 +4228,25 @@
   "yc_one_liner": "AI agents that handle communications for clinics"
  },
  "domu": {
-  "team_size": 50,
+  "team_size": 95,
   "yc_batch": "Summer 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Domu Technology Inc.",
-  "yc_one_liner": "AI Agents for collections"
+  "yc_one_liner": "AI Agents for financial services "
  },
  "domu-technology-inc": {
-  "team_size": 50,
+  "team_size": 95,
   "yc_batch": "Summer 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Domu Technology Inc.",
-  "yc_one_liner": "AI Agents for collections"
+  "yc_one_liner": "AI Agents for financial services "
  },
  "domutechnologyinc": {
-  "team_size": 50,
+  "team_size": 95,
   "yc_batch": "Summer 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Domu Technology Inc.",
-  "yc_one_liner": "AI Agents for collections"
+  "yc_one_liner": "AI Agents for financial services "
  },
  "doola": {
   "team_size": 43,
@@ -4323,7 +4372,7 @@
   "yc_batch": "Fall 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Dualizer",
-  "yc_one_liner": "Agentic physics simulation that debottleneck manufacturing"
+  "yc_one_liner": "Agentic physics simulation that debottlenecks manufacturing"
  },
  "duckie": {
   "team_size": 4,
@@ -4340,7 +4389,7 @@
   "yc_one_liner": "The complete toolkit to sell travel."
  },
  "durate": {
-  "team_size": 3,
+  "team_size": 4,
   "yc_batch": "Fall 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Durate",
@@ -4409,26 +4458,12 @@
   "yc_name": "Eden",
   "yc_one_liner": "Building Clinical Superintelligence."
  },
- "eden-robotics": {
-  "team_size": 4,
-  "yc_batch": "Spring 2026",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Eden Robotics",
-  "yc_one_liner": "Autonomous services for humanity."
- },
  "edenmed": {
   "team_size": 100,
   "yc_batch": "Summer 2018",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Eden",
   "yc_one_liner": "Building Clinical Superintelligence."
- },
- "edenrobotics": {
-  "team_size": 4,
-  "yc_batch": "Spring 2026",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Eden Robotics",
-  "yc_one_liner": "Autonomous services for humanity."
  },
  "edexia": {
   "team_size": 4,
@@ -4536,18 +4571,18 @@
   "yc_one_liner": "Tech-enabled heat pump contractor that cuts costs by 60%"
  },
  "elevate": {
-  "team_size": 10,
+  "team_size": 12,
   "yc_batch": "Summer 2024",
-  "yc_locations": "New York City, NY, USA",
+  "yc_locations": "New York City, NY, USA; Remote",
   "yc_name": "Elevate",
-  "yc_one_liner": "Automated AI data integrations for roll-ups"
+  "yc_one_liner": "The execution layer for services businesses"
  },
  "elevate-2": {
-  "team_size": 10,
+  "team_size": 12,
   "yc_batch": "Summer 2024",
-  "yc_locations": "New York City, NY, USA",
+  "yc_locations": "New York City, NY, USA; Remote",
   "yc_name": "Elevate",
-  "yc_one_liner": "Automated AI data integrations for roll-ups"
+  "yc_one_liner": "The execution layer for services businesses"
  },
  "elip-ai": {
   "team_size": 4,
@@ -4578,18 +4613,18 @@
   "yc_one_liner": "Building the world's first 1:1 AI teacher."
  },
  "eloquent-ai": {
-  "team_size": 5,
+  "team_size": 12,
   "yc_batch": "Spring 2025",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Eloquent AI",
-  "yc_one_liner": "The AI Operator for Financial Services"
+  "yc_one_liner": "AI Operators for financial services, from the front office to the\u2026"
  },
  "eloquentai": {
-  "team_size": 5,
+  "team_size": 12,
   "yc_batch": "Spring 2025",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Eloquent AI",
-  "yc_one_liner": "The AI Operator for Financial Services"
+  "yc_one_liner": "AI Operators for financial services, from the front office to the\u2026"
  },
  "elyos": {
   "team_size": 20,
@@ -4680,7 +4715,7 @@
   "yc_batch": "Winter 2021",
   "yc_locations": "Oslo, Oslo, Norway; Remote",
   "yc_name": "Enode",
-  "yc_one_liner": "Energy Orchestration Platform"
+  "yc_one_liner": "Orchestrating energy for the next grid"
  },
  "entangl": {
   "team_size": 22,
@@ -4731,13 +4766,6 @@
   "yc_name": "Ergo",
   "yc_one_liner": "Ergo is the context layer that helps revenue teams close more deals."
  },
- "escape": {
-  "team_size": 29,
-  "yc_batch": "Winter 2023",
-  "yc_locations": "Paris, \u00cele-de-France, France",
-  "yc_name": "Escape",
-  "yc_one_liner": "Offensive security for the teams that are 100x outnumbered"
- },
  "etleap": {
   "team_size": 11,
   "yc_batch": "Winter 2013",
@@ -4787,12 +4815,40 @@
   "yc_name": "Evidence",
   "yc_one_liner": "Business intelligence as code"
  },
+ "exin-therapeutics": {
+  "team_size": 9,
+  "yc_batch": "Winter 2025",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Exin Therapeutics",
+  "yc_one_liner": "Agentic platform for predictive neuro drug discovery"
+ },
+ "exintherapeutics": {
+  "team_size": 9,
+  "yc_batch": "Winter 2025",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Exin Therapeutics",
+  "yc_one_liner": "Agentic platform for predictive neuro drug discovery"
+ },
  "exonic": {
   "team_size": 3,
   "yc_batch": "Fall 2025",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Exonic",
   "yc_one_liner": "Exonic is an AI-native cell and gene therapeutics company. "
+ },
+ "experiential-labs": {
+  "team_size": 2,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Experiential Labs",
+  "yc_one_liner": "Open source AI gateway that turns your traffic into better models"
+ },
+ "experientiallabs": {
+  "team_size": 2,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Experiential Labs",
+  "yc_one_liner": "Open source AI gateway that turns your traffic into better models"
  },
  "explorex": {
   "team_size": 25,
@@ -4865,14 +4921,14 @@
   "yc_one_liner": "AI agents for banks"
  },
  "fernstone": {
-  "team_size": 5,
+  "team_size": 7,
   "yc_batch": "Fall 2025",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Fernstone",
   "yc_one_liner": "AI-native insurance brokerage. "
  },
  "fieldguide": {
-  "team_size": 200,
+  "team_size": 250,
   "yc_batch": "Summer 2020",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Fieldguide",
@@ -4891,6 +4947,20 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Fifth Door",
   "yc_one_liner": "Create and play games with AI"
+ },
+ "financial-datasets": {
+  "team_size": null,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "New York City, NY, USA",
+  "yc_name": "Financial Datasets",
+  "yc_one_liner": "Connect your agent to the stock market "
+ },
+ "financialdatasets": {
+  "team_size": null,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "New York City, NY, USA",
+  "yc_name": "Financial Datasets",
+  "yc_one_liner": "Connect your agent to the stock market "
  },
  "finch": {
   "team_size": 73,
@@ -4976,19 +5046,12 @@
   "yc_name": "Finto",
   "yc_one_liner": "AI accounting for enterprise finance teams"
  },
- "firebender": {
-  "team_size": 1,
-  "yc_batch": "Winter 2024",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Firebender",
-  "yc_one_liner": "Most powerful coding agent for Android engineers"
- },
  "firecrawl": {
-  "team_size": 3,
+  "team_size": 46,
   "yc_batch": "Summer 2022",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Firecrawl",
-  "yc_one_liner": "Building the library for superintelligence."
+  "yc_one_liner": "The open knowledge economy for AI."
  },
  "first": {
   "team_size": 12,
@@ -5105,7 +5168,7 @@
  "flick": {
   "team_size": 5,
   "yc_batch": "Fall 2025",
-  "yc_locations": "Santa Barbara, CA, USA; Remote",
+  "yc_locations": "San Francisco, CA, USA; Remote",
   "yc_name": "Flick",
   "yc_one_liner": "We Handle AI. You Direct Films."
  },
@@ -5144,19 +5207,26 @@
   "yc_name": "Floot",
   "yc_one_liner": "The app platform inside Claude and ChatGPT."
  },
+ "florin": {
+  "team_size": 3,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Florin",
+  "yc_one_liner": "Florin is an AI-native insurance company that runs autonomously"
+ },
+ "flowmingo": {
+  "team_size": 20,
+  "yc_batch": "Winter 2021",
+  "yc_locations": "Singapore, Singapore; Ho Chi Minh City, Vietnam",
+  "yc_name": "Flowmingo",
+  "yc_one_liner": "Free yet powerful AI interviewer & ATS that comes with free candidates"
+ },
  "flowscope": {
   "team_size": 2,
   "yc_batch": "Spring 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "flowscope",
   "yc_one_liner": "AI implementation firm that maps and automates business processes"
- },
- "flowtel": {
-  "team_size": 5,
-  "yc_batch": "Winter 2025",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Flowtel",
-  "yc_one_liner": "The AI Voice agents for hotels"
  },
  "flutterflow": {
   "team_size": 55,
@@ -5194,7 +5264,7 @@
   "yc_one_liner": "Payments powering people"
  },
  "forge": {
-  "team_size": 7,
+  "team_size": 10,
   "yc_batch": "Winter 2024",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Forge",
@@ -5215,7 +5285,7 @@
   "yc_one_liner": "Software Enabled CNC Parts Supplier"
  },
  "forgehq": {
-  "team_size": 7,
+  "team_size": 10,
   "yc_batch": "Winter 2024",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Forge",
@@ -5229,14 +5299,14 @@
   "yc_one_liner": "Open Source Infrastructure for the Financial Internet"
  },
  "fortuna-health": {
-  "team_size": 29,
+  "team_size": 40,
   "yc_batch": "Summer 2023",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Fortuna Health",
   "yc_one_liner": "TurboTax for Medicaid"
  },
  "fortunahealth": {
-  "team_size": 29,
+  "team_size": 40,
   "yc_batch": "Summer 2023",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Fortuna Health",
@@ -5312,19 +5382,26 @@
   "yc_name": "Freya",
   "yc_one_liner": "Voice AI for Enterprises"
  },
- "front": {
-  "team_size": 5,
-  "yc_batch": "Summer 2021",
-  "yc_locations": "Bengaluru, KA, India",
-  "yc_name": "FrontPage",
-  "yc_one_liner": "Community for 100M Indian Financial Market Traders & Investors"
+ "frontier": {
+  "team_size": 3,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "London, England, United Kingdom",
+  "yc_name": "Frontier Computing",
+  "yc_one_liner": "Frontier grows scalable biological brains as an ML training substrate"
  },
- "frontpage": {
-  "team_size": 5,
-  "yc_batch": "Summer 2021",
-  "yc_locations": "Bengaluru, KA, India",
-  "yc_name": "FrontPage",
-  "yc_one_liner": "Community for 100M Indian Financial Market Traders & Investors"
+ "frontier-computing": {
+  "team_size": 3,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "London, England, United Kingdom",
+  "yc_name": "Frontier Computing",
+  "yc_one_liner": "Frontier grows scalable biological brains as an ML training substrate"
+ },
+ "frontiercomputing": {
+  "team_size": 3,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "London, England, United Kingdom",
+  "yc_name": "Frontier Computing",
+  "yc_one_liner": "Frontier grows scalable biological brains as an ML training substrate"
  },
  "function-of-beauty": {
   "team_size": 300,
@@ -5389,20 +5466,6 @@
   "yc_name": "Garage",
   "yc_one_liner": "America's marketplace for mission-critical assets."
  },
- "gather": {
-  "team_size": 60,
-  "yc_batch": "Summer 2019",
-  "yc_locations": "New York City, NY, USA; San Francisco, CA, USA; Remote",
-  "yc_name": "Gather",
-  "yc_one_liner": "Building a better way to meet online."
- },
- "gather-2": {
-  "team_size": 60,
-  "yc_batch": "Summer 2019",
-  "yc_locations": "New York City, NY, USA; San Francisco, CA, USA; Remote",
-  "yc_name": "Gather",
-  "yc_one_liner": "Building a better way to meet online."
- },
  "gatherhq": {
   "team_size": 9,
   "yc_batch": "Fall 2026",
@@ -5416,6 +5479,13 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Gauge",
   "yc_one_liner": "Gauge helps you get recommended and implemented by AI."
+ },
+ "gauss": {
+  "team_size": 16,
+  "yc_batch": "Winter 2022",
+  "yc_locations": "New York City, NY, USA",
+  "yc_name": "Gauss",
+  "yc_one_liner": "AI agent that helps consumers lower the cost of debt automatically"
  },
  "gecko-robotics": {
   "team_size": 230,
@@ -5523,7 +5593,7 @@
   "yc_one_liner": "A zero inventory, zero returns factory-to-consumer apparel company"
  },
  "getbiostack": {
-  "team_size": 13,
+  "team_size": 14,
   "yc_batch": "Spring 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "BioStack Platforms",
@@ -5553,9 +5623,16 @@
  "getcoach": {
   "team_size": 4,
   "yc_batch": "Summer 2026",
-  "yc_locations": "San Francisco, CA, USA",
+  "yc_locations": "Paris, \u00cele-de-France, France",
   "yc_name": "COACH",
   "yc_one_liner": "The AI Coach for in person sales reps."
+ },
+ "getconduit": {
+  "team_size": 15,
+  "yc_batch": "Winter 2023",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Conduit",
+  "yc_one_liner": "The operating system for shipping and receiving."
  },
  "getcrux": {
   "team_size": 9,
@@ -5571,13 +5648,6 @@
   "yc_name": "Agap\u00e9",
   "yc_one_liner": "Feel close, even when apart. One meaningful conversation at a time."
  },
- "getdot": {
-  "team_size": 6,
-  "yc_batch": "Summer 2021",
-  "yc_locations": "Berlin, Berlin, Germany; Remote",
-  "yc_name": "GetDot",
-  "yc_one_liner": "Your AI Data Analyst"
- },
  "getfinn": {
   "team_size": 5,
   "yc_batch": "Winter 2023",
@@ -5591,13 +5661,6 @@
   "yc_locations": "Austin, TX, USA",
   "yc_name": "HealthKey",
   "yc_one_liner": "AI-powered Patient Identification for Clinical Trials"
- },
- "gethomebase": {
-  "team_size": 20,
-  "yc_batch": "Winter 2021",
-  "yc_locations": "Singapore, Singapore; Ho Chi Minh City, Vietnam",
-  "yc_name": "Homebase",
-  "yc_one_liner": "Personalized rent-to-own real estate financing using technology in SEA"
  },
  "getjust": {
   "team_size": 15,
@@ -5634,13 +5697,6 @@
   "yc_name": "Oxygen",
   "yc_one_liner": "A leading digital bank in the US offering personal and business\u2026"
  },
- "getpennant": {
-  "team_size": 2,
-  "yc_batch": "Summer 2026",
-  "yc_locations": "New York City, NY, USA",
-  "yc_name": "Pennant",
-  "yc_one_liner": "The World Model for Corporate Governance"
- },
  "getpesto": {
   "team_size": 8,
   "yc_batch": "Winter 2021",
@@ -5649,7 +5705,7 @@
   "yc_one_liner": ""
  },
  "getprescience": {
-  "team_size": 5,
+  "team_size": 6,
   "yc_batch": "Summer 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Prescience, Inc.",
@@ -5667,7 +5723,7 @@
   "yc_batch": "Summer 2023",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Prosper",
-  "yc_one_liner": "AI Phone Agents for Healthcare Operations"
+  "yc_one_liner": "AI that turns patient demand into revenue growth"
  },
  "getrevamp": {
   "team_size": 3,
@@ -5746,12 +5802,12 @@
   "yc_name": "Zep AI",
   "yc_one_liner": "The unified context layer for enterprise data"
  },
- "ghosteye": {
-  "team_size": 6,
-  "yc_batch": "Summer 2025",
-  "yc_locations": "New York City, NY, USA",
-  "yc_name": "GhostEye",
-  "yc_one_liner": "Your always-on red team."
+ "getzorba": {
+  "team_size": null,
+  "yc_batch": "Winter 2022",
+  "yc_locations": "Saint Petersburg, FL, USA; Tel Aviv-Yafo, Tel Aviv District, Israel",
+  "yc_name": "Zorba",
+  "yc_one_liner": "AI copilot for real-estate sales teams, powered by proprietary data"
  },
  "giga": {
   "team_size": 30,
@@ -5816,8 +5872,15 @@
   "yc_name": "Glass Health",
   "yc_one_liner": "AI-Powered Clinical Decision Support & Ambient Scribing"
  },
- "glen": {
+ "glasskube": {
   "team_size": 4,
+  "yc_batch": "Summer 2024",
+  "yc_locations": "",
+  "yc_name": "Glasskube",
+  "yc_one_liner": "Ship self-hosted software with Distr"
+ },
+ "glen": {
+  "team_size": 5,
   "yc_batch": "Summer 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Glen",
@@ -5836,13 +5899,6 @@
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Glimpse",
   "yc_one_liner": "Glimpse is the system of action for CPG retail operations"
- },
- "gloglo": {
-  "team_size": 3,
-  "yc_batch": "Winter 2024",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "GloGlo",
-  "yc_one_liner": "Solving autoimmune diseases with AI, starting with type 1 diabetes."
  },
  "go": {
   "team_size": 130,
@@ -5928,6 +5984,13 @@
   "yc_name": "Gojiberry AI",
   "yc_one_liner": "AI Go-To-Market agents for B2B teams"
  },
+ "gojinko": {
+  "team_size": 6,
+  "yc_batch": "Fall 2026",
+  "yc_locations": "Paris, \u00cele-de-France, France",
+  "yc_name": "Jinko",
+  "yc_one_liner": "Travel Search & Booking Infrastructure for AI agents"
+ },
  "goldbelly": {
   "team_size": 125,
   "yc_batch": "Winter 2013",
@@ -6012,6 +6075,13 @@
   "yc_name": "GovernGPT",
   "yc_one_liner": "The RFP Platform Asset Managers Adopt"
  },
+ "gradon": {
+  "team_size": 3,
+  "yc_batch": "Fall 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Gradon",
+  "yc_one_liner": "Legora for AEC (Architecture, Engineering, & Construction) firms"
+ },
  "great-question": {
   "team_size": 41,
   "yc_batch": "Winter 2021",
@@ -6046,13 +6116,6 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Gridware",
   "yc_one_liner": "Protecting the grid today, preparing the grid for tomorrow"
- },
- "gromo": {
-  "team_size": 100,
-  "yc_batch": "Winter 2021",
-  "yc_locations": "Gurugram, HR, India",
-  "yc_name": "GroMo",
-  "yc_one_liner": "App for independent agents to sell financial products in India"
  },
  "groundcontrol": {
   "team_size": 8,
@@ -6089,13 +6152,6 @@
   "yc_name": "GRU Space",
   "yc_one_liner": "Moon Hotel -> The Intergalactic Construction Company of Earth"
  },
- "guac": {
-  "team_size": 7,
-  "yc_batch": "Summer 2023",
-  "yc_locations": "New York City, NY, USA",
-  "yc_name": "Guac",
-  "yc_one_liner": "AI-powered forecasting & replenishment for grocery"
- },
  "guardian-rf": {
   "team_size": 15,
   "yc_batch": "Summer 2024",
@@ -6125,11 +6181,11 @@
   "yc_one_liner": "Making Defense Manufacturing Faster and Cheaper"
  },
  "gusto": {
-  "team_size": 2400,
+  "team_size": 3000,
   "yc_batch": "Winter 2012",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Gusto",
-  "yc_one_liner": "Provides growing businesses with everything to take care of their team"
+  "yc_one_liner": "Growing the small business economy with technology and heart"
  },
  "gym-class": {
   "team_size": 20,
@@ -6187,13 +6243,6 @@
   "yc_name": "Hamming AI",
   "yc_one_liner": "Complete QA platform for voice agents"
  },
- "hammr": {
-  "team_size": 10,
-  "yc_batch": "Winter 2023",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Hammr",
-  "yc_one_liner": "Rippling for the Construction Industry"
- },
  "handle": {
   "team_size": 203,
   "yc_batch": "Winter 2019",
@@ -6241,14 +6290,14 @@
   "yc_batch": "Summer 2023",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "HappyRobot",
-  "yc_one_liner": "Intelligence that runs your operations. "
+  "yc_one_liner": "Putting AI agents to work across enterprises"
  },
- "harbor": {
-  "team_size": 4,
-  "yc_batch": "Spring 2026",
+ "harnessrouter": {
+  "team_size": 3,
+  "yc_batch": "Summer 2023",
   "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Harbor",
-  "yc_one_liner": "AI-native CRO for clinical trial operations"
+  "yc_name": "HarnessRouter",
+  "yc_one_liner": "The world's first unified interface for agent harnesses."
  },
  "harper": {
   "team_size": 25,
@@ -6284,27 +6333,6 @@
   "yc_locations": "New York City, NY, USA; New York, NY, USA; Remote",
   "yc_name": "Haven",
   "yc_one_liner": "Homeownership reimagined for the 21st century."
- },
- "hazel": {
-  "team_size": 7,
-  "yc_batch": "Winter 2024",
-  "yc_locations": "New York City, NY, USA",
-  "yc_name": "Hazel",
-  "yc_one_liner": "AI-enabled procurement for government"
- },
- "hazel-2": {
-  "team_size": 7,
-  "yc_batch": "Winter 2024",
-  "yc_locations": "New York City, NY, USA",
-  "yc_name": "Hazel",
-  "yc_one_liner": "AI-enabled procurement for government"
- },
- "hazelai": {
-  "team_size": 7,
-  "yc_batch": "Winter 2024",
-  "yc_locations": "New York City, NY, USA",
-  "yc_name": "Hazel",
-  "yc_one_liner": "AI-enabled procurement for government"
  },
  "healia": {
   "team_size": 50,
@@ -6403,13 +6431,6 @@
   "yc_locations": "Seattle, WA, USA",
   "yc_name": "Axel Travel",
   "yc_one_liner": "AI agent that saves you money on travel"
- },
- "helloconduit": {
-  "team_size": 15,
-  "yc_batch": "Winter 2023",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Conduit",
-  "yc_one_liner": "The operating system for shipping and receiving."
  },
  "hellocozmo": {
   "team_size": 5,
@@ -6565,6 +6586,20 @@
   "yc_name": "Nimble",
   "yc_one_liner": "Data-driven teacher hiring"
  },
+ "hitpay": {
+  "team_size": 42,
+  "yc_batch": "Summer 2021",
+  "yc_locations": "Singapore, Singapore",
+  "yc_name": "HitPay",
+  "yc_one_liner": "Full-stack payments infrastructure for growing APAC businesses"
+ },
+ "hitpayapp": {
+  "team_size": 42,
+  "yc_batch": "Summer 2021",
+  "yc_locations": "Singapore, Singapore",
+  "yc_name": "HitPay",
+  "yc_one_liner": "Full-stack payments infrastructure for growing APAC businesses"
+ },
  "hockeystack": {
   "team_size": 32,
   "yc_batch": "Summer 2023",
@@ -6578,13 +6613,6 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "HOKALI",
   "yc_one_liner": "After School & Enrichment Activities Marketplace"
- },
- "homebase": {
-  "team_size": 20,
-  "yc_batch": "Winter 2021",
-  "yc_locations": "Singapore, Singapore; Ho Chi Minh City, Vietnam",
-  "yc_name": "Homebase",
-  "yc_one_liner": "Personalized rent-to-own real estate financing using technology in SEA"
  },
  "homli": {
   "team_size": 20,
@@ -6733,13 +6761,6 @@
   "yc_name": "Hyperbound",
   "yc_one_liner": "Revenue Activation Platform"
  },
- "hyperbrowser": {
-  "team_size": 4,
-  "yc_batch": "Summer 2021",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Hyperbrowser",
-  "yc_one_liner": "Web infra for AI agents"
- },
  "hypercubic": {
   "team_size": 7,
   "yc_batch": "Fall 2025",
@@ -6752,7 +6773,7 @@
   "yc_batch": "Winter 2023",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Hyperdesk",
-  "yc_one_liner": "Improve performance marketing with your agents."
+  "yc_one_liner": "The ATS for humans and agents."
  },
  "hyperspell": {
   "team_size": 8,
@@ -6783,7 +6804,7 @@
   "yc_one_liner": "AI-native Operating System for Enterprise Ecommerce Companies"
  },
  "icarus": {
-  "team_size": 50,
+  "team_size": 70,
   "yc_batch": "Fall 2025",
   "yc_locations": "Los Angeles, CA, USA",
   "yc_name": "Icarus",
@@ -6818,14 +6839,14 @@
   "yc_one_liner": "The AI-Native Benefits Brokerage"
  },
  "imagine-ai": {
-  "team_size": 5,
+  "team_size": 4,
   "yc_batch": "Fall 2025",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Imagine AI",
   "yc_one_liner": "We reverse engineer B2B growth, starting with LinkedIn."
  },
  "imagineai": {
-  "team_size": 5,
+  "team_size": 4,
   "yc_batch": "Fall 2025",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Imagine AI",
@@ -6922,19 +6943,12 @@
   "yc_name": "Infera",
   "yc_one_liner": "Control lab instruments with natural language."
  },
- "inferedge": {
-  "team_size": 20,
-  "yc_batch": "Winter 2022",
-  "yc_locations": "MH, India",
-  "yc_name": "InferEdge",
-  "yc_one_liner": "AI solutions for investment firms under a forward deployed model"
- },
  "infinite": {
-  "team_size": 4,
+  "team_size": 8,
   "yc_batch": "Winter 2025",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Infinite",
-  "yc_one_liner": "Global B2B Stablecoin Processor"
+  "yc_one_liner": "AI-native payments & compliance for global business"
  },
  "infinity": {
   "team_size": 15,
@@ -6951,7 +6965,7 @@
   "yc_one_liner": "Business banking for cross-border SMBs & Startups"
  },
  "infisical": {
-  "team_size": 70,
+  "team_size": 85,
   "yc_batch": "Winter 2023",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Infisical",
@@ -7009,37 +7023,23 @@
  "inlet": {
   "team_size": 2,
   "yc_batch": "Summer 2023",
-  "yc_locations": "New York City, NY, USA",
+  "yc_locations": "",
   "yc_name": "Inlet",
   "yc_one_liner": "AI timekeeping for legal professionals."
  },
  "inlet-2": {
   "team_size": 2,
   "yc_batch": "Summer 2023",
-  "yc_locations": "New York City, NY, USA",
+  "yc_locations": "",
   "yc_name": "Inlet",
   "yc_one_liner": "AI timekeeping for legal professionals."
  },
  "inletai": {
   "team_size": 2,
   "yc_batch": "Summer 2023",
-  "yc_locations": "New York City, NY, USA",
+  "yc_locations": "",
   "yc_name": "Inlet",
   "yc_one_liner": "AI timekeeping for legal professionals."
- },
- "inloop-robotics": {
-  "team_size": 10,
-  "yc_batch": "Spring 2026",
-  "yc_locations": "BY, Germany",
-  "yc_name": "InLoop Robotics",
-  "yc_one_liner": "Robotic arms that pick and pack your orders."
- },
- "inlooprobotics": {
-  "team_size": 10,
-  "yc_batch": "Spring 2026",
-  "yc_locations": "BY, Germany",
-  "yc_name": "InLoop Robotics",
-  "yc_one_liner": "Robotic arms that pick and pack your orders."
  },
  "innate": {
   "team_size": 7,
@@ -7146,13 +7146,6 @@
   "yc_name": "Invopop",
   "yc_one_liner": "We help global software companies comply with local tax reporting "
  },
- "iomete": {
-  "team_size": 25,
-  "yc_batch": "Winter 2022",
-  "yc_locations": "San Francisco, CA, USA; Remote",
-  "yc_name": "IOMETE",
-  "yc_one_liner": "Self-hosted data lakehouse platform"
- },
  "ironclad": {
   "team_size": 700,
   "yc_batch": "Summer 2015",
@@ -7256,7 +7249,7 @@
   "yc_batch": "Summer 2018",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Verse Medical",
-  "yc_one_liner": "AI-enabled ordering for medical equipment & supplies"
+  "yc_one_liner": "AI that that turns care plans into delivered care"
  },
  "jiga": {
   "team_size": 25,
@@ -7272,6 +7265,13 @@
   "yc_name": "Jinba",
   "yc_one_liner": "Automate enterprise workflows through chat"
  },
+ "jinko": {
+  "team_size": 6,
+  "yc_batch": "Fall 2026",
+  "yc_locations": "Paris, \u00cele-de-France, France",
+  "yc_name": "Jinko",
+  "yc_one_liner": "Travel Search & Booking Infrastructure for AI agents"
+ },
  "jitx": {
   "team_size": 18,
   "yc_batch": "Summer 2018",
@@ -7285,13 +7285,6 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Attain",
   "yc_one_liner": "One-Stop Shop for Convenience Store Inventory"
- },
- "joincandidhealth": {
-  "team_size": 200,
-  "yc_batch": "Winter 2020",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Candid Health",
-  "yc_one_liner": "The autonomous revenue cycle management platform."
  },
  "joincarma": {
   "team_size": 5,
@@ -7322,7 +7315,7 @@
   "yc_one_liner": "Payments powering people"
  },
  "joinmarble": {
-  "team_size": 3,
+  "team_size": 4,
   "yc_batch": "Summer 2026",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Marble",
@@ -7345,7 +7338,7 @@
  "joinspine": {
   "team_size": 0,
   "yc_batch": "Fall 2026",
-  "yc_locations": "San Francisco, CA, USA",
+  "yc_locations": "Los Angeles, CA, USA",
   "yc_name": "Spine",
   "yc_one_liner": "We run benefits, payroll & compliance for startups, for free"
  },
@@ -7357,7 +7350,7 @@
   "yc_one_liner": "The platform for all your life events."
  },
  "juicebox": {
-  "team_size": 100,
+  "team_size": 130,
   "yc_batch": "Summer 2022",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Juicebox",
@@ -7380,21 +7373,21 @@
  "juno": {
   "team_size": 4,
   "yc_batch": "Spring 2026",
-  "yc_locations": "London, England, United Kingdom",
+  "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Juno",
   "yc_one_liner": "AI Health Assistant for Chronic Illness"
  },
  "juno-chat": {
   "team_size": 4,
   "yc_batch": "Spring 2026",
-  "yc_locations": "London, England, United Kingdom",
+  "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Juno",
   "yc_one_liner": "AI Health Assistant for Chronic Illness"
  },
  "junocompanion": {
   "team_size": 4,
   "yc_batch": "Spring 2026",
-  "yc_locations": "London, England, United Kingdom",
+  "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Juno",
   "yc_one_liner": "AI Health Assistant for Chronic Illness"
  },
@@ -7446,6 +7439,27 @@
   "yc_locations": "Boston, MA, USA",
   "yc_name": "KaiPod Learning",
   "yc_one_liner": "A national network of microschools bringing school choice to every\u2026"
+ },
+ "kairox-systems": {
+  "team_size": 3,
+  "yc_batch": "Fall 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Kairox Systems",
+  "yc_one_liner": "Autonomous drones that fly and swim"
+ },
+ "kairoxsys": {
+  "team_size": 3,
+  "yc_batch": "Fall 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Kairox Systems",
+  "yc_one_liner": "Autonomous drones that fly and swim"
+ },
+ "kairoxsystems": {
+  "team_size": 3,
+  "yc_batch": "Fall 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Kairox Systems",
+  "yc_one_liner": "Autonomous drones that fly and swim"
  },
  "kaizen": {
   "team_size": 6,
@@ -7559,13 +7573,6 @@
   "yc_name": "Keye",
   "yc_one_liner": "The Smartest Private Equity Investor"
  },
- "kilvin": {
-  "team_size": 3,
-  "yc_batch": "Fall 2024",
-  "yc_locations": "New York City, NY, USA",
-  "yc_name": "Kilvin",
-  "yc_one_liner": "Custom software for your business"
- },
  "kingdom": {
   "team_size": 21,
   "yc_batch": "Summer 2020",
@@ -7608,6 +7615,20 @@
   "yc_name": "Kinro",
   "yc_one_liner": "Autonomous insurance brokerage for small businesses"
  },
+ "kinter": {
+  "team_size": 30,
+  "yc_batch": "Winter 2020",
+  "yc_locations": "San Francisco, CA, USA; Remote",
+  "yc_name": "Kinter",
+  "yc_one_liner": "A new kind of power for finance teams"
+ },
+ "kita": {
+  "team_size": 3,
+  "yc_batch": "Winter 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Kita",
+  "yc_one_liner": "Underwrite borrowers around the world in minutes"
+ },
  "kivo-health": {
   "team_size": 40,
   "yc_batch": "Winter 2023",
@@ -7629,54 +7650,47 @@
   "yc_name": "Klaimee",
   "yc_one_liner": "Liability insurance for AI Agents. You deploy agents, we cover you."
  },
- "klarify": {
-  "team_size": 3,
-  "yc_batch": "Spring 2026",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Klarify",
-  "yc_one_liner": "AI Agent for Therapists"
- },
  "klavis": {
-  "team_size": 5,
+  "team_size": 6,
   "yc_batch": "Spring 2025",
   "yc_locations": "",
   "yc_name": "Klavis AI",
   "yc_one_liner": "RL environments and training data for frontier AI labs"
  },
  "klavis-ai": {
-  "team_size": 5,
+  "team_size": 6,
   "yc_batch": "Spring 2025",
   "yc_locations": "",
   "yc_name": "Klavis AI",
   "yc_one_liner": "RL environments and training data for frontier AI labs"
  },
  "klavisai": {
-  "team_size": 5,
+  "team_size": 6,
   "yc_batch": "Spring 2025",
   "yc_locations": "",
   "yc_name": "Klavis AI",
   "yc_one_liner": "RL environments and training data for frontier AI labs"
  },
  "knowtex": {
-  "team_size": null,
+  "team_size": 35,
   "yc_batch": "Summer 2022",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Knowtex",
   "yc_one_liner": "Making doctors 2x more efficient with AI note-taking & charge capture"
  },
  "kobalt-labs": {
-  "team_size": 15,
+  "team_size": 18,
   "yc_batch": "Summer 2023",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Kobalt Labs",
-  "yc_one_liner": "AI-powered risk and compliance for financial institutions"
+  "yc_one_liner": "AI-powered risk and compliance for finance and enterprise"
  },
  "kobaltlabs": {
-  "team_size": 15,
+  "team_size": 18,
   "yc_batch": "Summer 2023",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Kobalt Labs",
-  "yc_one_liner": "AI-powered risk and compliance for financial institutions"
+  "yc_one_liner": "AI-powered risk and compliance for finance and enterprise"
  },
  "kodex": {
   "team_size": 30,
@@ -7714,11 +7728,11 @@
   "yc_one_liner": "USDC-Smart Neobank for Latinos. "
  },
  "koyal": {
-  "team_size": 5,
+  "team_size": 12,
   "yc_batch": "Fall 2025",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Koyal",
-  "yc_one_liner": "Agentic AI Filmmaking Platform"
+  "yc_one_liner": "The AI Film Company"
  },
  "kuli": {
   "team_size": 1,
@@ -7730,9 +7744,9 @@
  "lab0": {
   "team_size": 10,
   "yc_batch": "Spring 2026",
-  "yc_locations": "Bengaluru, KA, India",
+  "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Lab0",
-  "yc_one_liner": "Agent harness for ERP implementations"
+  "yc_one_liner": "AI accelerators for enterprise ERP implementations"
  },
  "lago": {
   "team_size": 27,
@@ -7758,14 +7772,14 @@
  "lamb-labs": {
   "team_size": 0,
   "yc_batch": "Summer 2026",
-  "yc_locations": "San Francisco, CA, USA",
+  "yc_locations": "London, England, United Kingdom",
   "yc_name": "Lamb Labs",
   "yc_one_liner": "Lightning fast chips with hardcoded AI models"
  },
  "lamblabs": {
   "team_size": 0,
   "yc_batch": "Summer 2026",
-  "yc_locations": "San Francisco, CA, USA",
+  "yc_locations": "London, England, United Kingdom",
   "yc_name": "Lamb Labs",
   "yc_one_liner": "Lightning fast chips with hardcoded AI models"
  },
@@ -7826,11 +7840,11 @@
   "yc_one_liner": "Infrastructure to power every customer interaction."
  },
  "latent": {
-  "team_size": 140,
-  "yc_batch": "Winter 2023",
+  "team_size": 2,
+  "yc_batch": "Fall 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Latent",
-  "yc_one_liner": "Clinical AI that gets life-changing medicine to the people who need it"
+  "yc_one_liner": "Automated post-training for LLMs"
  },
  "latenthealth": {
   "team_size": 140,
@@ -7840,13 +7854,6 @@
   "yc_one_liner": "Clinical AI that gets life-changing medicine to the people who need it"
  },
  "lato": {
-  "team_size": 2,
-  "yc_batch": "Summer 2026",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "LATO",
-  "yc_one_liner": "Predict how market participants behave"
- },
- "latolabs": {
   "team_size": 2,
   "yc_batch": "Summer 2026",
   "yc_locations": "San Francisco, CA, USA",
@@ -7944,13 +7951,6 @@
   "yc_name": "Legalist",
   "yc_one_liner": "Legal investment firm"
  },
- "legalos": {
-  "team_size": 3,
-  "yc_batch": "Winter 2026",
-  "yc_locations": "San Francisco, CA, USA; Remote",
-  "yc_name": "LegalOS",
-  "yc_one_liner": "The AI-Native Immigration Law Firm"
- },
  "legion-health": {
   "team_size": 11,
   "yc_batch": "Summer 2021",
@@ -8006,6 +8006,13 @@
   "yc_locations": "Chicago, IL, USA",
   "yc_name": "Letter AI",
   "yc_one_liner": "End-to-end content, learning, & deal intelligence for B2B sales teams"
+ },
+ "letterdrop": {
+  "team_size": 10,
+  "yc_batch": "Winter 2020",
+  "yc_locations": "New York City, NY, USA",
+  "yc_name": "Letterdrop",
+  "yc_one_liner": "Get into the competitive deals you can't see"
  },
  "lfcarry": {
   "team_size": 3,
@@ -8064,14 +8071,14 @@
   "yc_one_liner": "Software factory for product teams"
  },
  "lim": {
-  "team_size": 1,
+  "team_size": 8,
   "yc_batch": "Spring 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Limrun",
   "yc_one_liner": "Extend cloud sandboxes with iOS, Android and more"
  },
  "limrun": {
-  "team_size": 1,
+  "team_size": 8,
   "yc_batch": "Spring 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Limrun",
@@ -8131,7 +8138,7 @@
   "yc_batch": "Winter 2021",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "LiveFlow",
-  "yc_one_liner": "The Unified AI-ERP & FP&A Platform"
+  "yc_one_liner": "The agentic accounting & FP&A platform for QuickBooks"
  },
  "living-carbon": {
   "team_size": 40,
@@ -8203,12 +8210,33 @@
   "yc_name": "loopfour",
   "yc_one_liner": "Workflow automation, without AI hallucinations."
  },
+ "loops": {
+  "team_size": 10,
+  "yc_batch": "Winter 2022",
+  "yc_locations": "Washington, DC, USA; Remote",
+  "yc_name": "Loops",
+  "yc_one_liner": "Email sending for software companies"
+ },
  "lootrush": {
   "team_size": null,
   "yc_batch": "Summer 2021",
   "yc_locations": "San Francisco, CA, USA; Remote",
   "yc_name": "LootRush",
   "yc_one_liner": "The global operating account you truly deserve."
+ },
+ "luca-iq": {
+  "team_size": 5,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Luca IQ",
+  "yc_one_liner": "API-first tax engine for CPA firms and developers"
+ },
+ "lucaiq": {
+  "team_size": 5,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Luca IQ",
+  "yc_one_liner": "API-first tax engine for CPA firms and developers"
  },
  "lucebox": {
   "team_size": 2,
@@ -8274,25 +8302,11 @@
   "yc_one_liner": "AI-powered scalable infrastructure + mental health services, starting\u2026"
  },
  "luthor": {
-  "team_size": 3,
+  "team_size": 6,
   "yc_batch": "Fall 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Luthor",
-  "yc_one_liner": "Real-time governance for enterprise communications"
- },
- "macadamia": {
-  "team_size": 2,
-  "yc_batch": "Winter 2025",
-  "yc_locations": "Amsterdam, NH, Netherlands",
-  "yc_name": "Macadamia",
-  "yc_one_liner": "AI Agents for Complex Engineering Projects"
- },
- "macadamialabs": {
-  "team_size": 2,
-  "yc_batch": "Winter 2025",
-  "yc_locations": "Amsterdam, NH, Netherlands",
-  "yc_name": "Macadamia",
-  "yc_one_liner": "AI Agents for Complex Engineering Projects"
+  "yc_one_liner": "Marketing compliance for regulated financial services"
  },
  "mach9": {
   "team_size": 25,
@@ -8308,20 +8322,6 @@
   "yc_name": "MadeThis",
   "yc_one_liner": "The autonomous business platform"
  },
- "mage-legal": {
-  "team_size": 2,
-  "yc_batch": "Summer 2024",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Mage Legal",
-  "yc_one_liner": "Automatic AI Legal Diligence"
- },
- "magelegal": {
-  "team_size": 2,
-  "yc_batch": "Summer 2024",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Mage Legal",
-  "yc_one_liner": "Automatic AI Legal Diligence"
- },
  "magic": {
   "team_size": 350,
   "yc_batch": "Winter 2015",
@@ -8334,14 +8334,14 @@
   "yc_batch": "Winter 2023",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Magic Patterns",
-  "yc_one_liner": "The design layer of your software facotry. "
+  "yc_one_liner": "AI prototyping tool"
  },
  "magicpatterns": {
   "team_size": 10,
   "yc_batch": "Winter 2023",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Magic Patterns",
-  "yc_one_liner": "The design layer of your software facotry. "
+  "yc_one_liner": "AI prototyping tool"
  },
  "magnetic": {
   "team_size": 10,
@@ -8385,6 +8385,20 @@
   "yc_name": "Manicule",
   "yc_one_liner": "AgentRel \u2014 Devrel For Agents"
  },
+ "mantle-machines": {
+  "team_size": 3,
+  "yc_batch": "Fall 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Mantle Machines",
+  "yc_one_liner": "The pit crew for machines and robots."
+ },
+ "mantlemachines": {
+  "team_size": 3,
+  "yc_batch": "Fall 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Mantle Machines",
+  "yc_one_liner": "The pit crew for machines and robots."
+ },
  "manufact": {
   "team_size": 5,
   "yc_batch": "Summer 2025",
@@ -8400,7 +8414,7 @@
   "yc_one_liner": "Agents for Industrials"
  },
  "marble": {
-  "team_size": 3,
+  "team_size": 4,
   "yc_batch": "Summer 2026",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Marble",
@@ -8504,6 +8518,13 @@
   "yc_name": "May Mobility",
   "yc_one_liner": "Transforming cities and rural areas through AV transit and technology"
  },
+ "mayter": {
+  "team_size": 2,
+  "yc_batch": "Winter 2027",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Mayter",
+  "yc_one_liner": "Robot-powered mechanic shops"
+ },
  "maywood": {
   "team_size": 5,
   "yc_batch": "Winter 2026",
@@ -8574,20 +8595,6 @@
   "yc_name": "Measured",
   "yc_one_liner": "Telemedicine platform for chronic conditions like obesity"
  },
- "mederva": {
-  "team_size": 13,
-  "yc_batch": "Winter 2022",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Mederva",
-  "yc_one_liner": "Longevity for the 99%."
- },
- "medervahealth": {
-  "team_size": 13,
-  "yc_batch": "Winter 2022",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Mederva",
-  "yc_one_liner": "Longevity for the 99%."
- },
  "medme-health": {
   "team_size": 60,
   "yc_batch": "Winter 2021",
@@ -8602,6 +8609,13 @@
   "yc_name": "MedMe Health",
   "yc_one_liner": "Software for pharmacies to move beyond dispensing"
  },
+ "mednet": {
+  "team_size": 35,
+  "yc_batch": "Winter 2017",
+  "yc_locations": "New York City, NY, USA",
+  "yc_name": "Mednet",
+  "yc_one_liner": "Mednet helps doctors answer their toughest clinical questions \u2014\u2026"
+ },
  "medplum": {
   "team_size": 20,
   "yc_batch": "Summer 2022",
@@ -8615,13 +8629,6 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Alder",
   "yc_one_liner": "AI employees for finance and accounting"
- },
- "mem0": {
-  "team_size": 10,
-  "yc_batch": "Summer 2024",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Mem0",
-  "yc_one_liner": "The Memory layer for AI Agents"
  },
  "mercura": {
   "team_size": 25,
@@ -8705,7 +8712,7 @@
   "yc_batch": "Winter 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Meticulate",
-  "yc_one_liner": "Making it easy for B2B sales teams to send stellar outbound"
+  "yc_one_liner": "Indexing the physical world for AI agents, starting with industrial\u2026"
  },
  "meticulous": {
   "team_size": 15,
@@ -8715,11 +8722,11 @@
   "yc_one_liner": "Automated e2e screenshot testing without writing or maintaining tests"
  },
  "metorial": {
-  "team_size": 4,
+  "team_size": 8,
   "yc_batch": "Fall 2025",
-  "yc_locations": "Vienna, Vienna, Austria; Remote",
+  "yc_locations": "San Francisco, CA, USA; Remote",
   "yc_name": "Metorial",
-  "yc_one_liner": "Open-source MCP gateway for AI enablement: MCP servers and Skills for\u2026"
+  "yc_one_liner": "MCP gateway and AI control plane: MCP servers, Claude Skills and AI\u2026"
  },
  "metriport": {
   "team_size": 29,
@@ -8754,12 +8761,12 @@
   "yc_batch": "Summer 2021",
   "yc_locations": "Singapore, Singapore",
   "yc_name": "MindFi",
-  "yc_one_liner": "Transforming Mental Health for Corporate Asia"
+  "yc_one_liner": "A modern mental health platform for global and distributed teams"
  },
  "mindfort": {
   "team_size": 6,
   "yc_batch": "Spring 2025",
-  "yc_locations": "Los Angeles, CA, USA",
+  "yc_locations": "San Francisco, CA, USA",
   "yc_name": "MindFort",
   "yc_one_liner": "Autonomous Security Swarms"
  },
@@ -8771,7 +8778,7 @@
   "yc_one_liner": "Mineflow predicts the shape and location of mineral deposits"
  },
  "minicor": {
-  "team_size": 9,
+  "team_size": 7,
   "yc_batch": "Spring 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Minicor",
@@ -8861,6 +8868,20 @@
   "yc_name": "Miyagi Labs",
   "yc_one_liner": "AI tutors for exam prep"
  },
+ "mobius-materials": {
+  "team_size": 6,
+  "yc_batch": "Summer 2020",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Mobius Materials",
+  "yc_one_liner": "The spot market for semiconductors"
+ },
+ "mobiusmaterials": {
+  "team_size": 6,
+  "yc_batch": "Summer 2020",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Mobius Materials",
+  "yc_one_liner": "The spot market for semiconductors"
+ },
  "mochacare": {
   "team_size": 2,
   "yc_batch": "Winter 2026",
@@ -8938,20 +8959,6 @@
   "yc_name": "Monumint",
   "yc_one_liner": "Conversational AI purpose-built for financial services"
  },
- "moonset-health": {
-  "team_size": 6,
-  "yc_batch": "Fall 2024",
-  "yc_locations": "Seattle, WA, USA",
-  "yc_name": "Moonset Health",
-  "yc_one_liner": "AI for Post-Acute Senior Care (Hospice, Home Health, Skilled Nursing\u2026"
- },
- "moonsethealth": {
-  "team_size": 6,
-  "yc_batch": "Fall 2024",
-  "yc_locations": "Seattle, WA, USA",
-  "yc_name": "Moonset Health",
-  "yc_one_liner": "AI for Post-Acute Senior Care (Hospice, Home Health, Skilled Nursing\u2026"
- },
  "moonvalley": {
   "team_size": 95,
   "yc_batch": "Winter 2021",
@@ -8992,14 +8999,14 @@
   "yc_batch": "Spring 2025",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "MorphoAI",
-  "yc_one_liner": "Software tool for designing robots and machines "
+  "yc_one_liner": "Hardware foundation models to invent new mechanical products"
  },
  "morphoai": {
   "team_size": 12,
   "yc_batch": "Spring 2025",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "MorphoAI",
-  "yc_one_liner": "Software tool for designing robots and machines "
+  "yc_one_liner": "Hardware foundation models to invent new mechanical products"
  },
  "mosaic": {
   "team_size": 5,
@@ -9021,6 +9028,13 @@
   "yc_locations": "San Francisco, CA, USA; Remote",
   "yc_name": "MSPilot",
   "yc_one_liner": "Turn AI adoption into a recurring revenue line."
+ },
+ "multifactor": {
+  "team_size": 6,
+  "yc_batch": "Fall 2025",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Multifactor",
+  "yc_one_liner": "Zero-trust authentication, authorization, and auditing for AI agents"
  },
  "multiplier": {
   "team_size": 3,
@@ -9077,13 +9091,6 @@
   "yc_locations": "London, England, United Kingdom",
   "yc_name": "Mytos",
   "yc_one_liner": "Robotic human cell manufacturing"
- },
- "myturnstone": {
-  "team_size": 3,
-  "yc_batch": "Winter 2026",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Turnstone",
-  "yc_one_liner": "The best model-agnostic Grokbot alternative"
  },
  "nabis": {
   "team_size": 700,
@@ -9415,11 +9422,11 @@
   "yc_one_liner": "The Notabene platform is the trust layer for global money movement."
  },
  "nourish": {
-  "team_size": 250,
+  "team_size": 400,
   "yc_batch": "Winter 2021",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Nourish",
-  "yc_one_liner": "Telehealth dietitians covered by insurance"
+  "yc_one_liner": "Virtual lifestyle medicine practice"
  },
  "nova-credit": {
   "team_size": 100,
@@ -9441,6 +9448,13 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Novaflow",
   "yc_one_liner": "The AI data analyst for biology labs"
+ },
+ "novelcare": {
+  "team_size": 12,
+  "yc_batch": "Winter 2023",
+  "yc_locations": "New York City, NY, USA",
+  "yc_name": "Novelcare",
+  "yc_one_liner": "Empowering every doctor and every patient to participate in research"
  },
  "novig": {
   "team_size": 55,
@@ -9464,14 +9478,14 @@
   "yc_one_liner": "AI-native platform for corporate meetings and events"
  },
  "nox-metals": {
-  "team_size": 73,
+  "team_size": 85,
   "yc_batch": "Summer 2025",
   "yc_locations": "Detroit, MI, USA",
   "yc_name": "Nox Metals",
   "yc_one_liner": "Supplying America's Industrial Base"
  },
  "noxmetals": {
-  "team_size": 73,
+  "team_size": 85,
   "yc_batch": "Summer 2025",
   "yc_locations": "Detroit, MI, USA",
   "yc_name": "Nox Metals",
@@ -9484,22 +9498,8 @@
   "yc_name": "Nozomio",
   "yc_one_liner": "creators of folk.com"
  },
- "nucleo": {
-  "team_size": 2,
-  "yc_batch": "Fall 2025",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Nucleo",
-  "yc_one_liner": "The first Agentic platform for Oncology"
- },
- "nucleoresearch": {
-  "team_size": 2,
-  "yc_batch": "Fall 2025",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Nucleo",
-  "yc_one_liner": "The first Agentic platform for Oncology"
- },
  "numen": {
-  "team_size": 18,
+  "team_size": 21,
   "yc_batch": "Summer 2023",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Numen",
@@ -9518,6 +9518,27 @@
   "yc_locations": "Frisco, TX, USA",
   "yc_name": "OctaPulse",
   "yc_one_liner": "OctaPulse builds computer vision and robotics for fish farms and\u2026"
+ },
+ "octolane": {
+  "team_size": 4,
+  "yc_batch": "Winter 2024",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Octolane AI",
+  "yc_one_liner": "Self-driving AI CRM"
+ },
+ "octolane-ai": {
+  "team_size": 4,
+  "yc_batch": "Winter 2024",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Octolane AI",
+  "yc_one_liner": "Self-driving AI CRM"
+ },
+ "octolaneai": {
+  "team_size": 4,
+  "yc_batch": "Winter 2024",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Octolane AI",
+  "yc_one_liner": "Self-driving AI CRM"
  },
  "ocular-ai": {
   "team_size": 8,
@@ -9589,19 +9610,26 @@
   "yc_name": "Okteto",
   "yc_one_liner": "Ephemeral environments on Kubernetes"
  },
- "olympian-motors": {
+ "olympus": {
   "team_size": 10,
   "yc_batch": "Winter 2022",
   "yc_locations": "New York City, NY, USA",
-  "yc_name": "Olympian Motors",
-  "yc_one_liner": "Next-generation, modular electric vehicles"
+  "yc_name": "Olympus Auto",
+  "yc_one_liner": "Building timeless electric cars and open-source EV platforms."
  },
- "olympianmotors": {
+ "olympus-auto": {
   "team_size": 10,
   "yc_batch": "Winter 2022",
   "yc_locations": "New York City, NY, USA",
-  "yc_name": "Olympian Motors",
-  "yc_one_liner": "Next-generation, modular electric vehicles"
+  "yc_name": "Olympus Auto",
+  "yc_one_liner": "Building timeless electric cars and open-source EV platforms."
+ },
+ "olympusauto": {
+  "team_size": 10,
+  "yc_batch": "Winter 2022",
+  "yc_locations": "New York City, NY, USA",
+  "yc_name": "Olympus Auto",
+  "yc_one_liner": "Building timeless electric cars and open-source EV platforms."
  },
  "omnistrate": {
   "team_size": 25,
@@ -9609,6 +9637,13 @@
   "yc_locations": "San Francisco, CA, USA; Remote",
   "yc_name": "Omnistrate",
   "yc_one_liner": "Build your control plane to deploy your product in your customer VPC\u2026"
+ },
+ "oncactus": {
+  "team_size": 10,
+  "yc_batch": "Spring 2025",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Cactus",
+  "yc_one_liner": "All-In-One AI Growth Partner. Built for Trades."
  },
  "ondeck-ai": {
   "team_size": 6,
@@ -9632,11 +9667,11 @@
   "yc_one_liner": "World models for robot evals and training."
  },
  "onechronos": {
-  "team_size": 75,
+  "team_size": 90,
   "yc_batch": "Summer 2016",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "OneChronos",
-  "yc_one_liner": "The Smart Market Powering The Future"
+  "yc_one_liner": "High-fidelity markets for finance and the agentic economy."
  },
  "onefin": {
   "team_size": 50,
@@ -9687,6 +9722,13 @@
   "yc_name": "OneStop",
   "yc_one_liner": "The local social network: what's going on a few blocks from you."
  },
+ "onetext": {
+  "team_size": 6,
+  "yc_batch": "Winter 2023",
+  "yc_locations": "San Francisco, CA, USA; Remote",
+  "yc_name": "OneText",
+  "yc_one_liner": "Frictionless payments via SMS"
+ },
  "onlook": {
   "team_size": 4,
   "yc_batch": "Winter 2025",
@@ -9697,21 +9739,35 @@
  "ooak-data": {
   "team_size": 27,
   "yc_batch": "Summer 2026",
-  "yc_locations": "San Francisco, CA, USA",
+  "yc_locations": "Paris, \u00cele-de-France, France",
   "yc_name": "Ooak Data",
   "yc_one_liner": "We turn company data into training data"
  },
  "ooakdata": {
   "team_size": 27,
   "yc_batch": "Summer 2026",
-  "yc_locations": "San Francisco, CA, USA",
+  "yc_locations": "Paris, \u00cele-de-France, France",
   "yc_name": "Ooak Data",
   "yc_one_liner": "We turn company data into training data"
+ },
+ "opalite-health": {
+  "team_size": 3,
+  "yc_batch": "Winter 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Opalite Health",
+  "yc_one_liner": "Helping Healthcare Providers Speak Any Language "
+ },
+ "opalitehealth": {
+  "team_size": 3,
+  "yc_batch": "Winter 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Opalite Health",
+  "yc_one_liner": "Helping Healthcare Providers Speak Any Language "
  },
  "open": {
   "team_size": 22,
   "yc_batch": "Winter 2024",
-  "yc_locations": "Amman, Amman Governorate, Jordan",
+  "yc_locations": "San Francisco, CA, USA; Remote",
   "yc_name": "Open",
   "yc_one_liner": "Enterprise AI customer support"
  },
@@ -9972,10 +10028,10 @@
   "yc_batch": "Summer 2023",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Outset",
-  "yc_one_liner": "AI-powered user interviews"
+  "yc_one_liner": "The AI platform for understanding and simulating customers"
  },
  "overlap": {
-  "team_size": 9,
+  "team_size": 12,
   "yc_batch": "Summer 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Overlap",
@@ -10042,7 +10098,7 @@
   "yc_batch": "Winter 2023",
   "yc_locations": "",
   "yc_name": "Pair AI",
-  "yc_one_liner": "Reimagining education with short form video and AI"
+  "yc_one_liner": "World Model of the Global Economy"
  },
  "pair-team": {
   "team_size": 500,
@@ -10056,7 +10112,7 @@
   "yc_batch": "Winter 2023",
   "yc_locations": "",
   "yc_name": "Pair AI",
-  "yc_one_liner": "Reimagining education with short form video and AI"
+  "yc_one_liner": "World Model of the Global Economy"
  },
  "pairteam": {
   "team_size": 500,
@@ -10107,40 +10163,54 @@
   "yc_name": "Pangolin",
   "yc_one_liner": "Open networking and security for your workforce, AI agents, and infra"
  },
- "paradedb": {
-  "team_size": 11,
-  "yc_batch": "Summer 2023",
+ "parabolic": {
+  "team_size": 3,
+  "yc_batch": "Winter 2024",
   "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "ParadeDB",
-  "yc_one_liner": "You should just use Postgres."
+  "yc_name": "Parabolic Bio",
+  "yc_one_liner": "Solving autoimmune diseases with AI, starting with type 1 diabetes."
+ },
+ "parabolic-bio": {
+  "team_size": 3,
+  "yc_batch": "Winter 2024",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Parabolic Bio",
+  "yc_one_liner": "Solving autoimmune diseases with AI, starting with type 1 diabetes."
+ },
+ "parabolicbio": {
+  "team_size": 3,
+  "yc_batch": "Winter 2024",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Parabolic Bio",
+  "yc_one_liner": "Solving autoimmune diseases with AI, starting with type 1 diabetes."
  },
  "paradev": {
   "team_size": 4,
   "yc_batch": "Spring 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Paradev (formerly Superset)",
-  "yc_one_liner": "Building self-improving software"
+  "yc_one_liner": "Run an army of coding agents"
  },
  "paradevformerlysuperset": {
   "team_size": 4,
   "yc_batch": "Spring 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Paradev (formerly Superset)",
-  "yc_one_liner": "Building self-improving software"
+  "yc_one_liner": "Run an army of coding agents"
  },
  "paradigm": {
-  "team_size": 8,
+  "team_size": 12,
   "yc_batch": "Winter 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Paradigm",
-  "yc_one_liner": "A reimagined workspace with AI at its core"
+  "yc_one_liner": "The knowledge layer for financial firms"
  },
  "paradigmai": {
-  "team_size": 8,
+  "team_size": 12,
   "yc_batch": "Winter 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Paradigm",
-  "yc_one_liner": "A reimagined workspace with AI at its core"
+  "yc_one_liner": "The knowledge layer for financial firms"
  },
  "paragon": {
   "team_size": 2,
@@ -10183,13 +10253,6 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Parametric",
   "yc_one_liner": "Physical businesses that run themselves"
- },
- "parasma": {
-  "team_size": 2,
-  "yc_batch": "Summer 2026",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Parasma",
-  "yc_one_liner": "Replacing GPUs with human brain cells"
  },
  "parsewise": {
   "team_size": 5,
@@ -10303,13 +10366,6 @@
   "yc_name": "Pelago",
   "yc_one_liner": "The world's first digital clinic for substance use management"
  },
- "pennant": {
-  "team_size": 2,
-  "yc_batch": "Summer 2026",
-  "yc_locations": "New York City, NY, USA",
-  "yc_name": "Pennant",
-  "yc_one_liner": "The World Model for Corporate Governance"
- },
  "people": {
   "team_size": 300,
   "yc_batch": "Summer 2016",
@@ -10380,6 +10436,20 @@
   "yc_name": "PerfectBit, Inc.",
   "yc_one_liner": "Robotics"
  },
+ "perit": {
+  "team_size": 47,
+  "yc_batch": "Fall 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Perit.AI",
+  "yc_one_liner": "Expert-collected voice and RL training data for frontier AI labs"
+ },
+ "peritai": {
+  "team_size": 47,
+  "yc_batch": "Fall 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Perit.AI",
+  "yc_one_liner": "Expert-collected voice and RL training data for frontier AI labs"
+ },
  "permitflow": {
   "team_size": 80,
   "yc_batch": "Winter 2022",
@@ -10442,6 +10512,20 @@
   "yc_locations": "Toronto, ON, Canada",
   "yc_name": "Phoenix",
   "yc_one_liner": "Canada's digital health clinic for men"
+ },
+ "phone-harness": {
+  "team_size": 1,
+  "yc_batch": "Fall 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Phone Harness",
+  "yc_one_liner": "Let your agent use phones"
+ },
+ "phoneharness": {
+  "team_size": 1,
+  "yc_batch": "Fall 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Phone Harness",
+  "yc_one_liner": "Let your agent use phones"
  },
  "phonely": {
   "team_size": 10,
@@ -10556,14 +10640,14 @@
   "yc_one_liner": "AI Platform for Architects and Engineers"
  },
  "pivot-robotics": {
-  "team_size": 8,
+  "team_size": 10,
   "yc_batch": "Winter 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Pivot Robotics",
   "yc_one_liner": "AI for Robot Arms in Factories"
  },
  "pivotrobotics": {
-  "team_size": 8,
+  "team_size": 10,
   "yc_batch": "Winter 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Pivot Robotics",
@@ -10582,27 +10666,6 @@
   "yc_locations": "New York City, NY, USA; Brooklyn, NY, USA",
   "yc_name": "Players' Lounge",
   "yc_one_liner": "Win money betting on yourself playing AAA video games"
- },
- "plena": {
-  "team_size": null,
-  "yc_batch": "Spring 2026",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Plena Health",
-  "yc_one_liner": "Plena is the AI operating system for specialty medical practices"
- },
- "plena-health": {
-  "team_size": null,
-  "yc_batch": "Spring 2026",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Plena Health",
-  "yc_one_liner": "Plena is the AI operating system for specialty medical practices"
- },
- "plenahealth": {
-  "team_size": null,
-  "yc_batch": "Spring 2026",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Plena Health",
-  "yc_one_liner": "Plena is the AI operating system for specialty medical practices"
  },
  "plexe": {
   "team_size": 2,
@@ -10658,7 +10721,7 @@
   "yc_batch": "Winter 2016",
   "yc_locations": "Lehi, UT, USA",
   "yc_name": "Podium",
-  "yc_one_liner": "Get more leads. Make more money. "
+  "yc_one_liner": "The #1 AI Operating System for local business"
  },
  "poh": {
   "team_size": 5,
@@ -10666,13 +10729,6 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Proof of Human",
   "yc_one_liner": "continuous human verification without CAPTCHAs or user friction"
- },
- "pointhound": {
-  "team_size": 5,
-  "yc_batch": "Summer 2023",
-  "yc_locations": "Remote",
-  "yc_name": "Pointhound",
-  "yc_one_liner": "Earn and redeem credit card points for free flights"
  },
  "pointone": {
   "team_size": 35,
@@ -10779,13 +10835,6 @@
   "yc_name": "Posh",
   "yc_one_liner": "Turning power into AI compute at speed with modular data centers at\u2026"
  },
- "postera": {
-  "team_size": 40,
-  "yc_batch": "Winter 2020",
-  "yc_locations": "Boston, MA, USA",
-  "yc_name": "PostEra",
-  "yc_one_liner": "Medicinal Chemistry powered by Machine Learning"
- },
  "posthog": {
   "team_size": 150,
   "yc_batch": "Winter 2020",
@@ -10820,6 +10869,41 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Powder",
   "yc_one_liner": "AI Agents for precise document analysis"
+ },
+ "prana": {
+  "team_size": 7,
+  "yc_batch": "Winter 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Prana",
+  "yc_one_liner": "An AI primary care doctor in your pocket"
+ },
+ "prana-health": {
+  "team_size": 7,
+  "yc_batch": "Winter 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Prana",
+  "yc_one_liner": "An AI primary care doctor in your pocket"
+ },
+ "pranadoc": {
+  "team_size": 7,
+  "yc_batch": "Winter 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Prana",
+  "yc_one_liner": "An AI primary care doctor in your pocket"
+ },
+ "praxis-robotics": {
+  "team_size": 3,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Praxis Robotics",
+  "yc_one_liner": "Turns real businesses into robotics data vendors"
+ },
+ "praxisrobotics": {
+  "team_size": 3,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Praxis Robotics",
+  "yc_one_liner": "Turns real businesses into robotics data vendors"
  },
  "prelim": {
   "team_size": 49,
@@ -10857,14 +10941,14 @@
   "yc_one_liner": "Helping B2B co's sync data to their customers"
  },
  "prescience-inc": {
-  "team_size": 5,
+  "team_size": 6,
   "yc_batch": "Summer 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Prescience, Inc.",
   "yc_one_liner": "Superintelligent health insurance that keeps employees healthy"
  },
  "prescienceinc": {
-  "team_size": 5,
+  "team_size": 6,
   "yc_batch": "Summer 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Prescience, Inc.",
@@ -10898,33 +10982,12 @@
   "yc_name": "PrimeVault",
   "yc_one_liner": "Infrastructure powering stablecoin and digital finance"
  },
- "primitive": {
-  "team_size": 4,
-  "yc_batch": "Spring 2026",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "primitive",
-  "yc_one_liner": "communication for agents"
- },
  "princeps": {
   "team_size": 2,
   "yc_batch": "Summer 2026",
   "yc_locations": "London, England, United Kingdom",
   "yc_name": "PRINCEPS",
   "yc_one_liner": "AI-native insurance company for the compute economy"
- },
- "probably-genetic": {
-  "team_size": 17,
-  "yc_batch": "Winter 2019",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Probably Genetic",
-  "yc_one_liner": "Patient Intelligence Platform for Genetic Disease "
- },
- "probablygenetic": {
-  "team_size": 17,
-  "yc_batch": "Winter 2019",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Probably Genetic",
-  "yc_one_liner": "Patient Intelligence Platform for Genetic Disease "
  },
  "proception": {
   "team_size": 10,
@@ -10947,13 +11010,6 @@
   "yc_name": "Proception Inc",
   "yc_one_liner": "Making humanoids dexterous enough to thread a needle"
  },
- "procindex": {
-  "team_size": 5,
-  "yc_batch": "Summer 2025",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "ProcIndex",
-  "yc_one_liner": "AI accounting team for construction and manufacturing, in any ERP"
- },
  "prodigal": {
   "team_size": 99,
   "yc_batch": "Summer 2018",
@@ -10967,13 +11023,6 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Prodigal",
   "yc_one_liner": "Lending Intelligence Software"
- },
- "proliferate": {
-  "team_size": null,
-  "yc_batch": "Summer 2025",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Proliferate",
-  "yc_one_liner": "Do your life's work with agents"
  },
  "prolific": {
   "team_size": 180,
@@ -10995,13 +11044,6 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Promise",
   "yc_one_liner": "Better payment systems for governments and the communities they serve."
- },
- "promptarmor": {
-  "team_size": null,
-  "yc_batch": "Winter 2024",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "PromptArmor",
-  "yc_one_liner": "LLM Security and Compliance"
  },
  "promptingcompany": {
   "team_size": 7,
@@ -11031,19 +11073,12 @@
   "yc_name": "Proof of Human",
   "yc_one_liner": "continuous human verification without CAPTCHAs or user friction"
  },
- "propelauth": {
-  "team_size": 5,
-  "yc_batch": "Winter 2022",
-  "yc_locations": "San Francisco, CA, USA; Remote",
-  "yc_name": "PropelAuth",
-  "yc_one_liner": "Team-based authentication for B2B SaaS"
- },
  "prosights": {
   "team_size": 14,
   "yc_batch": "Winter 2024",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "ProSights",
-  "yc_one_liner": "Data services for finance and operations at PE-backed companies."
+  "yc_one_liner": "AI value creation partner for private equity"
  },
  "prospa": {
   "team_size": 70,
@@ -11057,7 +11092,7 @@
   "yc_batch": "Summer 2023",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Prosper",
-  "yc_one_liner": "AI Phone Agents for Healthcare Operations"
+  "yc_one_liner": "AI that turns patient demand into revenue growth"
  },
  "protex": {
   "team_size": 5,
@@ -11115,13 +11150,6 @@
   "yc_name": "Provision",
   "yc_one_liner": "Ironclad for construction"
  },
- "prox": {
-  "team_size": 3,
-  "yc_batch": "Fall 2025",
-  "yc_locations": "Hawthorne, CA, USA",
-  "yc_name": "Prox",
-  "yc_one_liner": "defense robotics"
- },
  "proximitty": {
   "team_size": 2,
   "yc_batch": "Winter 2026",
@@ -11137,18 +11165,18 @@
   "yc_one_liner": "Pulley helps founders and finance teams manage their equity and cap\u2026"
  },
  "pulse": {
-  "team_size": 22,
+  "team_size": 25,
   "yc_batch": "Summer 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Pulse",
-  "yc_one_liner": "Production-grade unstructured document extraction"
+  "yc_one_liner": "AI infrastructure for enterprise documents"
  },
  "pulse-3": {
-  "team_size": 22,
+  "team_size": 25,
   "yc_batch": "Summer 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Pulse",
-  "yc_one_liner": "Production-grade unstructured document extraction"
+  "yc_one_liner": "AI infrastructure for enterprise documents"
  },
  "pump": {
   "team_size": 75,
@@ -11193,7 +11221,7 @@
   "yc_one_liner": "The Agentic Support Platform purpose-built for B2B."
  },
  "qfex": {
-  "team_size": 14,
+  "team_size": 21,
   "yc_batch": "Spring 2025",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "QFEX",
@@ -11311,12 +11339,26 @@
   "yc_name": "RADAR",
   "yc_one_liner": "RADAR is building technology to completely transform the in-store\u2026"
  },
+ "radical": {
+  "team_size": 6,
+  "yc_batch": "Winter 2023",
+  "yc_locations": "Seattle, WA, USA",
+  "yc_name": "Radical",
+  "yc_one_liner": "Building persistent, high-performance infrastructure in the sky"
+ },
+ "radicalaero": {
+  "team_size": 6,
+  "yc_batch": "Winter 2023",
+  "yc_locations": "Seattle, WA, USA",
+  "yc_name": "Radical",
+  "yc_one_liner": "Building persistent, high-performance infrastructure in the sky"
+ },
  "rainbrand": {
   "team_size": 3,
   "yc_batch": "Spring 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Rainbrand",
-  "yc_one_liner": "The brand layer for agents."
+  "yc_one_liner": "Brand infrastructure for teams and their agents."
  },
  "raindrop": {
   "team_size": 9,
@@ -11349,7 +11391,7 @@
  "ramain": {
   "team_size": 7,
   "yc_batch": "Winter 2026",
-  "yc_locations": "San Francisco, CA, USA",
+  "yc_locations": "Bengaluru, KA, India",
   "yc_name": "RamAIn",
   "yc_one_liner": "RamAIn - AI Employees with a computer to perform business tasks just\u2026"
  },
@@ -11423,26 +11465,12 @@
   "yc_name": "Reach",
   "yc_one_liner": "Long range, wireless energy distribution that scales"
  },
- "reactwise": {
-  "team_size": 10,
-  "yc_batch": "Summer 2024",
-  "yc_locations": "Cambridge, England, United Kingdom",
-  "yc_name": "ReactWise",
-  "yc_one_liner": "AI Co-Pilot for Chemical Process Optimization"
- },
  "readily": {
   "team_size": 20,
   "yc_batch": "Summer 2023",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Readily",
   "yc_one_liner": "AI Compliance Platform for Healthcare Organizations"
- },
- "ready": {
-  "team_size": 75,
-  "yc_batch": "Summer 2020",
-  "yc_locations": "San Francisco, CA, USA; Remote",
-  "yc_name": "Ready",
-  "yc_one_liner": "Ensuring AI delivers what people need, when and where they need it,\u2026"
  },
  "reality-defender": {
   "team_size": 54,
@@ -11458,18 +11486,11 @@
   "yc_name": "Reality Defender",
   "yc_one_liner": "Enterprise Deepfake Detection"
  },
- "reason-machines": {
+ "reason": {
   "team_size": 2,
   "yc_batch": "Fall 2026",
   "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Reason Machines",
-  "yc_one_liner": "Reason is world's most effective agent on cost per task"
- },
- "reasonmachines": {
-  "team_size": 2,
-  "yc_batch": "Fall 2026",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Reason Machines",
+  "yc_name": "Reason",
   "yc_one_liner": "Reason is world's most effective agent on cost per task"
  },
  "rebill": {
@@ -11494,25 +11515,25 @@
   "yc_one_liner": "AI-native software for managing rail and bulk operations."
  },
  "recall": {
-  "team_size": 30,
+  "team_size": 40,
   "yc_batch": "Winter 2020",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Recall.ai",
-  "yc_one_liner": "The API to get recordings, transcripts, and metadata from meetings"
+  "yc_one_liner": "API that turns human conversation into data AI can use"
  },
  "recall-ai": {
-  "team_size": 30,
+  "team_size": 40,
   "yc_batch": "Winter 2020",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Recall.ai",
-  "yc_one_liner": "The API to get recordings, transcripts, and metadata from meetings"
+  "yc_one_liner": "API that turns human conversation into data AI can use"
  },
  "recallai": {
-  "team_size": 30,
+  "team_size": 40,
   "yc_batch": "Winter 2020",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Recall.ai",
-  "yc_one_liner": "The API to get recordings, transcripts, and metadata from meetings"
+  "yc_one_liner": "API that turns human conversation into data AI can use"
  },
  "recidiviz": {
   "team_size": 120,
@@ -11654,13 +11675,6 @@
   "yc_name": "Remi",
   "yc_one_liner": "Simplifying roofing for homeowners, roofers and enterprises."
  },
- "render": {
-  "team_size": 3,
-  "yc_batch": "Winter 2027",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Render",
-  "yc_one_liner": "AI CMO that puts marketing on autopilot"
- },
  "renthop": {
   "team_size": 9,
   "yc_batch": "Summer 2009",
@@ -11694,7 +11708,7 @@
   "yc_batch": "Winter 2012",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Rescale",
-  "yc_one_liner": "High Performance Computing Built for the Cloud"
+  "yc_one_liner": "The Digital Engineering Platform for the AI Era"
  },
  "rescript": {
   "team_size": 2,
@@ -11702,13 +11716,6 @@
   "yc_locations": "Washington, DC, USA",
   "yc_name": "Rescript",
   "yc_one_liner": "AI for Legal & Public Policy Teams"
- },
- "respan": {
-  "team_size": 17,
-  "yc_batch": "Winter 2024",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Respan",
-  "yc_one_liner": "Open-source, extensible AI gateway with observability and evals"
  },
  "resquared": {
   "team_size": 40,
@@ -11837,7 +11844,7 @@
   "yc_one_liner": "Your AI growth hire."
  },
  "revyl": {
-  "team_size": 16,
+  "team_size": 13,
   "yc_batch": "Fall 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Revyl",
@@ -11846,33 +11853,33 @@
  "rex": {
   "team_size": 2,
   "yc_batch": "Summer 2026",
-  "yc_locations": "San Francisco, CA, USA",
+  "yc_locations": "London, England, United Kingdom",
   "yc_name": "Rex",
   "yc_one_liner": "AI operations partner for enterprise order-to-cash "
  },
  "rex-inc": {
   "team_size": 2,
   "yc_batch": "Summer 2026",
-  "yc_locations": "San Francisco, CA, USA",
+  "yc_locations": "London, England, United Kingdom",
   "yc_name": "Rex",
   "yc_one_liner": "AI operations partner for enterprise order-to-cash "
  },
  "rhem": {
-  "team_size": 2,
+  "team_size": 5,
   "yc_batch": "Fall 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Rhem Labs",
   "yc_one_liner": "Robots that care for humans"
  },
  "rhem-labs": {
-  "team_size": 2,
+  "team_size": 5,
   "yc_batch": "Fall 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Rhem Labs",
   "yc_one_liner": "Robots that care for humans"
  },
  "rhemlabs": {
-  "team_size": 2,
+  "team_size": 5,
   "yc_batch": "Fall 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Rhem Labs",
@@ -11941,19 +11948,19 @@
   "yc_name": "Rivia.AI",
   "yc_one_liner": "Interactive Product Demos"
  },
+ "rmfg": {
+  "team_size": 25,
+  "yc_batch": "Summer 2021",
+  "yc_locations": "Fort Worth, TX, USA",
+  "yc_name": "RMFG",
+  "yc_one_liner": "Advanced Contract MFG for fast moving hardware companies"
+ },
  "roame": {
   "team_size": 3,
   "yc_batch": "Summer 2023",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Roame",
   "yc_one_liner": "Flight search engine using credit card points and miles"
- },
- "robby": {
-  "team_size": 3,
-  "yc_batch": "Winter 2026",
-  "yc_locations": "New York City, NY, USA",
-  "yc_name": "Robby",
-  "yc_one_liner": "AI agents that grow revenue for home services businesses"
  },
  "roboflow": {
   "team_size": 150,
@@ -11991,18 +11998,18 @@
   "yc_one_liner": "Creating viral AI consumer apps and games"
  },
  "rollstack": {
-  "team_size": 30,
+  "team_size": 25,
   "yc_batch": "Winter 2023",
   "yc_locations": "New York City, NY, USA; Remote",
   "yc_name": "Rollstack",
-  "yc_one_liner": "Automate data-driven slide decks and documents with AI"
+  "yc_one_liner": "The AI presentation platform for business reporting"
  },
  "rollstack-2": {
-  "team_size": 30,
+  "team_size": 25,
   "yc_batch": "Winter 2023",
   "yc_locations": "New York City, NY, USA; Remote",
   "yc_name": "Rollstack",
-  "yc_one_liner": "Automate data-driven slide decks and documents with AI"
+  "yc_one_liner": "The AI presentation platform for business reporting"
  },
  "rootly": {
   "team_size": 75,
@@ -12033,25 +12040,25 @@
   "yc_one_liner": "Earn airline miles on hotels and everyday spend."
  },
  "rovi": {
-  "team_size": 3,
+  "team_size": 10,
   "yc_batch": "Fall 2025",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Rovi Health",
-  "yc_one_liner": "AI healthcare concierge for employees"
+  "yc_one_liner": "Clinical intelligence for employer health plans"
  },
  "rovi-health": {
-  "team_size": 3,
+  "team_size": 10,
   "yc_batch": "Fall 2025",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Rovi Health",
-  "yc_one_liner": "AI healthcare concierge for employees"
+  "yc_one_liner": "Clinical intelligence for employer health plans"
  },
  "rovihealth": {
-  "team_size": 3,
+  "team_size": 10,
   "yc_batch": "Fall 2025",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Rovi Health",
-  "yc_one_liner": "AI healthcare concierge for employees"
+  "yc_one_liner": "Clinical intelligence for employer health plans"
  },
  "rubbrband": {
   "team_size": 10,
@@ -12109,6 +12116,13 @@
   "yc_name": "Converge",
   "yc_one_liner": "AI-native growth platform for DTC"
  },
+ "runcopycat": {
+  "team_size": 4,
+  "yc_batch": "Winter 2025",
+  "yc_locations": "Seattle, WA, USA",
+  "yc_name": "CopyCat AI",
+  "yc_one_liner": "AI for Commercial Insurance Agencies"
+ },
  "rungroundcontrol": {
   "team_size": 8,
   "yc_batch": "Spring 2025",
@@ -12116,12 +12130,12 @@
   "yc_name": "GroundControl",
   "yc_one_liner": "Vertical AI for highly-regulated manufacturing"
  },
- "runharbor": {
-  "team_size": 4,
-  "yc_batch": "Spring 2026",
+ "runlatent": {
+  "team_size": 2,
+  "yc_batch": "Fall 2026",
   "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Harbor",
-  "yc_one_liner": "AI-native CRO for clinical trial operations"
+  "yc_name": "Latent",
+  "yc_one_liner": "Automated post-training for LLMs"
  },
  "runparagon": {
   "team_size": 2,
@@ -12131,25 +12145,25 @@
   "yc_one_liner": "The AI Growth Engine for Industrials"
  },
  "runpulse": {
-  "team_size": 22,
+  "team_size": 25,
   "yc_batch": "Summer 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Pulse",
-  "yc_one_liner": "Production-grade unstructured document extraction"
+  "yc_one_liner": "AI infrastructure for enterprise documents"
  },
  "runtime": {
   "team_size": 5,
   "yc_batch": "Fall 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Runtime",
-  "yc_one_liner": "Fast, Reliable Agentic Robotics"
+  "yc_one_liner": "Agentic Robotics"
  },
  "runtime-si": {
   "team_size": 5,
   "yc_batch": "Fall 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Runtime",
-  "yc_one_liner": "Fast, Reliable Agentic Robotics"
+  "yc_one_liner": "Agentic Robotics"
  },
  "runtm": {
   "team_size": 7,
@@ -12164,13 +12178,6 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Trellis AI",
   "yc_one_liner": "Accelerate Medication Access with AI"
- },
- "rutter": {
-  "team_size": 24,
-  "yc_batch": "Summer 2019",
-  "yc_locations": "New York City, NY, USA",
-  "yc_name": "Rutter",
-  "yc_one_liner": "The Unified API for Business Financial Data"
  },
  "ryvn": {
   "team_size": 5,
@@ -12222,18 +12229,11 @@
   "yc_one_liner": "Supply chain superintelligence for distribution and procurement"
  },
  "salient": {
-  "team_size": 40,
+  "team_size": 90,
   "yc_batch": "Winter 2023",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Salient",
-  "yc_one_liner": "AI Servicing for Auto Lenders"
- },
- "salus": {
-  "team_size": 2,
-  "yc_batch": "Winter 2026",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Salus",
-  "yc_one_liner": "Guardrails to validate your agent's actions before they execute"
+  "yc_one_liner": "AI Servicing for Lenders"
  },
  "sameday": {
   "team_size": 7,
@@ -12241,20 +12241,6 @@
   "yc_locations": "Lehi, UT, USA",
   "yc_name": "Sameday",
   "yc_one_liner": "The leading AI workforce for the trades."
- },
- "sammy-labs": {
-  "team_size": 10,
-  "yc_batch": "Winter 2025",
-  "yc_locations": "London, England, United Kingdom",
-  "yc_name": "SAMMY Labs",
-  "yc_one_liner": "Computational Law"
- },
- "sammylabs": {
-  "team_size": 10,
-  "yc_batch": "Winter 2025",
-  "yc_locations": "London, England, United Kingdom",
-  "yc_name": "SAMMY Labs",
-  "yc_one_liner": "Computational Law"
  },
  "samora": {
   "team_size": 8,
@@ -12333,6 +12319,13 @@
   "yc_name": "Saturn",
   "yc_one_liner": "Compliance and back office workflows for Wealth Managers."
  },
+ "sauna": {
+  "team_size": 20,
+  "yc_batch": "Summer 2024",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Sauna",
+  "yc_one_liner": "AI agents you can rely on"
+ },
  "sava-trust-company": {
   "team_size": 8,
   "yc_batch": "Fall 2025",
@@ -12383,14 +12376,14 @@
   "yc_one_liner": "Data-centric infrastructure to accelerate the development of AI "
  },
  "scispot": {
-  "team_size": 16,
+  "team_size": 30,
   "yc_batch": "Summer 2021",
   "yc_locations": "Kitchener, ON, Canada",
   "yc_name": "Scispot",
   "yc_one_liner": "The Best Data Infrastructure for Biotechs"
  },
  "scispot-io": {
-  "team_size": 16,
+  "team_size": 30,
   "yc_batch": "Summer 2021",
   "yc_locations": "Kitchener, ON, Canada",
   "yc_name": "Scispot",
@@ -12551,14 +12544,14 @@
   "yc_one_liner": "Container unloading robots for warehouses"
  },
  "sf-tensor": {
-  "team_size": 6,
+  "team_size": 9,
   "yc_batch": "Fall 2025",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "SF Tensor",
   "yc_one_liner": "Infrastructure for AI labs to focus on research."
  },
  "sftensor": {
-  "team_size": 6,
+  "team_size": 9,
   "yc_batch": "Fall 2025",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "SF Tensor",
@@ -12571,26 +12564,12 @@
   "yc_name": "Shadeform",
   "yc_one_liner": "The GPU Cloud Marketplace"
  },
- "shape-shapescale": {
-  "team_size": 7,
-  "yc_batch": "Summer 2015",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Shape (ShapeScale)",
-  "yc_one_liner": "ShapeScale is a personal 3D scanner and fitness tracker that\u2026"
- },
  "shapescale": {
   "team_size": 7,
   "yc_batch": "Summer 2015",
   "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Shape (ShapeScale)",
-  "yc_one_liner": "ShapeScale is a personal 3D scanner and fitness tracker that\u2026"
- },
- "shapeshapescale": {
-  "team_size": 7,
-  "yc_batch": "Summer 2015",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Shape (ShapeScale)",
-  "yc_one_liner": "ShapeScale is a personal 3D scanner and fitness tracker that\u2026"
+  "yc_name": "ShapeScale",
+  "yc_one_liner": "3D body scanner for clinics, med spas, and gyms."
  },
  "shasta": {
   "team_size": 5,
@@ -12632,7 +12611,7 @@
   "yc_batch": "Spring 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Sherpa",
-  "yc_one_liner": "Make websites improve themselves."
+  "yc_one_liner": "Marketing websites agents can run"
  },
  "shiboleth": {
   "team_size": 5,
@@ -12648,6 +12627,27 @@
   "yc_name": "Shimmer",
   "yc_one_liner": "1:1 ADHD coaching, 5-10X More affordable than alternatives"
  },
+ "shiraz": {
+  "team_size": 2,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Shiraz AI",
+  "yc_one_liner": "Robots that learn on the job"
+ },
+ "shiraz-ai": {
+  "team_size": 2,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Shiraz AI",
+  "yc_one_liner": "Robots that learn on the job"
+ },
+ "shirazai": {
+  "team_size": 2,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Shiraz AI",
+  "yc_one_liner": "Robots that learn on the job"
+ },
  "shopgarage": {
   "team_size": 45,
   "yc_batch": "Winter 2024",
@@ -12655,19 +12655,19 @@
   "yc_name": "Garage",
   "yc_one_liner": "America's marketplace for mission-critical assets."
  },
+ "shoptiques": {
+  "team_size": 51,
+  "yc_batch": "Winter 2012",
+  "yc_locations": "New York City, NY, USA; New York, NY, USA",
+  "yc_name": "Shoptiques",
+  "yc_one_liner": "Shoptiques.com lets you shop the world's best local boutiques online."
+ },
  "short-story": {
   "team_size": 120,
   "yc_batch": "Summer 2019",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Short Story",
   "yc_one_liner": "Modern ecommerce for petite women"
- },
- "shortkit": {
-  "team_size": 3,
-  "yc_batch": "Winter 2026",
-  "yc_locations": "Remote",
-  "yc_name": "shortkit",
-  "yc_one_liner": "Media infra for consumer apps"
  },
  "shortloop": {
   "team_size": 8,
@@ -12760,6 +12760,13 @@
   "yc_name": "SilkChart",
   "yc_one_liner": "AI Sales Assistant to increase playbook adoption and win more deals"
  },
+ "silmaril": {
+  "team_size": 4,
+  "yc_batch": "Spring 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Silmaril",
+  "yc_one_liner": "AI security that self-improves"
+ },
  "silurian": {
   "team_size": 6,
   "yc_batch": "Summer 2024",
@@ -12772,7 +12779,7 @@
   "yc_batch": "Spring 2025",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Sim",
-  "yc_one_liner": "Build autonomous AI agents for enterprise systems"
+  "yc_one_liner": "Translate company workflows into background agents"
  },
  "simantic": {
   "team_size": 4,
@@ -12828,17 +12835,17 @@
   "yc_batch": "Summer 2020",
   "yc_locations": "Boston, MA, USA",
   "yc_name": "SiPhox Health",
-  "yc_one_liner": "At-Home health monitoring with silicon photonic chips for data centers"
+  "yc_one_liner": "Nespresso for home blood testing"
  },
  "siphoxhealth": {
   "team_size": 63,
   "yc_batch": "Summer 2020",
   "yc_locations": "Boston, MA, USA",
   "yc_name": "SiPhox Health",
-  "yc_one_liner": "At-Home health monitoring with silicon photonic chips for data centers"
+  "yc_one_liner": "Nespresso for home blood testing"
  },
  "sira": {
-  "team_size": 4,
+  "team_size": 6,
   "yc_batch": "Summer 2025",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Sira",
@@ -12882,7 +12889,7 @@
  "slash": {
   "team_size": 70,
   "yc_batch": "Summer 2021",
-  "yc_locations": "Minneapolis, MN, USA",
+  "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Slash",
   "yc_one_liner": "Banking, corporate cards, stablecoin payments \u2013 available globally."
  },
@@ -13018,13 +13025,6 @@
   "yc_locations": "London, England, United Kingdom",
   "yc_name": "Solve Intelligence",
   "yc_one_liner": "AI patent drafting, prosecution, litigation and more for legal teams."
- },
- "sonatoria": {
-  "team_size": 2,
-  "yc_batch": "Summer 2024",
-  "yc_locations": "Los Angeles, CA, USA",
-  "yc_name": "Sonatoria",
-  "yc_one_liner": "Helping Startups Grow Organically"
  },
  "sonia": {
   "team_size": 7,
@@ -13192,7 +13192,7 @@
   "yc_batch": "Summer 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Speko",
-  "yc_one_liner": "AI Phone Agents for Business Calls"
+  "yc_one_liner": "Complete Voice AI Platform"
  },
  "spellbrush": {
   "team_size": 30,
@@ -13232,7 +13232,7 @@
  "spine": {
   "team_size": 0,
   "yc_batch": "Fall 2026",
-  "yc_locations": "San Francisco, CA, USA",
+  "yc_locations": "Los Angeles, CA, USA",
   "yc_name": "Spine",
   "yc_one_liner": "We run benefits, payroll & compliance for startups, for free"
  },
@@ -13291,6 +13291,13 @@
   "yc_locations": "Leuven, Flanders, Belgium",
   "yc_name": "Spott",
   "yc_one_liner": "AI-native ATS/CRM for recruiting firms"
+ },
+ "sprites": {
+  "team_size": 5,
+  "yc_batch": "Winter 2022",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Sprites",
+  "yc_one_liner": "The AI ads agent that makes and runs your ads on every platform"
  },
  "spruceid": {
   "team_size": 25,
@@ -13370,18 +13377,18 @@
   "yc_one_liner": "Data centers in space"
  },
  "stardex": {
-  "team_size": 9,
+  "team_size": 10,
   "yc_batch": "Summer 2021",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Stardex",
   "yc_one_liner": "AI native ATS + CRM for executive search firms"
  },
- "stardrift": {
-  "team_size": 3,
-  "yc_batch": "Summer 2024",
+ "statular": {
+  "team_size": 2,
+  "yc_batch": "Summer 2023",
   "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Stardrift",
-  "yc_one_liner": "AI travel planner"
+  "yc_name": "Statular",
+  "yc_one_liner": "Bringing every aspect of legal work together"
  },
  "stayflexi": {
   "team_size": 58,
@@ -13405,11 +13412,18 @@
   "yc_one_liner": "Next-Generation Power Electronics"
  },
  "stepful": {
-  "team_size": 100,
+  "team_size": 120,
   "yc_batch": "Summer 2021",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Stepful",
-  "yc_one_liner": "Online Training for Healthcare Jobs"
+  "yc_one_liner": "Healthcare Workforce Training System"
+ },
+ "stilta": {
+  "team_size": 4,
+  "yc_batch": "Winter 2026",
+  "yc_locations": "Stockholm, Stockholm County, Sweden",
+  "yc_name": "Stilta",
+  "yc_one_liner": "Agentic AI for intellectual property"
  },
  "stoa": {
   "team_size": 3,
@@ -13479,7 +13493,7 @@
   "yc_batch": "Summer 2022",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Stream",
-  "yc_one_liner": "The AI Claims Workbench automating insurance claims "
+  "yc_one_liner": "AI for injury claims defense"
  },
  "streamable": {
   "team_size": 4,
@@ -13493,14 +13507,14 @@
   "yc_batch": "Fall 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Streamline Systems",
-  "yc_one_liner": "Precision navigation for UAVs operating without GPS. "
+  "yc_one_liner": "Building the replacement for GPS"
  },
  "streamlinesystems": {
   "team_size": 2,
   "yc_batch": "Fall 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Streamline Systems",
-  "yc_one_liner": "Precision navigation for UAVs operating without GPS. "
+  "yc_one_liner": "Building the replacement for GPS"
  },
  "stripe": {
   "team_size": 7000,
@@ -13514,14 +13528,14 @@
   "yc_batch": "Summer 2021",
   "yc_locations": "Singapore, Singapore; Remote",
   "yc_name": "Strive Math",
-  "yc_one_liner": "Online Coding School for Kids 8-16"
+  "yc_one_liner": "Online Math and Coding School for Kids 8-19"
  },
  "strivemath": {
   "team_size": 13,
   "yc_batch": "Summer 2021",
   "yc_locations": "Singapore, Singapore; Remote",
   "yc_name": "Strive Math",
-  "yc_one_liner": "Online Coding School for Kids 8-16"
+  "yc_one_liner": "Online Math and Coding School for Kids 8-19"
  },
  "strong-compute": {
   "team_size": 8,
@@ -13557,6 +13571,13 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Subimage",
   "yc_one_liner": "The Open-Core Security Graph"
+ },
+ "substrate": {
+  "team_size": 12,
+  "yc_batch": "Summer 2024",
+  "yc_locations": "San Francisco, CA, USA; Remote",
+  "yc_name": "Substrate",
+  "yc_one_liner": "Artificial Intelligence for your medical billing team"
  },
  "subvocal": {
   "team_size": 3,
@@ -13621,6 +13642,13 @@
   "yc_name": "SuperTokens",
   "yc_one_liner": "Open source alternative to Auth0 / AWS Cognito / Firebase Auth"
  },
+ "superunit": {
+  "team_size": 5,
+  "yc_batch": "Summer 2024",
+  "yc_locations": "Los Angeles, CA, USA",
+  "yc_name": "Superunit",
+  "yc_one_liner": "Faster, more profitable background checks with AI"
+ },
  "surebright": {
   "team_size": 35,
   "yc_batch": "Summer 2024",
@@ -13656,6 +13684,13 @@
   "yc_name": "Swadesh",
   "yc_one_liner": "We setup Immigrants with a free US Bank Account, Credit Card, SIM\u2026"
  },
+ "swarmageddon": {
+  "team_size": 2,
+  "yc_batch": "Fall 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Swarmageddon",
+  "yc_one_liner": "Unleashing Swarms"
+ },
  "swayable": {
   "team_size": 30,
   "yc_batch": "Winter 2018",
@@ -13670,32 +13705,25 @@
   "yc_name": "Sweep",
   "yc_one_liner": "The best AI coding assistant for JetBrains"
  },
- "sweetspot": {
-  "team_size": 10,
-  "yc_batch": "Summer 2023",
-  "yc_locations": "New York City, NY, USA",
-  "yc_name": "Sweetspot",
-  "yc_one_liner": "AI for Government Contracting."
- },
  "swif": {
   "team_size": 20,
   "yc_batch": "Summer 2020",
   "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Swif.ai",
+  "yc_name": "Swif.ai UEM",
   "yc_one_liner": "Manage every device. Govern every AI agent."
  },
- "swif-ai": {
+ "swifai-uem": {
   "team_size": 20,
   "yc_batch": "Summer 2020",
   "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Swif.ai",
+  "yc_name": "Swif.ai UEM",
   "yc_one_liner": "Manage every device. Govern every AI agent."
  },
- "swifai": {
+ "swifaiuem": {
   "team_size": 20,
   "yc_batch": "Summer 2020",
   "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Swif.ai",
+  "yc_name": "Swif.ai UEM",
   "yc_one_liner": "Manage every device. Govern every AI agent."
  },
  "swiftsku": {
@@ -13710,21 +13738,42 @@
   "yc_batch": "Spring 2025",
   "yc_locations": "Ann Arbor, MI, USA",
   "yc_name": "Sygaldry Technologies",
-  "yc_one_liner": "quantum-accelerated AI servers"
+  "yc_one_liner": "quantum-powered AI servers"
  },
  "sygaldry-technologies": {
   "team_size": null,
   "yc_batch": "Spring 2025",
   "yc_locations": "Ann Arbor, MI, USA",
   "yc_name": "Sygaldry Technologies",
-  "yc_one_liner": "quantum-accelerated AI servers"
+  "yc_one_liner": "quantum-powered AI servers"
  },
  "sygaldrytechnologies": {
   "team_size": null,
   "yc_batch": "Spring 2025",
   "yc_locations": "Ann Arbor, MI, USA",
   "yc_name": "Sygaldry Technologies",
-  "yc_one_liner": "quantum-accelerated AI servers"
+  "yc_one_liner": "quantum-powered AI servers"
+ },
+ "synapse-semiconductor": {
+  "team_size": 2,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "Durham, NC, USA",
+  "yc_name": "Synapse Semiconductor",
+  "yc_one_liner": "New semiconductors that merge compute and vision"
+ },
+ "synapsesemi": {
+  "team_size": 2,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "Durham, NC, USA",
+  "yc_name": "Synapse Semiconductor",
+  "yc_one_liner": "New semiconductors that merge compute and vision"
+ },
+ "synapsesemiconductor": {
+  "team_size": 2,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "Durham, NC, USA",
+  "yc_name": "Synapse Semiconductor",
+  "yc_one_liner": "New semiconductors that merge compute and vision"
  },
  "synthetic-society": {
   "team_size": 2,
@@ -13771,7 +13820,7 @@
  "tab": {
   "team_size": 9,
   "yc_batch": "Winter 2015",
-  "yc_locations": "London, England, United Kingdom",
+  "yc_locations": "Boston, England, United Kingdom; London, England, United Kingdom",
   "yc_name": "Tab",
   "yc_one_liner": "Revolutionising the way travellers discover, plan and book a trip"
  },
@@ -13813,7 +13862,7 @@
  "taktile": {
   "team_size": 150,
   "yc_batch": "Summer 2020",
-  "yc_locations": "Berlin, Berlin, Germany",
+  "yc_locations": "New York City, NY, USA",
   "yc_name": "Taktile",
   "yc_one_liner": "Taktile is the Agentic Decision Platform for banking and insurance."
  },
@@ -13824,12 +13873,19 @@
   "yc_name": "Pluto",
   "yc_one_liner": "Professional agent for your career"
  },
- "talkable": {
-  "team_size": 76,
-  "yc_batch": "Winter 2011",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Talkable",
-  "yc_one_liner": "Online store referrals."
+ "talos": {
+  "team_size": 3,
+  "yc_batch": "Fall 2026",
+  "yc_locations": "Baltimore, MD, USA",
+  "yc_name": "Talos",
+  "yc_one_liner": "Predictive maintenance for critical grid infrastructure."
+ },
+ "talos-us": {
+  "team_size": 3,
+  "yc_batch": "Fall 2026",
+  "yc_locations": "Baltimore, MD, USA",
+  "yc_name": "Talos",
+  "yc_one_liner": "Predictive maintenance for critical grid infrastructure."
  },
  "tamarind": {
   "team_size": 20,
@@ -13881,18 +13937,18 @@
   "yc_one_liner": "One prompt. One app. One living workspace for teams."
  },
  "tasklet": {
-  "team_size": 8,
+  "team_size": 14,
   "yc_batch": "Spring 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Tasklet",
-  "yc_one_liner": "Agents that own the work"
+  "yc_one_liner": "Build the AI workforce"
  },
  "tasklet-2": {
-  "team_size": 8,
+  "team_size": 14,
   "yc_batch": "Spring 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Tasklet",
-  "yc_one_liner": "Agents that own the work"
+  "yc_one_liner": "Build the AI workforce"
  },
  "tavus": {
   "team_size": 75,
@@ -13951,39 +14007,39 @@
   "yc_one_liner": "Automated data observability and quality for Data Lake"
  },
  "tempo": {
-  "team_size": 8,
+  "team_size": 6,
   "yc_batch": "Summer 2023",
   "yc_locations": "Toronto, ON, Canada",
   "yc_name": "Tempo",
-  "yc_one_liner": "Visual Editor for React, powered by AI"
+  "yc_one_liner": "The only canvas that works directly with production code"
  },
  "tempo-2": {
-  "team_size": 8,
+  "team_size": 6,
   "yc_batch": "Summer 2023",
   "yc_locations": "Toronto, ON, Canada",
   "yc_name": "Tempo",
-  "yc_one_liner": "Visual Editor for React, powered by AI"
+  "yc_one_liner": "The only canvas that works directly with production code"
  },
  "tenet-industries": {
   "team_size": 3,
   "yc_batch": "Spring 2026",
   "yc_locations": "Munich, BY, Germany",
   "yc_name": "Tenet Industries",
-  "yc_one_liner": "AI-automated factory for PCBAs"
+  "yc_one_liner": "Most customer-friendly PCB Assembly & EMS company"
  },
  "tenetindustries": {
   "team_size": 3,
   "yc_batch": "Spring 2026",
   "yc_locations": "Munich, BY, Germany",
   "yc_name": "Tenet Industries",
-  "yc_one_liner": "AI-automated factory for PCBAs"
+  "yc_one_liner": "Most customer-friendly PCB Assembly & EMS company"
  },
  "tennr": {
-  "team_size": 205,
+  "team_size": 302,
   "yc_batch": "Winter 2023",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Tennr",
-  "yc_one_liner": "Fast, Transparent Patient Experiences"
+  "yc_one_liner": "Frictionless patient flow"
  },
  "tenor": {
   "team_size": 3,
@@ -14014,11 +14070,11 @@
   "yc_one_liner": "API for developers and AIs to access health data "
  },
  "terrakotta": {
-  "team_size": 5,
+  "team_size": 15,
   "yc_batch": "Winter 2024",
   "yc_locations": "Seattle, WA, USA",
   "yc_name": "Terrakotta",
-  "yc_one_liner": "AI platform for phone-first sellers"
+  "yc_one_liner": "AI prospecting for commercial real estate"
  },
  "terranox": {
   "team_size": 2,
@@ -14055,33 +14111,12 @@
   "yc_name": "testRigor",
   "yc_one_liner": "Executable specifications in English for test automation"
  },
- "text": {
-  "team_size": 4,
-  "yc_batch": "Spring 2025",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Text.ai",
-  "yc_one_liner": "Alfi - your group chat with social skills to bring friends closer"
- },
- "text-ai": {
-  "team_size": 4,
-  "yc_batch": "Spring 2025",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Text.ai",
-  "yc_one_liner": "Alfi - your group chat with social skills to bring friends closer"
- },
  "text-blaze": {
   "team_size": 9,
   "yc_batch": "Winter 2021",
   "yc_locations": "San Francisco, CA, USA; Remote",
   "yc_name": "Text Blaze",
   "yc_one_liner": "Slash commands anywhere"
- },
- "textai": {
-  "team_size": 4,
-  "yc_batch": "Spring 2025",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Text.ai",
-  "yc_one_liner": "Alfi - your group chat with social skills to bring friends closer"
  },
  "textblaze": {
   "team_size": 9,
@@ -14145,6 +14180,13 @@
   "yc_locations": "New York City, NY, USA; New York, NY, USA",
   "yc_name": "The Juggernaut",
   "yc_one_liner": "The global community for the South Asia-curious"
+ },
+ "themednet": {
+  "team_size": 35,
+  "yc_batch": "Winter 2017",
+  "yc_locations": "New York City, NY, USA",
+  "yc_name": "Mednet",
+  "yc_one_liner": "Mednet helps doctors answer their toughest clinical questions \u2014\u2026"
  },
  "theorem": {
   "team_size": 4,
@@ -14214,14 +14256,14 @@
   "yc_batch": "Summer 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Thunder Compute",
-  "yc_one_liner": "The GPU sandbox company"
+  "yc_one_liner": "The GPU cloud for agents"
  },
  "thundercompute": {
   "team_size": 10,
   "yc_batch": "Summer 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Thunder Compute",
-  "yc_one_liner": "The GPU sandbox company"
+  "yc_one_liner": "The GPU cloud for agents"
  },
  "thunkable": {
   "team_size": 40,
@@ -14250,6 +14292,13 @@
   "yc_locations": "Toronto, ON, Canada; Remote",
   "yc_name": "Tilt (f.k.a. Delphia)",
   "yc_one_liner": ""
+ },
+ "tinfoil": {
+  "team_size": 5,
+  "yc_batch": "Spring 2025",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Tinfoil",
+  "yc_one_liner": "Encrypted AI with verifiable privacy"
  },
  "tint": {
   "team_size": 40,
@@ -14289,7 +14338,7 @@
  "topkey": {
   "team_size": 17,
   "yc_batch": "Winter 2021",
-  "yc_locations": "San Francisco, CA, USA",
+  "yc_locations": "Austin, TX, USA",
   "yc_name": "Topkey",
   "yc_one_liner": ""
  },
@@ -14447,20 +14496,6 @@
   "yc_name": "Trellis AI",
   "yc_one_liner": "Accelerate Medication Access with AI"
  },
- "trexo-robotics": {
-  "team_size": 30,
-  "yc_batch": "Winter 2019",
-  "yc_locations": "Toronto, ON, Canada",
-  "yc_name": "Trexo Robotics",
-  "yc_one_liner": "Exoskeletons to help people walk, starting with children"
- },
- "trexorobotics": {
-  "team_size": 30,
-  "yc_batch": "Winter 2019",
-  "yc_locations": "Toronto, ON, Canada",
-  "yc_name": "Trexo Robotics",
-  "yc_one_liner": "Exoskeletons to help people walk, starting with children"
- },
  "triomics": {
   "team_size": 50,
   "yc_batch": "Winter 2021",
@@ -14483,7 +14518,7 @@
   "yc_one_liner": "TRM is building a safer world for billions of people."
  },
  "truebiz": {
-  "team_size": 6,
+  "team_size": 13,
   "yc_batch": "Summer 2022",
   "yc_locations": "Miami, FL, USA; New York, NY, USA; Remote",
   "yc_name": "TrueBiz",
@@ -14496,12 +14531,12 @@
   "yc_name": "TrueClaim",
   "yc_one_liner": "Transparent, AI-powered healthcare TPA."
  },
- "trueplace": {
-  "team_size": 4,
-  "yc_batch": "Winter 2022",
-  "yc_locations": "Vancouver, BC, Canada",
-  "yc_name": "Trueplace",
-  "yc_one_liner": "Supercharging humans"
+ "truevault": {
+  "team_size": null,
+  "yc_batch": "Winter 2014",
+  "yc_locations": "San Francisco, CA, USA; Remote",
+  "yc_name": "TrueVault",
+  "yc_one_liner": "We make Privacy Software for SMBs."
  },
  "truewind": {
   "team_size": 30,
@@ -14525,7 +14560,7 @@
   "yc_one_liner": "Truss is a banking and payments network for blue-collar trades."
  },
  "truthsystems": {
-  "team_size": 6,
+  "team_size": 12,
   "yc_batch": "Summer 2025",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "truthsystems",
@@ -14580,13 +14615,6 @@
   "yc_name": "Cardinal",
   "yc_one_liner": "Revenue Agents for GTM teams"
  },
- "trychannel3": {
-  "team_size": 5,
-  "yc_batch": "Summer 2025",
-  "yc_locations": "New York City, NY, USA",
-  "yc_name": "Channel3",
-  "yc_one_liner": "Database of every product on the internet"
- },
  "trycoast": {
   "team_size": 35,
   "yc_batch": "Summer 2021",
@@ -14609,7 +14637,7 @@
   "yc_one_liner": "Finch is the Employment Data Platform"
  },
  "tryglen": {
-  "team_size": 4,
+  "team_size": 5,
   "yc_batch": "Summer 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Glen",
@@ -14636,6 +14664,13 @@
   "yc_name": "Karat Financial",
   "yc_one_liner": "Business banking that helps you grow"
  },
+ "trylatent": {
+  "team_size": 2,
+  "yc_batch": "Fall 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Latent",
+  "yc_one_liner": "Automated post-training for LLMs"
+ },
  "trymeasured": {
   "team_size": 12,
   "yc_batch": "Winter 2021",
@@ -14657,13 +14692,6 @@
   "yc_name": "Per Diem",
   "yc_one_liner": "The AI operating system for restaurants"
  },
- "tryrender": {
-  "team_size": 3,
-  "yc_batch": "Winter 2027",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Render",
-  "yc_one_liner": "AI CMO that puts marketing on autopilot"
- },
  "tryriot": {
   "team_size": 160,
   "yc_batch": "Winter 2020",
@@ -14671,19 +14699,12 @@
   "yc_name": "Riot",
   "yc_one_liner": "Cybersecurity awareness for fast growing companies"
  },
- "tryrobby": {
-  "team_size": 3,
-  "yc_batch": "Winter 2026",
-  "yc_locations": "New York City, NY, USA",
-  "yc_name": "Robby",
-  "yc_one_liner": "AI agents that grow revenue for home services businesses"
- },
  "trysalient": {
-  "team_size": 40,
+  "team_size": 90,
   "yc_batch": "Winter 2023",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Salient",
-  "yc_one_liner": "AI Servicing for Auto Lenders"
+  "yc_one_liner": "AI Servicing for Lenders"
  },
  "tryscott": {
   "team_size": 3,
@@ -14719,13 +14740,6 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "TrueClaim",
   "yc_one_liner": "Transparent, AI-powered healthcare TPA."
- },
- "trytruewind": {
-  "team_size": 30,
-  "yc_batch": "Winter 2023",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Truewind",
-  "yc_one_liner": "AI-Powered Accounting"
  },
  "tryvela": {
   "team_size": 15,
@@ -14839,6 +14853,13 @@
   "yc_name": "Type",
   "yc_one_liner": "AI-native storytelling studio."
  },
+ "typewise": {
+  "team_size": 20,
+  "yc_batch": "Summer 2022",
+  "yc_locations": "Z\u00fcrich, ZH, Switzerland",
+  "yc_name": "Typewise",
+  "yc_one_liner": "Customer service AI that resolves requests end-to-end."
+ },
  "ubicloud": {
   "team_size": 15,
   "yc_batch": "Winter 2024",
@@ -14924,25 +14945,25 @@
   "yc_one_liner": "Open-Source Reinforcement Learning (RL) & Fine-tuning for LLMs."
  },
  "untether-labs": {
-  "team_size": 6,
+  "team_size": 8,
   "yc_batch": "Winter 2023",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Untether Labs",
-  "yc_one_liner": "Scheduling software for digital health clinics to do more with less."
+  "yc_one_liner": "AI workforce management for telehealth and health systems."
  },
  "untetherlabs": {
-  "team_size": 6,
+  "team_size": 8,
   "yc_batch": "Winter 2023",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Untether Labs",
-  "yc_one_liner": "Scheduling software for digital health clinics to do more with less."
+  "yc_one_liner": "AI workforce management for telehealth and health systems."
  },
  "unusual": {
-  "team_size": 4,
+  "team_size": 6,
   "yc_batch": "Fall 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Unusual",
-  "yc_one_liner": "Market to AI agents"
+  "yc_one_liner": "Win your AI audience"
  },
  "up": {
   "team_size": 35,
@@ -14986,6 +15007,13 @@
   "yc_name": "Upsolve AI",
   "yc_one_liner": "Deploy trustworthy data agent that know your business"
  },
+ "upstream": {
+  "team_size": 7,
+  "yc_batch": "Summer 2023",
+  "yc_locations": "Paris, \u00cele-de-France, France",
+  "yc_name": "Upstream",
+  "yc_one_liner": "The inbox that handles itself"
+ },
  "useagave": {
   "team_size": 50,
   "yc_batch": "Winter 2022",
@@ -15007,12 +15035,12 @@
   "yc_name": "BlueHill Payments",
   "yc_one_liner": "Client management, communication, and projects in one platform."
  },
- "usedill": {
-  "team_size": null,
+ "useconstant": {
+  "team_size": 2,
   "yc_batch": "Winter 2023",
   "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Dill",
-  "yc_one_liner": "Dill is the leading credit-to-cash platform for construction\u2026"
+  "yc_name": "Constant",
+  "yc_one_liner": "AI Analysts for the Buy-Side"
  },
  "usedots": {
   "team_size": 10,
@@ -15022,11 +15050,11 @@
   "yc_one_liner": "Developer friendly drop in payouts infrastructure"
  },
  "useelevate": {
-  "team_size": 10,
+  "team_size": 12,
   "yc_batch": "Summer 2024",
-  "yc_locations": "New York City, NY, USA",
+  "yc_locations": "New York City, NY, USA; Remote",
   "yc_name": "Elevate",
-  "yc_one_liner": "Automated AI data integrations for roll-ups"
+  "yc_one_liner": "The execution layer for services businesses"
  },
  "useflai": {
   "team_size": 10,
@@ -15043,7 +15071,7 @@
   "yc_one_liner": "AI workforce for property management"
  },
  "useimagine": {
-  "team_size": 5,
+  "team_size": 4,
   "yc_batch": "Fall 2025",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Imagine AI",
@@ -15119,26 +15147,12 @@
   "yc_name": "Peppr AI",
   "yc_one_liner": "In-call AI teleprompter that helps reps close enterprise deals"
  },
- "useprox": {
-  "team_size": 3,
-  "yc_batch": "Fall 2025",
-  "yc_locations": "Hawthorne, CA, USA",
-  "yc_name": "Prox",
-  "yc_one_liner": "defense robotics"
- },
  "usepylon": {
   "team_size": 120,
   "yc_batch": "Winter 2023",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Pylon",
   "yc_one_liner": "The Agentic Support Platform purpose-built for B2B."
- },
- "usesalus": {
-  "team_size": 2,
-  "yc_batch": "Winter 2026",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Salus",
-  "yc_one_liner": "Guardrails to validate your agent's actions before they execute"
  },
  "usesimple": {
   "team_size": 11,
@@ -15194,7 +15208,7 @@
   "yc_batch": "Winter 2021",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Vapi",
-  "yc_one_liner": "Voice AI for developers."
+  "yc_one_liner": "Agents for CX"
  },
  "variance": {
   "team_size": 12,
@@ -15295,7 +15309,7 @@
   "yc_one_liner": "Custom Parts, Manufactured in America \ud83c\uddfa\ud83c\uddf8"
  },
  "ventura": {
-  "team_size": 2,
+  "team_size": 7,
   "yc_batch": "Winter 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Ventura",
@@ -15353,7 +15367,7 @@
  "verdun": {
   "team_size": 11,
   "yc_batch": "Fall 2026",
-  "yc_locations": "San Francisco, CA, USA",
+  "yc_locations": "Los Angeles, CA, USA",
   "yc_name": "Verdun",
   "yc_one_liner": "The world's most advanced security monitoring service"
  },
@@ -15420,6 +15434,20 @@
   "yc_name": "Vernius Systems, Inc.",
   "yc_one_liner": "Mass-deployable radars for air defense"
  },
+ "verno": {
+  "team_size": 4,
+  "yc_batch": "Fall 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Verno",
+  "yc_one_liner": "AI that executes engineering for chip fabs, energy, and power plants"
+ },
+ "verno-ai": {
+  "team_size": 4,
+  "yc_batch": "Fall 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Verno",
+  "yc_one_liner": "AI that executes engineering for chip fabs, energy, and power plants"
+ },
  "versable": {
   "team_size": 3,
   "yc_batch": "Winter 2022",
@@ -15439,7 +15467,7 @@
   "yc_batch": "Summer 2018",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Verse Medical",
-  "yc_one_liner": "AI-enabled ordering for medical equipment & supplies"
+  "yc_one_liner": "AI that that turns care plans into delivered care"
  },
  "veryfi": {
   "team_size": 70,
@@ -15461,13 +15489,6 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Veryfi, Inc.",
   "yc_one_liner": "Document AI. One API Call."
- },
- "vesence": {
-  "team_size": 10,
-  "yc_batch": "Spring 2025",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Vesence",
-  "yc_one_liner": "The Agent-Native Computer"
  },
  "vetcove": {
   "team_size": 170,
@@ -15575,11 +15596,11 @@
   "yc_one_liner": "Post-booking revenue and capacity optimization for airlines\u2026"
  },
  "volaren": {
-  "team_size": 4,
+  "team_size": 3,
   "yc_batch": "Fall 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Volaren",
-  "yc_one_liner": "AI investment advisor with no minimums"
+  "yc_one_liner": "Personal agent for retail investors"
  },
  "volta-labs-inc": {
   "team_size": 50,
@@ -15670,7 +15691,7 @@
   "yc_batch": "Winter 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "VOYGR",
-  "yc_one_liner": "The real-world intelligence and action layer"
+  "yc_one_liner": "Real-world place intelligence & actions"
  },
  "vulcan": {
   "team_size": 17,
@@ -15696,19 +15717,19 @@
  "waddle-labs": {
   "team_size": 2,
   "yc_batch": "Summer 2026",
-  "yc_locations": "San Francisco, CA, USA",
+  "yc_locations": "Boston, MA, USA",
   "yc_name": "Waddle Labs",
   "yc_one_liner": "LLMs that control robots"
  },
  "waddlelabs": {
   "team_size": 2,
   "yc_batch": "Summer 2026",
-  "yc_locations": "San Francisco, CA, USA",
+  "yc_locations": "Boston, MA, USA",
   "yc_name": "Waddle Labs",
   "yc_one_liner": "LLMs that control robots"
  },
  "wardstone": {
-  "team_size": 8,
+  "team_size": 15,
   "yc_batch": "Fall 2025",
   "yc_locations": "Los Angeles, CA, USA",
   "yc_name": "Wardstone",
@@ -15736,7 +15757,7 @@
   "yc_one_liner": "Build Magical Customer Experiences"
  },
  "wayco": {
-  "team_size": 5,
+  "team_size": 4,
   "yc_batch": "Winter 2026",
   "yc_locations": "New York City, NY, USA",
   "yc_name": "Wayco",
@@ -15757,18 +15778,18 @@
   "yc_one_liner": "AI operating system for multifamily leasing, maintenance, and\u2026"
  },
  "weave": {
-  "team_size": 16,
+  "team_size": 20,
   "yc_batch": "Winter 2025",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Weave",
-  "yc_one_liner": "AI to understand and then route engineering work"
+  "yc_one_liner": "Weave builds models to observe and route token spend for engineering."
  },
  "weave-3": {
-  "team_size": 16,
+  "team_size": 20,
   "yc_batch": "Winter 2025",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Weave",
-  "yc_one_liner": "AI to understand and then route engineering work"
+  "yc_one_liner": "Weave builds models to observe and route token spend for engineering."
  },
  "weave-robotics": {
   "team_size": 26,
@@ -15778,11 +15799,11 @@
   "yc_one_liner": "Practical and delightful home robots"
  },
  "weaveos": {
-  "team_size": 16,
+  "team_size": 20,
   "yc_batch": "Winter 2025",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Weave",
-  "yc_one_liner": "AI to understand and then route engineering work"
+  "yc_one_liner": "Weave builds models to observe and route token spend for engineering."
  },
  "weaverobotics": {
   "team_size": 26,
@@ -15848,18 +15869,25 @@
   "yc_one_liner": "We're Robinhood for pre-IPO startups. Everyone can invest $100."
  },
  "westgate": {
-  "team_size": 6,
+  "team_size": 12,
   "yc_batch": "Summer 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Westgate",
   "yc_one_liner": "Westgate Supply is an ai-native industrial distributor."
  },
  "westgatesupply": {
-  "team_size": 6,
+  "team_size": 12,
   "yc_batch": "Summer 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Westgate",
   "yc_one_liner": "Westgate Supply is an ai-native industrial distributor."
+ },
+ "whalesync": {
+  "team_size": 5,
+  "yc_batch": "Summer 2021",
+  "yc_locations": "Saint Petersburg, FL, USA; Remote",
+  "yc_name": "Whalesync",
+  "yc_one_liner": "Two-way sync for your CRM, spreadsheets, database, and website"
  },
  "whatnot": {
   "team_size": 1500,
@@ -15867,6 +15895,20 @@
   "yc_locations": "Los Angeles, CA, USA; Remote",
   "yc_name": "Whatnot",
   "yc_one_liner": "Whatnot is the largest livestream shopping platform in the U.S."
+ },
+ "whitespace": {
+  "team_size": 2,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Whitespace",
+  "yc_one_liner": "AI Operating System for Wholesale Distribution"
+ },
+ "whitespacehq": {
+  "team_size": 2,
+  "yc_batch": "Summer 2026",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Whitespace",
+  "yc_one_liner": "AI Operating System for Wholesale Distribution"
  },
  "wifi-dabba-inc": {
   "team_size": 21,
@@ -15999,7 +16041,7 @@
   "yc_batch": "Spring 2026",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Sherpa",
-  "yc_one_liner": "Make websites improve themselves."
+  "yc_one_liner": "Marketing websites agents can run"
  },
  "withspecific": {
   "team_size": 7,
@@ -16043,13 +16085,6 @@
   "yc_name": "Wonderly",
   "yc_one_liner": "Closed-loop end-to-end AI System that recursively improves on\u2026"
  },
- "wordware": {
-  "team_size": 15,
-  "yc_batch": "Summer 2024",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Wordware",
-  "yc_one_liner": "AI agents you can rely on"
- },
  "workers": {
   "team_size": 2,
   "yc_batch": "Fall 2026",
@@ -16070,20 +16105,6 @@
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Workers IO",
   "yc_one_liner": "Simulation environments for verifying mission-critical software"
- },
- "woz": {
-  "team_size": 8,
-  "yc_batch": "Winter 2025",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Woz",
-  "yc_one_liner": "Claude Code plugin that reduces token consumption and cost by 50%"
- },
- "wozcode": {
-  "team_size": 8,
-  "yc_batch": "Winter 2025",
-  "yc_locations": "San Francisco, CA, USA",
-  "yc_name": "Woz",
-  "yc_one_liner": "Claude Code plugin that reduces token consumption and cost by 50%"
  },
  "wright-electric": {
   "team_size": 4,
@@ -16170,18 +16191,25 @@
   "yc_one_liner": "Play your story"
  },
  "yondu": {
-  "team_size": 7,
+  "team_size": 10,
   "yc_batch": "Winter 2024",
   "yc_locations": "Los Angeles, CA, USA",
   "yc_name": "Yondu",
-  "yc_one_liner": "Robots to Automate Fulfillment"
+  "yc_one_liner": "General Purpose Robotics for Logistics Automation"
  },
- "you-shift": {
-  "team_size": 10,
-  "yc_batch": "Winter 2025",
-  "yc_locations": "New York City, NY, USA",
-  "yc_name": "YouShift",
-  "yc_one_liner": "The OS for hospital workforce management"
+ "yoneda-labs": {
+  "team_size": 3,
+  "yc_batch": "Winter 2024",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Yoneda Labs",
+  "yc_one_liner": "Foundation Model for Chemical Manufacturing"
+ },
+ "yonedalabs": {
+  "team_size": 3,
+  "yc_batch": "Winter 2024",
+  "yc_locations": "San Francisco, CA, USA",
+  "yc_name": "Yoneda Labs",
+  "yc_one_liner": "Foundation Model for Chemical Manufacturing"
  },
  "youshift": {
   "team_size": 10,
@@ -16261,7 +16289,7 @@
   "yc_one_liner": "Building the infrastructure for AI to interact with software"
  },
  "zaymo": {
-  "team_size": 19,
+  "team_size": 20,
   "yc_batch": "Winter 2024",
   "yc_locations": "Lehi, UT, USA",
   "yc_name": "Zaymo",
@@ -16386,19 +16414,19 @@
   "yc_name": "Zolvo",
   "yc_one_liner": "AI for Commercial Lending"
  },
+ "zorba": {
+  "team_size": null,
+  "yc_batch": "Winter 2022",
+  "yc_locations": "Saint Petersburg, FL, USA; Tel Aviv-Yafo, Tel Aviv District, Israel",
+  "yc_name": "Zorba",
+  "yc_one_liner": "AI copilot for real-estate sales teams, powered by proprietary data"
+ },
  "zscc": {
   "team_size": 2,
   "yc_batch": "Summer 2024",
   "yc_locations": "San Francisco, CA, USA",
   "yc_name": "Zettascale Computing",
   "yc_one_liner": "Chips for frontier AI"
- },
- "zuddl": {
-  "team_size": 120,
-  "yc_batch": "Summer 2020",
-  "yc_locations": "San Francisco, CA, USA; TS, India; Remote",
-  "yc_name": "Zuddl",
-  "yc_one_liner": "Zuddl is a modular platform for events and webinars that helps event\u2026"
  },
  "zudo": {
   "team_size": 4,
